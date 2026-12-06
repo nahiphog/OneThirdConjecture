@@ -1,0 +1,1687 @@
+﻿
+Balancing extensions in posets of large width.
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract.
+1 Introduction: balance theorems
+2 Parameters
+3 Geometry
+4 Log-concavity
+5 Consequences
+6 Correlation
+7 Weak balance
+8 Strong balance
+9 Antichain and chain
+10 A more general Komlós Theorem
+11 Examples
+12 Problems
+References
+License: CC BY 4.0
+arXiv:2509.11549v1 [math.CO] 15 Sep 2025
+Balancing extensions in posets of large width.
+Max Aires, Jeff Kahn
+Abstract.
+We revisit classic balancing problems for linear extensions of a
+partially ordered set P , proving results that go
+far beyond many of the best earlier results on this topic.
+For example,
+with p(x\prec y) the probability
+that x precedes y in a uniform linear extension,
+\delta_{xy}=\min\{p(x\prec y),p(y\prec x)\} , and
+\delta(P)=\max\delta_{xy} , we show that
+\delta(P) tends to 1/2 as n:=|P|\rightarrow\infty if
+P has width \Omega(n) or \omega(\log n) minimal elements,
+and is at least 1/e-o(1) if P has width \omega(\sqrt{n}) or height o(n) .
+Motivated by both consequences for balance problems
+and intrinsic interest, we also consider several old and new
+parameters associated with P .
+Here, in addition to balance, we study relations between the parameters
+and suggest various questions that are thought to be worthy of further investigation.
+1. Introduction: balance theorems
+Probabilities associated with uniform distribution on
+the collection of linear extensions of a partially
+ordered set ( poset ) have been the subject of some
+fascinating problems and results over the last 40 or more years,
+and will again be our subject here.
+(See e.g. [ 9 ] for a recent survey.)
+Following a standard abuse, we identify a poset P with its set of elements.
+A linear extension of an n -element P
+may then be viewed as either
+an order-preserving bijection from P to [n]:=\{1,\ldots,n\} ,
+or as a linear ordering of the elements of P
+respecting the poset relations.
+We use E(P) for the set of linear extensions of P and e(P) for |E(P)| ,
+and throughout the paper use f or \varsigma
+for a uniform member of E(P) ,
+according to whether we are thinking of a bijection or an ordering.
+When thinking of \varsigma we use (e.g.) p(x\prec y) —the probability
+that x precedes y in \varsigma —in place of \mathbb{P}(f(x)<f(y)) .
+Further terminology
+(e.g. chain, antichain, height 0pt(P) , and average height h(x) )
+and usage notes are given at the end of this section.
+Our first goal in this paper is to say something new
+about a few old “balancing” problems for linear extensions,
+and in this section we mainly
+sketch what we can do in that direction, slightly postponing
+other aspects, in particular
+the parameters introduced in Section  2 that
+are our second main concern.
+Possibly the best known of all poset problems
+is the following “1/3-2/3 Conjecture."
+Here and throughout we use \delta_{xy} for \min\{p(x\prec y),p(y\prec x)\} ,
+\delta(P) for \max\delta_{xy} , the max over distinct x,y\in P , and \delta_{x} for \max_{y\neq x}\delta_{xy} .
+Conjecture 1.1 .
+If the finite poset P is not a chain then
+(1)
+\delta(P)\geq 1/3.
+This was first proposed by Kislitsyn [ 22 ]
+and again by Fredman (circa 1975) and Linial [ 29 ] ,
+all motivated by questions about sorting.
+From an algorithmic standpoint what’s wanted is existence of
+some universal \delta>0
+such that \delta(P)\geq\delta whenever P is not a chain.
+This existence was shown
+in [ 19 ] , with \delta=3/11 and a proof
+based especially on the Aleksandrov-Fenchel Inequalities from
+the theory of mixed volumes (e.g. [ 34 ] ).
+Easier proofs with smaller \delta ’s,
+based on the Brunn-Minkowski Theorem
+and an idea of Grünbaum [ 16 ] , were given
+(independently) in [ 21 ]
+and [ 18 ] , which show, respectively, \delta(P)>1/e^{2}
+and \delta(P)>1/(2e) .
+(The present work, too, will often lean on geometry;
+see Section  3 .)
+The current best bound on \delta
+is that of Brightwell, Felsner and Trotter [ 7 ] ,
+who combine the machinery of [ 19 ] with
+a special case of the Cross-Product Conjecture to
+improve the 3/11 of [ 19 ] to (5-\sqrt{5})/10 .
+(The still open Cross-Product Conjecture is also from [ 7 ] ;
+see [ 11 ] for status and recent progress.)
+What’s particularly striking about [ 7 ] is that the bound on \delta is
+best possible for the more general infinite version of
+the problem (to which all the arguments just mentioned still apply).
+There has also been a substantial amount of work proving Conjecture  1.1
+for particular classes of posets, but we will not review these; see [ 6 ]
+for an account of what was known as of 25 years ago, and
+[ 9 ] for a more recent summary.
+While Conjecture  1.1 is tight, it seems likely
+that one can usually do better .
+The following natural guess in this direction was proposed in [ 19 ] and
+is now known as the
+Kahn-Saks Conjecture .
+(As usual, the width , w(P) , is the size of a largest antichain in P .)
+Another obvious guess, again seemingly first suggested in [ 19 ] ,
+is that \delta(P)>1/3 if w(P)\geq 3 .
+Conjecture 1.2 .
+If w(P)\rightarrow\infty , then
+(2)
+\delta(P)\rightarrow 1/2.
+Convergence here is meant uniformly in P ; that is,
+\delta(P)>1/2-o(1) , where o(1)\rightarrow 0 as w(P)\rightarrow\infty .
+Alternatively, one may regard P as an entry in a
+sequence of posets with widths tending to infinity,
+but this formality seems unnecessary (and annoying) and we avoid it.
+Progress on Conjecture  1.2 has been limited. The best general result
+is the following theorem of Komlós [ 24 ] , which he derives from
+a beautiful probabilistic statement to which we will return below
+(see Theorem  8.1 ).
+Theorem 1.3 .
+A sufficient condition for ( 2 ) is that |\min(P)|=\Omega(n) .
+(So the convergence in ( 2 ) is now as n\rightarrow\infty .)
+Of course an alternate form of Theorem  1.3 says
+that ( 2 ) holds if |\min(P)|>\varepsilon n for
+\varepsilon=\varepsilon_{n} tending slowly enough to zero.
+We will omit similar reformulations below.
+In other work related to Conjecture  1.2 ,
+Korshunov [ 26 ] showed that ( 2 ) holds
+w.h.p. 1 1
+1
+With high probability, meaning with
+probability tending to 1 as n=|P|\rightarrow\infty .
+for random posets in the sense of [ 23 ] ,
+where it is shown that the height of a random poset is 3 w.h.p.
+Very precise estimates implying ( 2 ) for Young diagrams of
+bounded width are given in [ 10 ] , to which we refer for related work.
+Our main results in the direction of Conjecture  1.2 are as follows.
+Theorem 1.4 .
+If P satisfies any one of the following then ( 2 ) holds:
+(a)
+|\min(P)|\gg\log n ;
+(b)
+\min_{x\in P}h(x)\gg 1 ;
+(c)
+w(P)=\Omega(n) ;
+(d)
+P=C\sqcup A with C a chain and A an antichain of size \omega(1) .
+(Below we employ the natural misuse of “Theorem  1.4 (a)”—or just “(a)”
+if the theorem is clear—for the statement “(a) implies ( 2 ).”)
+Of course each of (a) and (c) substantially strengthens
+Theorem  1.3 .
+(As Komlós [ 24 ] observes, the \log n in (a) is
+best possible in a “local” sense; see the remarks following Theorem  1.7 .)
+And in view of [ 23 ] , [ 26 ]
+is a special case of
+( 2 ) for height 3, whereas Theorem  1.4 (c) implies
+( 2 ) for any fixed height .
+We include (d), which is unrelated to the other parts of Theorem  1.4 ,
+both to stress that even in this very special
+case, Conjecture  1.2 is not easy,
+and because we think the proof is interesting and possibly suggestive.
+The proofs of (a)-(c)
+give more.
+For X\subseteq P define \delta_{k}(X) to be the largest \delta for which there is Y\subseteq X of size k
+such that \varsigma|_{Y} takes each of its k!
+possible values with probability at least \delta .
+Theorem 1.5 .
+For fixed k, if P satisfies (a), (b) or (c) of Theorem  1.4 , then
+(3)
+\delta_{k}(P)\rightarrow 1/k!.
+On the other hand, (d) of Theorem  1.4
+( a fortiori the w(P)\rightarrow\infty of Conjecture  1.2 ) doesn’t even give ( 3 )
+with k=3 ; e.g. it fails with m=2^{t} , A=\{x_{1},\ldots,x_{t}\} , C=\{y_{1}<\cdots<y_{m}\} , and
+the additional relations x_{i}<\hskip-5.05942pt\cdot~y_{2^{i}} .
+Remark. Theorems  1.4 / 1.5 (b) and Theorem  1.4 (d)
+differ from our other balance results
+in assuming
+only that something is large in absolute terms,
+rather than as a function of n .
+In much of what follows we will be interested in a conclusion between ( 1 )
+and ( 2 ), namely
+(4)
+\delta(P)>1/e-o(1).
+The 1/e , corresponding to the fact
+that at least 1/e of the volume of a convex body
+K\subseteq\mbox{${\bf R}$}^{d} lies on each side of any hyperplane
+through its centroid
+(see Grünbaum’s Theorem  4.6 below),
+is natural in the present context, suggesting that one
+try to prove Conjecture  1.2 with ( 2 ) replaced by ( 4 ).
+In particular this would contain the intersection of
+Conjectures  1.1 and 1.2 ; that is, 1/3-2/3 for large width.
+In [ 14 ] Friedman
+used variations on the geometry underlying the 1/(2e) bound
+of [ 18 ] to give the following general sufficient conditions for ( 4 ).
+Here we use \alpha(x)=|\{y:y\leq x\}| and \beta(x)=|\{y:y\geq x\}| .
+Theorem 1.6 .
+If P satisfies any one of the following then ( 4 ) holds:
+(a)
+|\min(P)|\gg\sqrt{n} ;
+(b)
+0pt(P)<2\log_{2}\log n-\omega(1) .
+(c)
+\min_{f\in E(P)}\sum\left[f(x)/\alpha(x)+(n+1-f(x))/\beta(x)\right]\gg n .
+Notes.
+The main condition here is (c), from which Friedman derives the other two.
+(In [ 14 ] the min in (c) is over all bijections f:P\rightarrow[n] , but
+this is easily seen to be equivalent.)
+Theorem  1.6 (a), like Theorem  1.3 ,
+is subsumed by Theorem  1.4 ,
+and each of (b),(c) is greatly improved by the corresponding part of the next result,
+which summarizes what we can say about sufficient
+conditions for ( 4 ).
+Recall that a fractional matching of {\mathcal{H}}\subseteq 2^{V} is a
+\lambda:{\mathcal{H}}\rightarrow[0,1] satisfying
+\sum_{x\in A\in{\mathcal{H}}}\lambda_{A}\leq 1~\forall x\in V .
+Theorem 1.7 .
+If P satisfies any one of the following then ( 4 ) holds:
+(a)
+w(P)\gg\sqrt{n} ;
+(b)
+0pt(P)\ll n ;
+(c)
+\sum h(x)/\alpha(x)\gg n ;
+(d)
+\log e(P)\gg n ;
+(e)
+there is a fractional matching \lambda of {\mathcal{A}}={\mathcal{A}}(P) satisfying
+(5)
+\sum_{A\in{\mathcal{A}}}\lambda_{A}|A|^{2}\gg n.
+Here part (c) implies not only
+Theorem  1.6 (c), but that ( 4 ) holds if the condition in Theorem  1.6 (c)
+holds on average ; for in that case
+one of
+\sum h(x)/\alpha(x) ,
+\sum(n+1-h(x))/\beta(x) is \omega(n) ,
+and ( 4 ) follows from Theorem  1.7 (c)
+applied to either P or its dual, P^{*} (since, trivially, \delta_{P^{*}}=\delta_{P} ).
+Remarks.
+As we will see, (a)-(c) of Theorems  1.4 / 1.5 ,
+and
+(a) and (e) of Theorem  1.7 , are local in the sense that
+the balanced pairs (or k -tuples in Theorem  1.5 )
+can be chosen from \min(P) in Theorems  1.4 / 1.5 (a,b);
+\cup\{A:A\in\text{supp}\,(\lambda)\} in
+Theorem  1.7 (e); and any antichain of size \Omega(w(P)) in the other two cases.
+At this local level, the bounds of Theorem  1.4 (a)
+(so also Theorem  1.5 (a))
+and Theorem  1.7 (a) are essentially best possible;
+for Theorem  1.4 (a) this is shown
+by Komlós’ example [ 24 ] of P consisting of \Theta(\log n) unrelated chains of
+geometrically increasing lengths, or by the example in the paragraph
+following Theorem  1.5 ;
+for Theorem  1.7 (a) see Example  11.1 below.
+In contrast, Theorem  1.4 (d) is non local
+(and does not have a Theorem  1.5 version);
+e.g. when C=\{y_{1}<\cdots<y_{m}\} , with m=2^{k} ,
+and A=\{x_{1},\ldots,x_{k}\} with x_{i}<\hskip-5.05942pt\cdot~y_{2^{i}} ,
+where a balanced pair must be of the form \{x_{i},y_{j}\} .
+Outline.
+Section  2
+introduces several new parameters
+associated with a poset.
+These are,
+as mentioned above, the paper’s second main concern, and
+Section  2 serves as a sort of second introduction, outlining
+what we will say about the parameters themselves and their relevance to balance questions.
+Highlights here (a couple of whose proofs are deferred to [ 3 ] )
+include:
+Theorems  2.2 - 2.4
+and the stronger versions of the first two in Theorem  2.9 and
+Conjecture  2.11 ;
+Theorem  2.7 and Corollary  2.8 , which
+give conditions implying ( 2 ) for P of bounded width and, with
+Theorem  2.4 , imply the surprising equivalence of Conjecture  1.2
+and the seemingly stronger Conjecture  2.1 ;
+and Theorem  2.10 , which
+connects ( 4 ) to the parameter “ {\rm win} ” treated in Theorems  2.2 and 2.9 .
+Sections  3 and 4 provide the connection to geometry and
+briefly recall log-concavity background,
+and
+Section  5 derives a few assertions—especially
+Theorem  5.4 (a more general form of Theorem  2.9 )
+and Theorem  2.10 —that will pretty easily give Theorem  1.7 ,
+as well as playing a role in Theorem  1.5 (c).
+Section  6 is an interlude proving Theorem  2.3 ;
+this doesn’t depend on
+Sections  3 - 5 but does make use of
+well-known correlation inequalities of Shepp and Fishburn.
+Sections  7 - 9 prove, respectively, Theorems  1.7 ,
+1.5 ,
+and 1.4 (d). Theorem  1.5
+is largely based on Theorem  8.1 , the aforementioned extension
+of the main result of [ 24 ] , which is proved in
+Section  10 .
+Finally, Section  11 gives examples justifying two assertions from earlier
+sections, and Section  12 collects a few of the most interesting unanswered
+questions arising from the present work.
+Usage
+As above we use “ < ” for order in P and “ \prec ”
+(or, if necessary, \prec_{\varsigma} )
+for order in the uniform extension \varsigma ,
+in each case adding a dot for cover relations (e.g. x<\hskip-5.05942pt\cdot~y
+means x\leq w\leq y \Rightarrow w\in\{x,y\} ).
+As usual X<Y means x<y \forall(x,y)\in X\times Y .
+Elements x,y of P are comparable , denoted x\sim y if
+x<y or x>y , and the comparability graph , G(P) , is the graph on P
+with adjacency “ \sim .”
+The dual of P , denoted P^{*} , has the same ground set as P but reverses
+the order (i.e. x<_{P^{*}}y \Leftrightarrow y<_{P}x ).
+A subposet is Y\subseteq P with the natural order.
+Note that P=X\sqcup Y means the set P
+is the disjoint union of X and Y ,
+and allows relations between X and Y .
+A chain is a linearly ordered set,
+an antichain is a set with no relations x<y ,
+and chain, antichain of P have the natural meanings.
+We use {\mathcal{A}}(P) for the set of antichains.
+The height , 0pt(P) , is the maximum number of elements in a chain of P .
+The sets of
+maximal and minimal elements of X\subseteq P are denoted \max(X) and \min(X) .
+An ideal (a.k.a. downset ) of P is I\subseteq P satisfying
+x<y\in I\Rightarrow x\in I , and filter ( upset ) is defined similarly.
+We use \langle X\rangle and \langle\hskip-1.4457pt\langle X\rangle\hskip-1.4457pt\rangle for the ideal and filter
+generated by X (e.g. \langle X\rangle=\{x:\exists y\in X,x\leq y\} ),
+and as earlier set \alpha(x)=|\langle x\rangle| and \beta(x)=|\langle\hskip-1.4457pt\langle x\rangle\hskip-1.4457pt\rangle| .
+As above, E(P) is the set of linear extensions (we will usually say simply extensions )
+of P and e(P) is its size, and
+we use either f or \varsigma for a uniform member of E(P) (depending on viewpoint),
+writing p(\cdot) for probabilities associated with \varsigma .
+A central statistic is h(x):=\mathbb{E}f(x) , the average height of x .
+As usual [n]=\{1,\ldots,n\} , 2^{V} is the power set of V
+(which is ordered by containment), and
+we use \{\cdots\} for events.
+We will sometimes write A\setminus x and A\cup x for A\setminus\{x\} , and A\setminus\{x\} .
+We will tend to omit [~] ’s in expectations,
+e.g. using \mathbb{E}X and \mathbb{E}XY rather than \mathbb{E}[X] and \mathbb{E}[XY] .
+We use standard asymptotic notation (e.g. o(\cdot) , \Omega(\cdot) ) as
+well as a\gg b for a=\omega(b) and a~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~b for a>(1-o(1))b ,
+with the parameter underlying the limits (usually n or w(P) ) given by context.
+We usually
+pretend large numbers are integers, rather than clutter the discussion with
+irrelevant floor and ceiling symbols.
+2. Parameters
+We would like to put Conjecture  1.2
+in a broader context, still following the
+idea that ( 2 ) can fail only for quite special P ,
+and, more generally, hoping
+to better understand the mysterious space E(P) .
+To this end we introduce several new parameters
+associated with a poset.
+At least one of these—“win”—is crucial for our balance results,
+but we also think the parameters themselves are interesting, and
+will devote some effort to
+understanding relations between them.
+(We postpone discussion of continuous versions, though we
+will later often work with these.)
+We use
+\sigma^{2}(x) for the variance of f(x) (and \sigma(x) for its standard deviation), and add:
+(6)
+{\rm win}(x)=\mathbb{E}[r(x)-q(x)]
+( {\rm win} for “window”),
+with
+(7)
+\mbox{$r(x)=\min\{f(y):y>x)\}$ and $q(x)=\max\{f(y):y<x)\}$},
+where we define the min to be n+1 if x\in\max(P)
+and the max to be 0 if x\in\min(P) ;
+(8)
+\mbox{$\pi(x)=|\Pi(x)|$, where $\Pi(x)=\{y\in P-x:y\not\sim x\}$};
+(9)
+\tau(P)=\max_{X\subseteq P}|X|^{-1}H(\varsigma|_{X}),
+where H is (say binary) entropy; and
+(10)
+{\rm gap}(P)=\max\{h(x_{1}),h(x_{2})-h(x_{1}),\ldots,h(x_{n})-h(x_{n-1}),n+1-h(x_{n})\},
+where the elements of P are x_{1},\ldots,x_{n} with
+h(x_{1})\leq\cdots\leq h(x_{n}) .
+For \alpha\in\{\sigma,\pi,{\rm win}\} , we set
+\alpha(P)=\max\{\alpha(x):x\in P\} .
+Part of the original motivation here was the idea that each of the
+above parameters
+could
+replace width in Conjecture  1.2 , in
+the sense that ( 2 ) should hold if any one of them tends to infinity.
+The least plausible of these possibilities—which easily implies all the others, including
+Conjecture  1.2 —is an
+old
+conjecture of the second author (from before 1990 if memory serves):
+Conjecture 2.1 .
+If ~\pi(P)\rightarrow\infty then ( 2 ) holds.
+This was recently shown by the first author [ 2 ]
+for P of width 2, and we can now show it for any fixed width
+(see Corollary  2.8 ).
+The new argument is different from, and considerably
+easier than, the original;
+but it is still not easy and is
+postponed to [ 3 ] .
+For discussing relations between our parameters, with which we now include w
+(so, to repeat, the parameters are
+w,\sigma,{\rm win},\pi,\tau, and {\rm gap} ),
+we use \gamma\leadsto\vartheta to mean that \vartheta tends to infinity if \gamma does.
+Some of these implications are trivial or nearly so, namely
+(11)
+\tau\leadsto w , \,\,{\rm win}\leadsto\sigma ,
+and \gamma\leadsto\pi for \gamma\in\{\sigma,{\rm win},w,\tau,{\rm gap}\}
+(“nearly so” is for {\rm win}\leadsto\sigma ; see ( 25 ));
+but the next three
+are more substantial.
+Theorem 2.2 .
+\,\,w\leadsto{\rm win} .
+Theorem 2.3 .
+\,\,{\rm gap}\leadsto w .
+So we also have w\leadsto\sigma and {\rm gap}\leadsto{\rm win} .
+Theorem 2.4 .
+\,\,\pi\leadsto\sigma .
+On the other hand it’s easy to see
+that there are no \leadsto ’s for the sequence
+(\sigma,{\rm win},w,\tau,{\rm gap}) , and that \pi\not\leadsto{\rm win}
+(so also \pi\not\leadsto w,\tau,{\rm gap} ).
+In sum,
+(12)
+\left.\begin{array}[]{rr}\tau\not\leadsto{\rm gap}\\
+\tau\end{array}\right\}\leadsto w\leadsto{\rm win}\leadsto\sigma\leadsto\pi\leadsto\sigma,
+leaving just one unresolved possibility:
+Conjecture 2.5 .
+\,\,{\rm gap}\leadsto\tau .
+Some supporting evidence for this is provided by Theorem  1.5 (b),
+which implies that \tau\rightarrow\infty if, in ( 10 ), h(x_{1})\rightarrow\infty .
+Theorems  2.2 and 2.3 are discussed further at the end
+of this section and proved in
+Sections  5 and 6 , with the
+more difficult proof of
+Theorem  2.4 given in [ 3 ] .
+Combined with Theorem  2.7 below, Theorem  2.4 has the following
+surprising consequence (as discussed after the statement of Corollary  2.8 ).
+Theorem 2.6 .
+Conjecture  1.2 implies Conjecture  2.1 .
+Thus, in view of ( 12 ), Conjecture  1.2 and the seemingly far stronger
+Conjecture  2.1 , together with the
+the {\rm win} and \sigma versions of Conjecture  1.2 , are all
+equivalent (and imply the
+gap and \tau versions).
+Theorem 2.7 .
+For fixed w , P of width at most w , and x\in P ,
+\delta_{x}\rightarrow 1/2 as \sigma(x)\rightarrow\infty .
+In particular, if \sigma(P)\rightarrow\infty then ( 2 ) holds.
+The proof of Theorem  2.7 will be given, with that of Theorem  2.4 ,
+in [ 3 ] . (The proofs are unrelated, but
+the theorems form a sort of team in combining
+to produce Theorem  2.6 .)
+The general idea behind Conjecture  1.2 was that failure of ( 2 )
+for large P can only occur in quite limited situations (and the conjecture says
+that large width excludes these).
+Theorem  2.7 provides a nice instantiation of this idea in the setting of bounded
+width, as does the following, perhaps more striking, consequence in the direction of Conjecture  2.1 .
+Corollary 2.8 .
+For fixed w and P of width at most w ,
+if \pi(P)\rightarrow\infty then ( 2 ) holds.
+For Theorem  2.6 , just notice that
+Conjecture  1.2 implies its \sigma
+version—which by Theorem  2.4 implies Conjecture  2.1 —since Theorem  2.7 reduces proving the \sigma version to
+proving it for large width.
+(Precisely: for any \varepsilon>0 , Conjecture  1.2 gives \delta(P)>1/2-\varepsilon if
+w(P)>w_{\varepsilon} , and Theorem  2.7 gives the same conclusion for P with w(P)\leq w_{\varepsilon}
+and \sigma(P) sufficiently large.)
+Further remarks.
+1. The implications w\leadsto{\rm win}\leadsto\sigma\leadsto\pi are “local,” the last two
+in the natural sense (e.g. large {\rm win}(x) implies large \sigma(x) ),
+and the first in that a large antichain must
+contain an element with large {\rm win} . On the other hand the
+conjectured consequences for ( 2 ) are not local;
+e.g. a large antichain may contain no well-balanced pair,
+and \pi(x) large does not imply that x belongs to a well-balanced pair.
+2. Of course proving \gamma\leadsto\vartheta means bounding \vartheta below by some
+function of \gamma ; but but we will usually leave such functions unspecified except where
+they are nice or needed in proofs.
+We close this section with two crucial points involving win
+(both proved in Section  5 ), and a favorite
+conjecture related to Theorem  2.3 .
+The first “crucial point” is
+a quantified version of Theorem  2.2 ,
+which is tight when P is itself an antichain.
+Theorem 2.9 .
+For any P and A\in{\mathcal{A}}(P) ,
+\sum_{x\in A}{\rm win}(x)\geq(n+1)|A|^{2}/n.
+In particular, {\rm win}(P)\geq(n+1)w(P)/n , yielding Theorem  2.2 .
+The second point, the following connection between win and ( 4 ), is the basic mechanism
+underlying Theorem  1.7 .
+Theorem 2.10 .
+For X\subseteq P , if
+(13)
+\sum_{x\in X}{\rm win}(x)\gg n,
+then
+there are x,y\in X with \delta_{xy}>1/e-o(1) .
+In connection with Theorem  2.3 we mention the
+following much stronger possibility, another old conjecture of the second author.
+(This one
+has
+appeared previously, in [ 8 , 4 ] which
+it partly motivated.)
+Conjecture 2.11 .
+For any ideal A in a poset P,
+(14)
+\max\{h(x):x\in A\}\geq|A|-|\max(A)|+1.
+(Note this would imply {\rm gap}(P)\leq 2w(P)-1 , a strong form of Theorem  2.3 .)
+Conjecture  2.11
+is true, and best possible, when A=P ,
+which ought to be the worst case
+(its truth is not obvious but follows easily
+from [ 39 ] via Lemma  5.2 (a) below),
+but in general we don’t know that |A|-\max\{h(x):x\in A\}
+is bounded by any function of |\max(A)| ,
+even when |\max(A)|=w(P)=2 .
+While it may seem surprising that the innocent-looking “ {\rm gap}\rightarrow\infty ” should
+be at all strong (e.g. strong enough to imply large width as in Theorem  2.3 ),
+we believe it is stronger still:
+Conjecture 2.12 .
+For fixed k , if {\rm gap}(P)\rightarrow\infty then ( 3 ) holds.
+(Note Theorem  1.5 (b) is the special case where h(x_{1}) in ( 10 ) is large.)
+The conjecture clearly fails if we replace gap by
+\pi,\sigma,{\rm win} , or w , but could be true with \tau , a stronger statement if,
+as in Conjecture  2.5 ,
+{\rm gap}\leadsto\tau .
+(Note that Conjecture  2.12 is in fact a strong form of Conjecture  2.5 .
+It may also be worth noting that for a general random \varsigma\in\mathfrak{S}_{n}
+even H(\varsigma)>.9n\log n doesn’t guarantee balance as in ( 2 ); cf. [ 28 , 1 ] .)
+We also believe that any of the conditions in Theorem  1.7 should be enough
+for ( 3 ), though we don’t even know they’re enough for ( 2 ).
+3. Geometry
+We use body to mean a full-dimensional compact convex subset of \mathbb{R}^{d}
+(for some d ),
+and denote Euclidean volume by |\cdot| , with dimension
+given by context.
+We will be interested in two polytopes associated with P . The first of these,
+the order polytope , is
+{\mathcal{O}}(P)=\{v\in[0,1]^{P}:x<y\Rightarrow v_{x}\leq v_{y}\},
+and the second, the chain polytope , will be discussed shortly.
+(See [ 40 ] for background on both.)
+We will usually capitalize
+continuous counterparts of discrete quantities, so to begin use
+F for a uniform point of {\mathcal{O}}(P) .
+The extensions of P naturally decompose
+{\mathcal{O}}(P) into simplices of volume 1/n! ; namely, f\in E(P) , say with f(x_{i})=i
+corresponds to the simplex
+(15)
+\{0\leq v_{x_{1}}\leq\cdots\leq v_{x_{n}}\leq 1\},
+yielding in particular \mathbb{P}(F(x)<F(y))=\mathbb{P}(f(x)<f(y)) and
+(16)
+|{\mathcal{O}}(P)|=e(P)/n!
+If we think of choosing f and then F uniformly from the corresponding simplex,
+then we see that \mathbb{E}[F(x_{i})|f]=i/(n+1) and the centroid of {\mathcal{O}}(P) is
+(17)
+H(x):=\mathbb{E}F(x)=\mathbb{E}f(x)/(n+1)=h(x)/(n+1).
+We also use
+(18)
+Q(x)=\max_{y<x}F(y)~ and ~R(x)=\min_{y>x}F(y)
+(with Q(x)=0 if x is minimal and R(x)=1 if x is maximal; cf. ( 7 )), and
+(19)
+{\rm Win}(x)=\mathbb{E}[R(x)-Q(x)]=\mathbb{E}[r(x)-q(x)]/(n+1)={\rm win}(x)/(n+1).
+For a given setting of (F(z):z\neq x) , F(x) is uniform from [Q(x),R(x)] , whence
+(20)
+H(x)=\mathbb{E}[Q(x)+R(x)]/2
+—in particular
+(21)
+H(x)={\rm Win}(x)/2~ if ~x\in\min(P) ,
+since in this case Q(x)\equiv 0 —and
+(22)
+\mathbb{E}[F(x)-Q(x)]=\mathbb{E}[R(x)-F(x)]={\rm Win}(x)/2.
+Moreover, since \xi chosen uniformly from [0,a] satisfies \mathbb{E}|\xi-b|\geq a/4 (for any b ) and
+{\rm var}(\xi)=a^{2}/12 , we have
+(23)
+\mathbb{E}|F(x)-F(y)|\geq\mathbb{E}[R(x)-Q(x)]/4={\rm Win}(x)/4
+(equivalently, \mathbb{E}|f(x)-f(y)|\geq{\rm win}(x)/4 ) for any y\neq x , and
+(24)
+{\rm Var}(F(x))\geq\mathbb{E}\{{\rm Var}[F(x)|Q(x),R(x)]\}\geq\mathbb{E}(R(x)-Q(x))^{2}/12\geq{\rm Win}^{2}(x)/12.
+The discrete version of ( 24 ) is
+(25)
+\sigma^{2}(x)\geq({\rm win}(x)-1)^{2})/12,
+which justifies
+our assertion (in ( 11 )) that {\rm win}\leadsto\sigma .
+(The justification is not immediate from ( 24 ), due to the last expression in
+(26)
+{\rm Var}(F(x))=\frac{\sigma^{2}(x)}{(n+1)(n+2)}+\frac{H(x)(1-H(x))}{n+2}
+[routine derivation omitted], which roughly corresponds to the residual variance in F(X) given f(x) .)
+Remark.
+Though we don’t have a concrete use for it at the moment,
+the following counterpart of ( 24 )
+seems basic,
+but has proved remarkably difficult to attack.
+Conjecture 3.1 .
+There is a fixed \varepsilon>0 such that for every P and x, {\rm Win}(x)>\varepsilon{\rm Var}(F(x)) .
+This is best possible (up to the value of \varepsilon ;
+see also Conjecture  12.8 ) when P is a chain with x not too near the ends.
+On the other hand, we don’t even know that one can’t simultaneously have
+{\rm Var}(F(x))=\Omega(1) and {\rm Win}(x)=O(1/n) (respectively the
+largest and smallest possible values of these parameters).
+We now turn to the chain polytope,
+{\mathcal{C}}(P)=\{v\in[0,1]^{P}:\mbox{$\sum_{x\in C}v_{x}\leq 1$ for every chain $C$ of $P$}\}.
+Though first considered as an object of particular interest
+only in [ 40 ] , {\mathcal{C}}(P) is
+also the case G=G(P) of the vertex-packing polytope of a graph G ,
+(27)
+{\rm conv}(\{\mathbbm{1}_{I}:I\in{\mathcal{I}}(G)\})\subseteq[0,1]^{V(G)},
+where {\mathcal{I}}(G) is the collection of independent sets of G
+(e.g. {\mathcal{I}}(G(P))={\mathcal{A}}(P) ).
+In what follows we will sometimes work with the more general
+notion of a convex corner (we will say simply corner );
+that is, a compact convex \mathcal{K}\subseteq(\mathbb{R}^{+})^{n}
+with nonempty interior, satisfying
+\underline{0}\leq v\leq\underline{w}\in\mathcal{K} \Rightarrow v\in\mathcal{K}
+(where “ \leq ” is product order).
+Where valid, we will usually give results for corners, since
+this costs nothing and may be helpful in showing what we actually use.
+(Of course a reader may just think of {\mathcal{C}}(P) .)
+In all cases the ground set is V , with |V|=n ; x , y are in V
+and v is in \mathbb{R}^{V} ;
+and, with \mathcal{K} the body in question,
+c is the centroid of \mathcal{K} and
+d=(d_{x}:x\in V) is given by
+(28)
+d_{x}=|\mathcal{K}|/|\mathcal{K}-x|,
+where \mathcal{K}-x is the intersection of \mathcal{K} with the hyperplane \{v_{x}=0\} .
+For posets, a basic observation of Stanley [ 40 ] is that there is a
+bijective, piecewise-linear, volume-preserving
+“transfer map” F\mapsto F^{*} from {\mathcal{O}}(P) to
+{\mathcal{C}}(P) given by F^{*}(x)=F(x)-Q(x) . This implies
+(29)
+|{\mathcal{C}}(P)|=|{\mathcal{O}}(P)|\,\,(=e(P)/n!),
+says that the centroid of {\mathcal{C}}(P) is given by
+(30)
+c_{x}={\rm Win}(x)/2
+(see ( 22 )), and gives an alternate expression for d :
+(31)
+d_{x}=|{\mathcal{C}}(P)|/|{\mathcal{C}}(P-x)|=e(P)/(ne(P-x)).
+As we will see in Lemma  5.3 ,
+d turns out to be a good proxy for c , so also for Win if \mathcal{K}={\mathcal{C}}(P) .
+4. Log-concavity
+The geometric viewpoint gets much of its power from the tractability of
+log-concave functions. Here we briefly review what we need from
+this subject. (See also the lucid account in [ 31 ] .)
+Recall that g:\mathbb{R}^{n}\rightarrow\mathbb{R}^{+} is log-concave if
+g(\lambda x+(1-\lambda)y)\geq g(x)^{\lambda}g(y)^{1-\lambda}
+for all x,y\in\mathbb{R}^{n} and \lambda\in[0,1] .
+We call a random F:\mathbb{R}^{n}\rightarrow\mathbb{R} lc-distributed
+if its density function is log-concave.
+We also say a random \mathbb{Z} -valued f is lc-distributed
+if the sequence \{\mathbb{P}(f=k)\} is log-concave; that is,
+\mathbb{P}(f=k)^{2}\geq\mathbb{P}(f=k-1)\mathbb{P}(f=k+1) for all k .
+The following version of the Prékopa-Leindler Inequality,
+is contained in Theorem 5.1 of [ 31 ] .
+Theorem 4.1 .
+If g:\mathbb{R}^{n}\rightarrow\mathbb{R}^{+} is log-concave, then its projection on
+any subspace of \mathbb{R}^{n} is log-concave.
+(We will use only one-dimensional projections, but see [ 20 ]
+for a higher-dimensional poset application.)
+For the rest of this section Z is an \mathbb{R} -valued
+r.v. with density g .
+The first part of the next lemma is trivial and the second is
+contained in [ 31 , Lemma 5.3(c,d)] .
+Lemma 4.2 .
+For nonnegative Z :
+(a) If g is nonincreasing on \mathbb{R}^{+} , then
+\mathbb{E}Z\geq 1/(2g(0)) .
+(b)
+If g is log-concave then
+\mathbb{E}Z\leq 1/g(0) and \mathbb{E}^{2}Z\leq 2\mathbb{E}^{2}Z.
+We briefly depart from geometry
+to
+recall two observations in the same vein but for the discrete setting.
+(These are standard, but we don’t know a reference.)
+Proposition 4.3 .
+If f takes values in the positive integers
+and is lc-distributed, then
+(a) \mathbb{E}f\leq 1/\mathbb{P}(f=1) ;
+(b) {\rm Var}(f)=O((\max_{k}\mathbb{P}(f(x)=k))^{-2}) .
+We return to Z .
+The next result (perhaps in more precise form) is presumably not new.
+Lemma 4.4 .
+If Z is lc-distributed then for any \varepsilon ,
+\mathbb{P}(|Z|\leq\varepsilon\mathbb{E}|Z|/3)\leq\varepsilon .
+Proof.
+It is enough to show this when Z has compact support and \mathbb{E}|Z|=1 ;
+so we assume this,
+let Z maximize \mathbb{P}(|Z|\leq\varepsilon\mathbb{E}|Z|/3) ,
+and
+use p for the density of Z (so \log p is concave).
+We claim that \log p is linear on each of (-\infty,-\varepsilon/3] , [\varepsilon/3,\infty) .
+For example, if the second linearity fails, then we may replace p by a
+density q that agrees with p on (-\infty,\varepsilon/3) , while on [\varepsilon/3,\infty) , \log q
+is linear and q has the same integral as p .
+Then Z^{\prime} with density q has \mathbb{E}|Z^{\prime}|>\mathbb{E}|Z|=1 and
+\mathbb{P}(|Z^{\prime}|\leq\varepsilon\mathbb{E}|Z^{\prime}|/3)>\mathbb{P}(|Z^{\prime}|\leq\varepsilon/3)=\mathbb{P}(|Z|\leq\varepsilon/3) ,
+contradicting our choice of Z .
+Let p(t_{0})=\max_{t}p(t) ; by the above linearity, t_{0}\in[-\varepsilon/3,\varepsilon/3] .
+If p(t_{0})\leq 3/2 , then
+\mathbb{P}\left(|Z|\leq\varepsilon/3\right)\leq(3/2)(2\varepsilon/3)=\varepsilon;
+and otherwise, Lemma  4.2 (b) gives another contradiction:
+\mathbb{E}|Z|\leq|t_{0}|+\mathbb{E}|Z-t_{0}|\leq|t_{0}|+1/p(t_{0})\leq\varepsilon/3+2/3<1.
+∎
+The following fundamental fact is Lemma 5.4 of [ 31 ] .
+Theorem 4.5 .
+For any lc-distributed Z , \mathbb{P}(Z\geq\mathbb{E}Z)\geq 1/e .
+In view of Theorem  4.1 , this generalizes
+the result of Grünbaum mentioned in Section  1 ,
+which we will also use below
+and now state formally:
+Theorem 4.6 .
+For a body K\subseteq\mathbb{R}^{d} and H^{+}
+one side of a hyperplane H through the centroid of K,
+|H^{+}\cap K|\geq|K|/e.
+The following variant of Theorem  4.5 will be crucial (see Lemma  5.7 ).
+Lemma 4.7 .
+If \mathbb{E}|Z|\gg|\mathbb{E}Z| then \mathbb{P}(Z>0)~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~1/e .
+Proof.
+We first observe that the hypothesis of the lemma implies \sigma_{Z}\gg|\mathbb{E}Z| , since
+\sigma_{Z}^{2}=\mathbb{E}|Z|^{2}-\mathbb{E}^{2}Z\geq\mathbb{E}^{2}|Z|-\mathbb{E}^{2}Z\sim\mathbb{E}^{2}|Z|\gg\mathbb{E}^{2}Z.
+So it’s enough to show
+(32)
+\sigma_{Z}\gg|\mathbb{E}Z|\,\,\Rightarrow\,\,\mathbb{P}(Z>0)~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~1/e.
+Here
+Theorem  4.5 says we may assume \mu:=\mathbb{E}Z<0 , and that, with
+I=[\mu,0] , it’s enough to show
+\mathbb{P}(Z\in I)\ll 1.
+To see this, set \mathbb{P}(Z\in I)=\gamma and
+let x_{0} maximize g on I (so g(x_{0})\geq-\gamma/\mu ).
+With h the restriction of g to [x_{0},\infty)
+scaled to integrate to 1,
+Lemma  4.2 gives
+E[Z^{2}|Z\geq x_{0}]\leq 2\mathbb{E}^{2}[Z|Z\geq x_{0}]\leq 2h(x_{0})^{-2}\leq 2g(x_{0})^{-2}\leq 2(\mu/\gamma)^{2},
+and the same argument (with a different h ) gives E[Z^{2}|Z\leq x_{0}]\leq 2(\mu/\gamma)^{2} .
+So \sigma_{Z}\leq\sqrt{2}|\mu|/\gamma ,
+which with
+\sigma_{Z}\gg|\mu|
+(as in ( 32 ))
+gives
+the desired \gamma=o(1) .
+∎
+5. Consequences
+This Section serves as a bridge between the material of Sections  3
+and 4 , and the balance results of Sections  7
+and 8 .
+The main points are Theorem  5.4 (which contains
+Theorem  2.9 and uses Theorem  5.5
+and Lemma  5.3 );
+Theorem  2.10 (an easy consequence of Lemma  5.7 ,
+but the basis for Theorem  1.7 ); and
+Lemma  5.8 , a corollary of Theorem  4.6 that
+will be needed for Theorem  1.7 (d).
+To begin we note three poset consequences of results of Section  4
+(namely, Theorem  4.1 contains (a), and, given (a), Theorem  4.5 implies (b)
+and Lemma  4.4 , with ( 23 ), implies (c)):
+Corollary 5.1 .
+For any x,y\in P ,
+(a)
+F(x)-F(y) is lc-distributed;
+(b)
+if h(x)\leq h(y) then \mathbb{P}(f(x)<f(y))\geq 1/e ;
+(c)
+\mathbb{P}(|F(x)-F(y)|\leq\varepsilon{\rm Win}(x)/12)<\varepsilon .
+The next two inequalities follow from
+Proposition  4.3 and
+log-concavity results of [ 39 , 19 ] ,
+and will be used for Theorem  1.5 (b) and Theorem  2.3
+respectively. These are surely not new, but we don’t know a reference so
+give the easy proofs.
+Lemma 5.2 .
+(a) For x\in P , h(x)\leq 1/\mathbb{P}(f(x)=1) .
+(b) For distinct x,y\in P , h(y)-h(x)\leq 1/\mathbb{P}(f(y)-f(x)=1) .
+Proof.
+(a) This is contained in Proposition  4.3 , since
+log concavity of \{\mathbb{P}(f(x)=k)\} was shown in [ 39 ] .
+(b) Here the relevant result, from [ 19 ] , says that
+\{\mathbb{P}(f(y)-f(x)\}_{k\geq 1} is log-concave.
+Combined with Proposition  4.3 this gives, with B=\{f(y)>f(x)\} ,
+\displaystyle h(y)-h(x)
+\displaystyle\leq
+\displaystyle\mathbb{P}(B)\mathbb{E}[f(y)-f(x)|B]\leq\mathbb{P}(B)/\mathbb{P}(f(y)-f(x)=1|B)
+\displaystyle=
+\displaystyle\mathbb{P}(B)^{2}/\mathbb{P}(f(y)-f(x)=1)\leq 1/\mathbb{P}(f(y)-f(x)=1).
+∎
+The following observation for a corner \mathcal{K} gives the relation between c (the centroid)
+and d
+(see ( 28 ))
+alluded to at the end of Section  3 .
+Here we are mainly interested in the lower bound, which, as said above,
+will be used for Theorem  2.9 .
+Lemma 5.3 .
+For every convex corner \mathcal{K} and x\in V ,
+d_{x}/2\leq c_{x}\leq d_{x}.
+In particular, when \mathcal{K}={\mathcal{C}}(P) , this says
+d_{x}\leq{\rm Win}(x)\leq 2d_{x} .
+Proof.
+Projecting \mathcal{K} (i.e. uniform distribution on \mathcal{K} )
+on the x -axis produces a nonincreasing log-concave density g with
+mean c_{x} and g(0)=|\mathcal{K}-x|/|\mathcal{K}|=1/d_{x} .
+The first part of the lemma now follows from Lemma  4.2 ,
+and for the second part we recall from ( 30 ) that
+{\mathcal{C}}(P) has centroid {\rm Win}/2 .
+∎
+Proof of Theorem  2.9 .
+We prove this at the level of corners:
+Theorem 5.4 .
+For a corner \mathcal{K} and I\subseteq V with \mathbbm{1}_{I}\in\mathcal{K} ,
+\,\sum_{x\in I}c_{x}\geq|I|^{2}/(2n) .
+(This contains Theorem  2.9 since {\mathcal{C}}(P) has centroid {\rm Win}/2 .)
+Theorem  5.4 is an easy consequence of the next
+inequality, which, as observed in [ 5 ] ,
+is implicit in  [ 32 ] (see [ 5 , p. 425] ).
+Theorem 5.5 .
+For any convex corner \mathcal{K} and v\in\mathcal{K} ,
+(33)
+|\mathcal{K}|\geq n^{-1}\sum_{x\in V}v_{x}|\mathcal{K}-x|.
+When \mathcal{K} , I are as in Theorem  5.4 and
+v=\mathbbm{1}_{I} , ( 33 )
+becomes
+(34)
+|\mathcal{K}|\geq n^{-1}\sum_{x\in I}|\mathcal{K}-x|,
+and further specializing to {\mathcal{C}}(P)
+yields the following result of [ 12 , 38 ] ,
+which with the present argument is enough for Theorem  2.9 .
+Theorem 5.6 .
+For any P and A\in{\mathcal{A}}(P) ,
+e(P)\geq\sum_{x\in A}e(P-x).
+Combining ( 34 ) and
+the lower bound in Lemma  5.3
+now gives Theorem  5.4 : with sums over x\in I ,
+2\sum c_{x}\geq\sum d_{x}=\sum|\mathcal{K}|/|\mathcal{K}-x|\geq|I|^{2}/n
+(since
+\sum(1/z_{i})\geq a^{2}/\sum z_{i} for nonnegative z_{1},\ldots,z_{a} ).
+∎
+Lemma  4.7 (with Z=F(x)-F(y) ; see Corollary  5.1 (a))
+gives the next observation, which, in easily implying Theorem  2.10 , is
+one of the main points underlying the present work.
+Lemma 5.7 .
+If ~\mathbb{E}|F(x)-F(y)|\gg|H(x)-H(y)| then \delta_{xy}~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~1/e .
+In particular {\rm Win}(x)\gg|H(x)-H(y)| implies \delta_{xy}~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~1/e
+(equivalently, {\rm win}(x)\gg|h(x)-h(y)|\Rightarrow\delta_{xy}~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~1/e ).
+(See ( 23 ) for “in particular.”)
+Remark.
+Here one may compare [ 18 ] and [ 14 ] , which adapt the approach of
+[ 16 ] to show (respectively)
+|h(x)-h(y)|<1\Rightarrow\delta_{xy}>1/(2e) and
+|h(x)-h(y)|\ll 1\Rightarrow\delta_{xy}~~\mbox{\raisebox{-3.87495pt}{$\stackrel{{\scriptstyle\textstyle{>}}}{{\sim}}$}}~~1/e .
+Getting balance from small height differences is also the basis for [ 19 ] and
+[ 7 ] .
+See Example  11.2 for the perhaps surprising fact that even
+a large set of elements of equal height needn’t contain a pair with
+balance better than about 1/e .
+Proof of Theorem  2.10 .
+We write Lemma  5.7 in the form
+(35)
+for each \varepsilon>0 there is a C_{\varepsilon}\geq 1 so that
+{\rm Win}(x)\geq C_{\varepsilon}|H(x)-H(y)| implies \delta_{xy}>1/e-\varepsilon ,
+and conclude that if
+\sum_{x\in X}{\rm Win}(x)\geq C_{\varepsilon} then there are x,y\in X
+with \delta_{xy}>1/e-\varepsilon .
+To see this just observe that the sum of the lengths of the
+intervals
+I_{x}:=[H(x)-{\rm Win}(x)/(2C_{\varepsilon}),H(x)+{\rm Win}(x)/(2C_{\varepsilon})]
+is at least 1, and that I_{x}\cap I_{y}\neq\emptyset implies
+({\rm Win}(x)+{\rm Win}(y))/2\geq C_{\varepsilon}|H(x)-H(y)| ,
+which by ( 35 ) gives \delta_{xy}>1/e-\varepsilon .
+(The restriction to C_{\varepsilon}\geq 1 in ( 35 ) keeps the I_{x} ’s
+inside [0,1] , since by
+( 19 ) and ( 20 ), {\rm Win}(x)/2\leq H(x)\leq 1-{\rm Win}(x)/2 .)
+∎
+Remark.
+A similar argument gives Theorem  1.4 (d) with the target
+( 2 ) relaxed to ( 4 ), as follows.
+If C=\{y_{1}<\cdots<y_{k}\} and
+\delta(P)<1/e-\varepsilon , then
+the intervals I_{x}:=(H(x)-{\rm Win}(x)/C_{\varepsilon},H(x)+{\rm Win}(x)/C_{\varepsilon}) ( x\in A )
+contain no H(y_{i}) ’s; so they and the intervals
+(H(y_{i-1},H(y_{i})) comprise
+a disjoint collection of total length at least |C|-1+\sum|I_{x}|=n-|A|+1+\sum|I_{x}|>n
+(where, since at least |A|-2 of the I_{x} ’s are contained in [0,1] ,
+the sum is much larger than |A| by Theorem  2.9 ).
+Finally, Theorem  1.7 (d) will follow easily from Theorem  2.10
+and the next observation.
+Lemma 5.8 .
+For any convex corner \mathcal{K} ,
+(36)
+\prod d_{x}\leq|\mathcal{K}|\leq e\prod(nc_{x})/n!\,\,\,\,\,(<e^{n}\prod c_{x}).
+(Here
+the upper bound is the main point.
+Similar bounds based on graph entropy are given in
+[ 17 ] ;
+see Remark 2 near the end of Section  7 .)
+Proof.
+For the upper bound, with
+H the hyperplane through c orthogonal to
+b:=(1/(nc_{1}),\ldots,1/(nc_{n})) , Theorem  4.6 ,
+gives
+|\mathcal{K}|/e\leq|\{v\geq\underline{0}:\langle v,b\rangle\leq 1\}|=\prod(nc_{x})/n!
+As to the lower bound, notice that
+|\mathcal{K}|\geq\prod c_{x} is trivial
+(since \mathcal{K} contains c and is a corner). The slight improvement in ( 36 )
+follows from the Loomis-Whitney Inequality [ 30 ] ,
+which for corners says
+|\mathcal{K}|\leq\prod|\mathcal{K}-x|^{1/(n-1)} ;
+or, after a little rearranging,
+|\mathcal{K}|\geq\prod|\mathcal{K}|/|\mathcal{K}-x|=\prod d_{x}.
+∎
+6. Correlation
+Before turning to balance we pause for the proof of
+Theorem  2.3 .
+This doesn’t need the material developed above but
+does depend on
+two well-known correlation assertions, which we now recall.
+The first is Shepp’s “XYZ Theorem” [ 36 ] ,
+which had been a conjecture of Rival and Sands (see [ 15 ] ) and
+earlier a question of Kislitsyn [ 22 ] .
+(The proof of Theorem  2.7 in [ 3 ] again depends on
+Shepp’s result.)
+Theorem 6.1 .
+For x\in P and Y\subseteq P-x ,
+p(x\succ Y)\geq\prod_{y\in Y}p(x\succ y).
+(The statement in [ 36 ] is for |Y|=2 , but Theorem  6.1
+follows via a straightforward induction.
+See also [ 13 ] for the surprisingly tricky proof that
+equality holds only in trivial cases.)
+The second assertion is known as Fishburn’s Inequality ( [ 13 ] or
+e.g. [ 9 , Theorem 7.4] ), but can also be seen to be contained in
+the main result of [ 35 ] .
+Theorem 6.2 .
+If K and L are filters of P then
+\frac{e(K\cup L)e(K\cap L)}{e(K)e(L)}\geq\frac{|K\cup L|!|K\cap L|!}{|K|!|L|!}.
+Proof of Theorem  2.3 .
+We prove the following more general statement.
+Claim 6.3 .
+If P=D\sqcup U with D an ideal (and U a filter),
+A=\max(D) ,
+B=\min(U) , and each of |A|,|B| at most w , then
+(37)
+\min_{b\in B}h(b)-\max_{a\in A}h(a)=O(w^{2}e^{w}).
+(This of course falls well short of the bound 2w-1 that
+would follow from Conjecture  2.11 .)
+Proof.
+Here a and b are always assumed to be elements of A and B .
+Assuming ( 37 ) fails (or just that h(b)\geq h(a) \forall a,b ),
+Corollary  5.1 (b) gives
+p(b\succ a)\geq e^{-1} \forall a,b ; so by Theorem  6.1 ,
+(38)
+p(b\succ A)\geq e^{-|A|}\geq e^{-w}\,\,\,\,\,\forall b.
+According to Lemma  5.2 (b) it is enough to show that there are a and b
+with
+(39)
+p(b~\cdot\hskip-3.61371pt\succ a)=\Omega(w^{-2}e^{-w}).
+Choose b with
+(40)
+p(b\prec B\setminus\{b\}|A\prec B)\geq 1/|B|
+(e.g. choose b to maximize the l.h.s.), and then a with
+(41)
+p(a\succ A\setminus\{a\}|A\prec b)\geq 1/|A|.
+We will show
+(42)
+p(b~\cdot\hskip-3.61371pt\succ a|A\setminus\{a\}\prec a\prec b)\geq 1/|B|,
+which with ( 38 ) and ( 41 )
+gives ( 39 ), since then
+p(b~\cdot\hskip-3.61371pt\succ a)\geq p(A\prec b)\mathbb{P}(a\succ A\setminus\{a\}|A\prec b)p(b~\cdot\hskip-3.61371pt\succ a|A\setminus\{a\}\prec a\prec b)\geq e^{-w}|A|^{-1}|B|^{-1}.
+Proof of ( 42 ).
+Set E=\{A\setminus\{a\}\prec a\prec b\} , and
+let K run over filters of U containing b , setting
+\psi(K)=p(b~\cdot\hskip-3.61371pt\succ a|E\wedge\{\{x\in U:x\succ a\}=K\}).
+Then
+(43)
+\psi(U)=p(b~\cdot\hskip-3.61371pt\succ a|A\setminus\{a\}\prec a\prec B)=p(b\prec B\setminus\{b\}|A\prec B)
+(note \varsigma|_{A} and \varsigma|_{B} are independent under either of
+the conditioning events in ( 43 ));
+so in view of ( 40 ),
+( 42 ) will follow if we show \psi(K)\geq\psi(U) \forall K .
+But
+\psi(K) (which depends only on the subposet K of P ) is just
+e(K\setminus b)/e(K) ;
+so \psi(K)\geq\psi(U) is
+\frac{e(K\setminus b)e(U)}{e(K)e(U\setminus b)}\geq 1,
+which, since K\cup(U\setminus b)=U and K\cap(U\setminus b)=K\setminus b ,
+is given by Theorem  6.2 .
+∎
+7. Weak balance
+Here we prove Theorem  1.7 , in which: part
+(e) follows
+easily from what we already know (specifically, Theorems  2.9 and 2.10 )
+and easily implies
+(a) and (b); and for (c) and (d)
+we again use Theorem  2.10 , its
+hypothesis given by
+Claim  7.1 for (c),
+and by
+Theorem  4.6 and Lemma  5.8 for (d).
+For (e), we have (with A and x
+running over {\mathcal{A}}(P) and P , and the second “ \geq ” given by Theorem  2.9 )
+(44)
+\sum{\rm win}(x)\geq\sum{\rm win}(x)\sum_{A\ni x}\lambda_{A}=\sum\lambda_{A}\sum_{x\in A}{\rm win}(x)\geq\sum\lambda_{A}|A|^{2}\gg n,
+so Thereom  2.10 gives ( 4 ).
+To get (a) from (e), let \lambda assign weight 1 to a single antichain of size \omega(\sqrt{n}) .
+For (b), partition P into antichains A_{1},\ldots,A_{m} , with
+x\in A_{i} if i is the largest j for which there is a chain x_{1}<\cdots<x_{j}=x
+(so m=0pt(P) ),
+and let \lambda assign weight 1 to each A_{i} , yielding
+\sum\lambda_{A}|A|^{2}=\sum|A_{i}|^{2}\geq m^{-1}\left(\sum|A_{i}|\right)^{2}=n^{2}/m\gg n.
+Remark.
+The above discussion is easily adapted to give the “local” versions mentioned in
+the remark following
+Theorem  1.7 : just restrict the ranges of A and x in ( 44 )
+to \text{supp}\,(\lambda) and \cup\{A:A\in\text{supp}\,(\lambda)\} instead of {\mathcal{A}}(P) and P
+(and apply Thereom  2.10 with X=\cup\{A:A\in\text{supp}\,(\lambda)\} ).
+As noted above, part (c) of Theorem  1.7
+will follow from Theorem  2.10 once we show
+Claim 7.1 .
+For every P and x,
+\,{\rm win}(x)\geq 2h(x)/\alpha(x).
+Equivalently, with c the centroid of {\mathcal{C}}(P) ,
+(45)
+c(x)\geq H(x)/\alpha(x).
+(For the equivalence, recall from ( 30 ) that c(x)={\rm Win}(x)/2 .)
+Proof of ( 45 ) .
+It is enough to show ( 45 ) given any value of the restriction of \prec to \langle x\rangle ;
+so we may assume \langle x\rangle is a chain x_{1}<\cdots<x_{r}=x , with r=\alpha(x) .
+But in this case,
+for each i\in[r-1] ,
+c(x_{i+1})=H(x_{i+1})-\mathbb{E}Q(x_{i+1})=H(x_{i+1})-H(x_{i})\geq\mathbb{E}R(x_{i})-H(x_{i})=c(x_{i}),
+which with H(x)=\sum c(x_{i}) gives ( 45 ).
+∎
+Finally, for (d), using
+Lemma  5.8
+(and again recalling ( 30 )), we have
+e(P)~=~|{\mathcal{C}}(P)|n!~\leq~\prod(nc_{x})~=~(n/2)^{n}\prod{\rm Win}(x)~<~2^{-n}\prod{\rm win}(x);
+so e(P)^{1/n}\gg 1 (the assumption in (d) implies
+(46)
+1\ll\prod{\rm win}(x)^{1/n}\leq\sum{\rm win}(x)/n,
+and Theorem  2.10 again completes the proof.
+∎
+Remarks.
+1\ll n\prod c_{x}^{1/n}\leq\sum c_{x} .
+1. As mentioned following Lemma  5.8 , bounds similar to those in ( 36 )
+were given in [ 17 ] .
+Recall that
+the entropy of a graph G is
+(47)
+H(G)=\min\{n^{-1}\sum_{x\in V}\log(1/a_{x}):a\in{\mathcal{V}}(G)\},
+where \log=\log_{2} and {\mathcal{V}}(G) is as in ( 27 ). (Strictly speaking, this is entropy
+w.r.t. uniform measure on V .
+See [ 25 ] for the origin and [ 37 ] for a good overview.)
+With G=G(P) and a the (unique) minimizer in ( 47 ),
+the observation from [ 17 ] corresponding to ( 36 ) is
+(48)
+n!\prod a_{x}\leq e(P)\leq n^{n}\prod a_{x} .
+2. It is also possible to show—this was our original, less easy proof of
+Theorem  1.7 (d)—that the condition in (d) implies existence of
+\lambda as in (e). More generally, this is true if
+\mathcal{K}={\rm conv}(\{\mathbbm{1}_{I}:I\in{\mathcal{I}}\} with {\mathcal{I}} an ideal of 2^{V} ,
+where it says:
+if |\mathcal{K}|^{1/n}\gg 1 , then there is a fractional matching \lambda of {\mathcal{I}}
+satisfying ( 5 ) (with {\mathcal{A}} replaced by {\mathcal{I}} ).
+8. Strong balance
+Here we prove Theorem  1.5 (a)-(c).
+For this strengthening of the corresponding parts of Theorem  1.4
+we need the following general principle, of which
+[ 24 , Thm. 1] is the case k=2 .
+Theorem 8.1 .
+For k,K positive integers and \varepsilon>0 there is an M such that: for any
+[k] -valued r.v.s X_{1},\ldots,X_{M} ,
+there are distinct i_{1},\ldots,i_{k}\in[M]
+so that for any \pi\in\mathfrak{S}_{[k]} (the symmetric group on [k] ),
+|\mathbb{P}(X_{i_{\pi(1)}}<\cdots<X_{i_{\pi(k)}})-\mathbb{P}(X_{i_{1}}<\cdots<X_{i_{k}})|<\varepsilon.
+So if also \mathbb{P}(X_{i}=X_{j})<\varepsilon for all distinct i and j , then for any
+\pi\in\mathfrak{S}_{[k]} ,
+\mathbb{P}(X_{i_{\pi(1)}}<\cdots<X_{i_{\pi(k)}})>1/k!-C_{k}\varepsilon.
+To keep the focus here on Theorem  1.5 we postpone the proof of
+Theorem  8.1 to Section  10 .
+For the rest of this section we fix k , on which our constants will thus depend.
+We need the following
+immediate consequence of Theorem  8.1 .
+Corollary 8.2 .
+Suppose I_{1}\cup\cdots\cup I_{K} partitions [0,1] into intervals,
+let X\subseteq P , and define r.v.’s \xi_{x} ( x\in X ) by
+setting \xi_{x}=\ell if F(x)\in I_{\ell} .
+If |X|>M_{K,\varepsilon} and
+\mathbb{P}(\xi_{x}=\xi_{y})<\varepsilon for all distinct x,y\in X ,
+then \delta_{k}(X)>1/k!-O(\varepsilon) .
+(Here and similarly in Corollary  8.3 , “If |X|>M_{K,\varepsilon} ”
+is short for “ \exists M=M_{K,\varepsilon} such that if |X|>M .”
+For “interval” and “partition” we ignore endpoints.)
+A further specialization,
+for use in (a) and (b),
+is:
+Corollary 8.3 .
+If X\subseteq\min(P) , |X|>M_{\varepsilon} and, for some H^{*} ,
+H^{*}\leq H(x)\leq 2H^{*}\,\,\forall x\in X,
+then \delta_{k}(X)>1/k!-O(\varepsilon) .
+Proof.
+Let \nu=\min\{4H^{*}/\varepsilon,1\} . Partition [0,\nu]
+into intervals I_{1},\ldots,I_{K}
+with |I_{j}|\leq\varepsilon H^{*}/12 ( ={\rm Win}(x)/24 ; see ( 21 ))
+and K=\lceil 12\nu/(\varepsilon H^{*})\rceil\leq\lceil 48/\varepsilon^{2}\rceil
+(a function of \varepsilon ), and let I_{K+1}=[\nu,1] .
+Then for \xi_{x} ’s as in Corollary  8.2
+and distinct x,y\in X ,
+\mathbb{P}(\xi_{x}=\xi_{y})~\leq~\mathbb{P}(F(x)\geq 4H^{*}/\varepsilon)+\mathbb{P}(|F(x)-F(y)|\leq\varepsilon H^{*}/12)~<~\varepsilon/2+\varepsilon/2~=~\varepsilon,
+with the first \varepsilon/2 given by Markov’s Inequality
+and the second by Corollary  5.1 (c).
+The lemma is then given by Corollary  8.2 .
+∎
+Proofs of parts (a) and (b) of Theorem  1.5 .
+Let X=\min(P) .
+For (a), noting that H(x)\geq 1/(n+1) \forall x
+(see ( 17 )), let H^{*}_{i}=2^{i}/(n+1) for 0\leq i\leq\lceil\log_{2}(n+1)\rceil
+and X_{i}=\{x\in X:H(x)\in[H^{*}_{i},2H^{*}_{i})\} .
+Then \max|X_{i}|\gg 1 , which implies
+\delta_{k}(X)>1/k!-o(1) by Corollary  8.3 .
+For (b) we use Lemma  5.2 (a)
+(which says \mathbb{P}(f(x)=1)\leq 1/h(x) ).
+Suppose \min H(x)=\omega/(n+1) (with \omega\gg 1 ),
+let H^{*}_{i}=2^{i}\omega/(n+1) (with i again starting at 0), and define X_{i} as above.
+Then
+1=\sum_{x\in X}\mathbb{P}(f(x)=1)\leq\sum_{i}|X_{i}|/(2^{i}\omega)
+implies \max_{i}|X_{i}|\gg 1 , and we again finish using Corollary  8.3 .
+∎
+Remark.
+A related argument
+gives ( 2 ) whenever some set of minimals
+witnesses large \tau ( \tau as in( 9 )):
+Theorem 8.4 .
+If \max\{|X|^{-1}H(\varsigma|_{X}):X\subseteq\min(P)\}\gg 1 , then P satisfies ( 2 ).
+Proof of Theorem  1.5 (c).
+Fix \gamma_{0}>0 and let A be an antichain of size a=\gamma(n+1) with \gamma\geq\gamma_{0} , and
+X=\{x\in A:{\rm win}(x)>a/2\} .
+Then |X|\geq a/2 (since |A\setminus X|<a/2
+by Theorem  2.9 ) and (by ( 19 ))
+(49)
+{\rm Win}(x)>\gamma/2\,\,\,\,\forall x\in X.
+Given any fixed \varepsilon>0 , equipartition [0,1] into \lceil 24/(\varepsilon\gamma)\rceil intervals
+and define \xi_{x} ’s as in Corollary  8.3 .
+Then Corollary  5.1 (c) gives, for distinct x,y\in X ,
+\mathbb{P}(\xi_{x}=\xi_{y})~\leq~\mathbb{P}(|F(x)-F(y)|\leq\varepsilon\gamma/24)<\varepsilon,
+ansod Corollary  8.2 gives \delta_{k}(X)>1/k!-O(\varepsilon)
+provided ( |X|> ) \gamma n/2>M_{\varepsilon} .
+∎
+9. Antichain and chain
+Here we prove Theorem  1.4 (d),
+aiming for clarity without excessive formality.
+To restate: we are given P=C\sqcup A , with C a chain and A an antichain,
+and a fixed \varepsilon>0 ,
+and should show:
+(50)
+there is a K=K_{\varepsilon} such that \delta(P)>1/2-\varepsilon if |A|>K .
+Throughout this discussion x,x^{\prime} are in A and
+y,z (usually with subscripts) are in C .
+We may assume there are \hat{0},\hat{1}\in C with
+\hat{0}\leq w\leq\hat{1} \forall w\in P (this is unnecessary but convenient at ( 52 )).
+Assume for a contradiction that
+(51)
+\delta(P)\leq 1/2-\varepsilon.
+Let
+C=\{\hat{0}=y_{k}<\cdots<y_{0}=z_{0}<\cdots<z_{\ell}=\hat{1}\},
+with \max(\langle A\rangle\cap C)=\{y_{0}\} , and notice that
+y_{0}\not>x\not>z_{1} \forall x .
+We think of “cells” I_{s}=(y_{s-1},y_{s}) and J_{s}=(z_{s-1},z_{s}) ( s\geq 1 ),
+using e.g. “ x\in I_{s} ” for “ y_{s}\prec x\prec y_{s-1} .”
+Notice that
+( 51 ) implies
+(52)
+for each x there is some I_{s} or J_{t} that contains x
+with probability at least \varepsilon .
+(Otherwise, if w^{\prime}<w are consecutive in C with p(x\succ w^{\prime})\geq 1/2>p(x\succ w) ,
+then \delta_{x,w}=p(x\succ w)>1/2-\varepsilon .)
+For each x , set
+i(x)=\min\{i:x>y_{i}\}~ and ~j(x)=\min\{j:x<z_{j}\} .
+Observation 9.1 .
+For any x, each of p(x\in I_{s}) , p(x\in J_{s}) is nonincreasing in s .
+Proof (sketch).
+We show this for p(x\in J_{s}) .
+Let Q=P\cup\{z_{s-1}<x<z_{s}\} (i.e. add these relations and close transitively)
+and Q^{\prime}=P\cup\{z_{s}<x<z_{s+1}\} .
+Each of these is the disjoint union of A\setminus x and a chain with elements C\cup x ,
+say
+\{\hat{0}=w_{1}<\cdots<w_{m}=\hat{1}\} for Q and
+\{\hat{0}=w^{\prime}_{1}<\cdots<w^{\prime}_{m}=\hat{1}\} for Q^{\prime} .
+For x^{\prime}\in A\setminus x let
+\varphi(x^{\prime})=\max\{i:w_{i}<x^{\prime}\},\,\,\psi(x^{\prime})=\min\{i:w_{i}>x^{\prime}\};
+let \varphi^{\prime}(x^{\prime}) , \psi(x^{\prime}) be the corresponding indices for Q^{\prime} ;
+and check : \varphi^{\prime}(x^{\prime})=\varphi(x^{\prime}) and
+\psi^{\prime}(x^{\prime})=\left\{\begin{array}[]{ll}\psi(x^{\prime})-1&\mbox{if $j(x^{\prime})=s$},\\
+\psi(x^{\prime})&\mbox{otherwise.}\end{array}\right.
+So Q^{\prime} is (isomorphic to) Q with (possibly) some additional relations, and
+the observation follows.
+∎
+Observation 9.2 .
+For distinct x and x^{\prime} , either
+\max\{i(x),i(x^{\prime})\}-\min\{i(x),i(x^{\prime})\}\geq\varepsilon\max\{i(x),i(x^{\prime})\}
+or
+\max\{j(x),j(x^{\prime})\}-\min\{j(x),j(x^{\prime})\}\geq\varepsilon\max\{j(x),j(x^{\prime})\}.
+Proof .
+If this fails then, with i=\min\{i(x),i(x^{\prime})\} and
+j=\min\{j(x),j(x^{\prime})\} , Observation  9.1 gives
+p(y_{i}\prec x,x^{\prime}\prec z_{j})>1-2\varepsilon.
+But then
+p(x\prec x^{\prime})~\geq~p(y_{i}\prec x,x^{\prime}\prec z_{j})/2~>~1/2-\varepsilon
+and similarly for p(x^{\prime}\prec x) , yielding the contradiction
+\delta_{x,x^{\prime}}>1/2-\varepsilon .
+∎
+Let a=\max_{x}i(x) and b=\max_{x}j(x) .
+Set
+k=\log_{1-\varepsilon}(1/\varepsilon a) and partition [a] into
+intervals ((1-\varepsilon)^{i}a,(1-\varepsilon)^{i-1}a] for i\in[k] and singletons \{u\} for u\in[1/\varepsilon] .
+Partition [b] similarly (with k suitably modified) and partition [a]\times[b] into the corresponding
+“boxes.”
+By Observation  9.2 no box contains more than one pair (i(x),j(x)) , so
+(53)
+|A|\leq(\log_{1-\varepsilon}(1/\varepsilon a)+1/\varepsilon)\cdot(\log_{1-\varepsilon}(1/\varepsilon b)+1/\varepsilon).
+Now choose x with s=s(x):=i(x)+j(x) maximum.
+By ( 52 ) there is a cell I with p(x\in I)\geq\varepsilon .
+(We may, but needn’t, assume, using Observation  9.1 , that I\in\{I_{1},J_{1}\} .)
+But
+p(x\in I)\leq|A|/s
+(since wherever in C our uniform extension
+\varsigma puts the elements of A\setminus x , there are at least
+s places to insert x , at most |A| of which are in I ).
+So |A|>\varepsilon s , which, since s\geq\max\{a,b\}
+(this is all we need from s ), contradicts ( 53 ) for large
+enough A .
+∎
+10. A more general Komlós Theorem
+This will be brief since the main ideas are already in [ 24 ] .
+Proof of Theorem  8.1 .
+To avoid pointless precision, we fix \eta>0 significantly smaller than \varepsilon^{2}
+and use a\approx b for |a-b|=O(\eta) (with the implied constant independent of \varepsilon ).
+An easy application of Ramsey’s Theorem allows us to assume,
+with M as large as needed, that
+there are numbers r(\underline{j}) for \underline{j}=(j_{1},\ldots,j_{\ell})\in[K]^{k} such that
+for all i_{1}<\cdots<i_{k} in [M] ,
+(54)
+\mathbb{P}(X_{i_{\ell}}=j_{\ell}\,\,\forall\ell\in[k])\approx r(\underline{j}).
+It is then enough to show that (for large enough M )
+r(\underline{j})\approx r(j_{\pi(1)},\ldots,j_{\pi(k)})\,\,\,\forall\underline{j}\in[K]^{k} and \pi\in\mathfrak{S}_{[k]} ,
+or, since adjacent transpositions generate \mathfrak{S}_{[k]}
+(here “adjacent” is just notationally convenient),
+(55)
+\mbox{$r(\underline{j})\approx r(j_{1},\ldots,j_{s-1},j_{s+1},j_{s},j_{s+2},\ldots,j_{k})\,\,\,\forall\underline{j}\in[K]^{k}$ and $s\in[k-1]$}.
+Proof of ( 55 ).
+We may assume M=km and let I_{1}\cup\cdots\cup I_{k} partition [M]
+into intervals of size m . Set
+a(\ell,j)=m^{-1}\sum_{i\in I_{\ell}}\mathbbm{1}_{\{X_{i}=j\}}
+and notice that ( 54 ) implies
+(56)
+\mathbb{E}\prod_{\ell=1}^{k}a(\ell,j_{\ell})\approx r(\underline{j})\,\,\,\forall\underline{j}\in[K]^{k}.
+Fix \underline{j} and set \psi=\prod\{a(\ell,j_{\ell}):\ell\in[k]\setminus\{s,s+1\}\} .
+A second application of ( 54 ) gives, for any j ,
+(57)
+\mathbb{E}[\psi\cdot(a(s,j)-a(s+1,j))^{2}]=O(\eta).
+[ Because (briefly) : The l.h.s. is
+m^{-k}\left\{\sum^{\prime}\mathbb{E}[\psi\cdot\mathbbm{1}_{\{X_{i}=X_{i^{\prime}}=j\}}]-\sum^{\prime\prime}\mathbb{E}[\psi\cdot\mathbbm{1}_{\{X_{i}=X_{i^{\prime}}=j\}}]\right\},
+where the (i,i^{\prime}) ’s in \sum^{\prime} range over I_{s}^{2}\cup I_{s+1}^{2} and those in
+\sum^{\prime\prime} over (I_{s}\times I_{s+1})\cup(I_{s+1}\times I_{s}) .
+Of the m^{k} terms in each sum, all but the diagonal terms in \sum^{\prime} are
+within O(\eta) of r(j_{1},\ldots,j_{s-1},j,j,j_{s+2},\ldots,j_{k}) .
+This gives ( 57 ) if we pretend all terms are non-diagonal;
+and if, say, m>1/\eta , the effect of the 2m^{k-1}
+diagonal terms is negligible.]
+For ( 55 ) we now have,
+setting \underline{j}^{\prime}=(j_{1},\ldots,j_{s-1},j_{s+1},j_{s},j_{s+2},\ldots,j_{k}) ,
+writing \|f\| for \sqrt{\mathbb{E}f^{2}} , and with the initial “ \approx ” given by ( 56 ):
+\displaystyle|r(\underline{j})-r(\underline{j}^{\prime})|
+\displaystyle\approx
+\displaystyle|\mathbb{E}\left[\psi\cdot\left\{a(s,j_{s})a(s+1,j_{s+1})-a(s,j_{s+1})a(s+1,j_{s})\right\}\right]|
+\displaystyle\leq
+\displaystyle\mathbb{E}|\psi\cdot\left\{a(s,j_{s})(a(s+1,j_{s+1})-a(s,j_{s+1}))\right\}|
+\displaystyle\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,+\mathbb{E}|\psi\cdot\left\{a(s,j_{s+1})(a(s,j_{s})-a(s+1,j_{s}))\right\}|
+\displaystyle\leq
+\displaystyle\|\sqrt{\psi}\cdot a(s,j_{s})\|\|\sqrt{\psi}(a(s+1,j_{s+1})-a(s,j_{s+1}))\|
+\displaystyle\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,\,+\|\sqrt{\psi}\cdot a(s,j_{s+1})\|\|\sqrt{\psi}(a(s,j_{s})-a(s+1,j_{s}))\|
+\displaystyle\leq
+\displaystyle\|\sqrt{\psi}(a(s+1,j_{s+1})-a(s,j_{s+1}))\|+\|\sqrt{\psi}(a(s,j_{s})-a(s+1,j_{s}))\|
+\displaystyle=
+\displaystyle O(\sqrt{\eta})
+(where the last “ \leq ” holds because \psi and a(\cdot,\cdot) are
+in [0,1] ), and the final bound follows from ( 57 ).
+∎
+11. Examples
+Here we fill in examples promised in remarks following Theorem  1.7
+and Lemma  5.7 ,
+the first showing that Theorem  1.7 (a) is locally almost optimal,
+and the second that even a large collection of elements of P of equal average heights
+need not contain a pair with balance much better than the 1/e of ( 4 ).
+We need a pair of (fairly) standard definitions:
+the parallel and series sums of posets P and Q ,
+denoted P+Q and P\oplus Q ,
+are, respectively, the disjoint union of P and Q (with no added relations), and the
+poset obtained from P+Q by setting P<Q .
+We use C_{k} for the chain of size k .
+Example 11.1 .
+For any \varepsilon>0 , there is a poset P with antichain I satisfying |I|\gg n^{1/2-\varepsilon} and
+(58)
+\delta_{xy}\leq\varepsilon for all distinct x,y\in I .
+Proof. For I an antichain of P , call (P,I) good if ( 58 ) holds.
+It suffices to show that if (P,I) is good and m:=|P| is sufficiently large, then there is a good (Q,J)
+with |J|=2|I| and |Q|=(4+2\varepsilon)m .
+To see this, let (P^{\prime},I^{\prime}) and (P^{\prime\prime},I^{\prime\prime}) be copies of
+(P,I) , and
+(Q,J)=([P^{\prime}\oplus A^{\prime}]+[A^{\prime\prime}\oplus P^{\prime\prime}],I^{\prime}\cup I^{\prime\prime}),
+where A^{\prime} and A^{\prime\prime} are antichains of size (1+\varepsilon)m ,
+and notice that (Q,J) is good (for large enough m ),
+since P^{\prime}\prec P^{\prime\prime} with probability 1-2^{-\Omega(m)} .
+∎
+We note that a similar construction gives P and I with |I|\gg 1 and \delta_{x}\leq\varepsilon
+\forall x\in I . (It had at one time seemed plausible that a large antichain must
+contain an x with \delta_{x}>1/2-o(1) .)
+Example 11.2 .
+For any \varepsilon>0 and k there are a poset P and x_{1},\ldots,x_{k}\in P
+with H(x_{i})=1/2 \forall i and \delta_{x_{i}x_{j}}\leq 1/e+\varepsilon \forall i\neq j .
+The justification here is longer than for Example  11.1 and will skip a few routine verifications.
+We first note a pair of easy observations, whose proofs we omit.
+Given P ,
+we now use \tilde{f} for f/(|P|+1) .
+Proposition 11.3 .
+(a)
+For any \eta,\delta>0 there is an L such that if |P|\geq L and
+x\in P , then
+\mathbb{P}(|F(x)-H(x)|>\delta)<\eta.
+(b)
+For any \eta>0 there is a C such that for any P and
+x\in P ,
+\mathbb{P}(|F(x)-\tilde{f}(x)|>C/\sqrt{|P|})<\eta.
+The main point for Example  11.2 is the following construction.
+Proposition 11.4 .
+For any \eta>0 and L there are \delta>0 , P and x\in P with |P|>L , H(x)=1/2 and
+\mathbb{P}(F(x)>1/2-\delta)<1/e+\eta.
+Before proving this
+we show that it gives
+Example  11.2 .
+Let (P_{1},x_{1},\delta_{1}) be as in the proposition
+with \eta=\varepsilon/2 ;
+for i=2,\ldots,k , let (P_{i},x_{i},\delta_{i}) be as in the proposition with \eta=\varepsilon/e2
+and |P| large enough
+that \mathbb{P}(F(x_{i})<1/2-\delta_{j})<\varepsilon/2 \,\,\forall j<i (see Proposition  11.3 (a));
+and let P=P_{1}+\cdots+P_{k} . Then for 1\leq j<i\leq k ,
+\mathbb{P}(F(x_{j})>F(x_{i}))\leq\mathbb{P}(F(x_{j})>1/2-\delta_{j})+\mathbb{P}(F(x_{i})<1/2-\delta_{j})<(1/e+\varepsilon/2)+\varepsilon/2=1/e+\varepsilon.
+∎
+Proof of Proposition  11.4 .
+Since this discussion will involve several posets we now use F_{P} rather than simply F ,
+and similarly for other quantities.
+Requirements for r,a,k,l and \delta will appear below.
+Let r\gg 1 and
+let Q=C_{r} , with minimum element x .
+Then H_{Q}(x)=1/(r+1) (see ( 17 )),
+(59)
+\mathbb{P}(F_{Q}(x)>\alpha)=(1-\alpha)^{r}\,\,\,\forall\alpha\in[0,1].
+In particular \mathbb{P}(F_{Q}(x)>H_{Q}(x))\approx 1/e , and
+the goal of the rest of the construction is to preserve this behavior (more or less)
+while shifting H(x) to 1/2.
+Let
+R=Q+C_{a} and S=C_{k}\oplus R\oplus C_{l} ( S will be the P of the proposition),
+and set m=|S|=k+r+a+l . Then
+H_{R}(x)=H_{Q}(x)=1/(r+1),
+h_{S}(x)=k+h_{R}(x)=k+(r+a+1)/(r+1)=k+(r+a+1)H_{Q}(x).
+Choose (with elaboration below) r\gg 1 , a\gg r^{2}
+and k,l<3a , satisfying
+H_{S}(x)=h_{S}(x)/(m+1)=[k+(r+a+1)/(r+1)]/(m+1)=1/2
+(this is easily seen to be possible), noting that then
+(60)
+[(m+1)/2-k]/(a+r+1)=1/(r+1).
+Now aiming for the inequality in the proposition, we have
+(61)
+\mathbb{P}(F_{S}(x)>1/2-\delta)<\mathbb{P}(\tilde{f}_{S}(x)>1/2-2\delta)+\mathbb{P}(|F_{S}(x)-\tilde{f}_{S}(x)|>\delta)
+and
+(62)
+\displaystyle\mathbb{P}(\tilde{f}_{S}(x)>1/2-2\delta)
+\displaystyle=
+\displaystyle\mathbb{P}(f_{S}(x)>(m+1)(1/2-2\delta))
+\displaystyle=
+\displaystyle\mathbb{P}(f_{R}(x)>(m+1)/2-k-2(m+1)\delta)
+\displaystyle\leq
+\displaystyle\mathbb{P}\left(F_{R}(x)>\tfrac{1}{r+1}-\left[\tfrac{2(m+1)}{a+r+1}+1\right]\delta\right)+\mathbb{P}(|\tilde{f}_{R}(x)-F_{R}(x)|>\delta)
+(where ( 62 ) uses ( 60 )).
+Now choosing \delta satisfying 1/\sqrt{a}\ll\delta\ll 1/r , we find that
+the last terms in
+( 61 ) and ( 62 ) are small (say less than \eta/3 ) by Proposition  11.3 (b)
+(so we want \delta>C/\sqrt{a} for a suitable C depending on \eta ),
+while, by ( 59 ), taking r at least about 1/\eta and
+\delta<c/r for a suitably small c>0 makes the first term in
+( 62 ) less than e^{-1}+\eta/3 .
+∎
+12. Problems
+We have already seen some of these (including, in addition to
+the venerable conjectures of Section  1 ,
+the conjectures and questions of Section  2 , and Conjecture  3.1 ).
+Here we collect a few more of the many questions that arose in the course of this work.
+Though mostly originating with balance problems,
+these seem to us to be of independent interest, and serve as a
+(maybe unnecessary) reminder of how poorly we understand this whole subject.
+(We haven’t thought equally hard about all of these questions, and it could certainly be that
+some are either wrong or relatively easy.)
+We begin with a possibility that strengthens Theorem  2.3 but is weaker than
+Conjecture  2.11 .
+Conjecture 12.1 .
+For any P, {\rm gap}(P)=O(w(P)) .
+This
+would have a nice corollary which,
+amazingly, we don’t know to be true:
+(63)
+if there is an x in P
+comparable to no other element, then
+P satisfies ( 2 ).
+(It is not true that such an x must itself belong to a pair witnessing ( 2 ).)
+Derivation of ( 63 ) from Conjecture  12.1 (briefly):
+If ( 2 ) fails for P , then Theorem  1.4 (c) gives w(P)<\zeta n with \zeta=o(1) .
+But then, by Conjecture  12.1 , {\rm gap}(P)=O(\zeta n) , so there is a y\in P\setminus x
+with h(y)=(1\pm O(\zeta))n/2=(1\pm o(1))n/2 ; and \delta_{xy}>1/2-o(1) for any such y .
+∎
+For a chain
+C=\{y_{0}<\cdots<y_{m}\} , define the gap of C to be
+(64)
+{\rm gap}(C)=\max\{h(y_{1}),h(y_{2})-h(y_{1}),\ldots,h(y_{m})-h(y_{m-1}),n+1-h(y_{m})\},
+and for x\not\in C (and \varepsilon\in[0,1] ), say (x,C)
+is \varepsilon - diffuse if
+(65)
+\max\{p(x\prec y_{1}),p(y_{1}\prec x\prec y_{2}),\ldots,p(y_{m-1}\prec x\prec y_{m}),p(x\succ y_{m})\}<\varepsilon.
+Though we’re not ready to conjecture,
+as far as we know even the following very strong versions of Conjecture  12.1
+are possible.
+Question 12.2 .
+Is it true that any P contains a chain C with {\rm gap}(C)=O(w(P)) ?
+Could it be that any longest chain has this property?
+Notice that if ( 65 ) holds, then \delta_{xy}>1/2-\varepsilon for some y\in C .
+(This simple observation underlies Theorem  1.4 (d)
+[see ( 52 )], as well as, e.g., Linial’s proof of ( 1 ) for P of
+width 2 [ 29 ] .)
+Thus, the following speculations would substantially strengthen Theorem  2.7 .
+Question 12.3 .
+If w(P) is fixed and \sigma(x)\gg 1 , must
+(x,C) be o(1) -diffuse for some chain C ?
+Could this be true whenever C is a longest chain of \Pi(x) ?
+Before moving on from gaps, we mention the following explicit proposal for
+Conjecture  2.5 , saying that an X witnessing large \tau(P) can
+be found among the elements “bordering”
+any large gap.
+Conjecture 12.4 .
+If D is an ideal of P , U=P\setminus D ,
+and \min_{x\in U}h(x)-\max_{x\in D}h(x)\gg 1 then there is an X
+contained in either \max(D) or \min(U) with
+|X|^{-1}H(\varsigma|_{X})\gg 1 .
+In thinking about the present material,
+it has often seemed of interest to understand effects of small changes in P ,
+e.g. as in the next pair of suggestions (in which h_{P} etc. have the natural meanings).
+Conjecture 12.5 .
+For any P and x:
+(a)
+\,\,\,\sum_{y\neq x}\max\{h_{P}(y)-h_{P-x}(y),0\}\leq n-1.
+(b)
+\,\,\,\sum_{y\neq x}|H_{P}(y)-H_{P-x}(y)|\leq(n-1)/(n+1).
+As far as we know, (a) could still hold with the summand replaced by |h_{P}(y)-h_{P-x}(y)| .
+Both parts of Conjecture  12.5
+are exact if x=\hat{0} (or \hat{1} ), and
+true if x is minimal (or maximal).
+Here it’s important to consider global effects, since
+individual summands can be of the same order as the conjectured bounds
+(e.g. when x<y is the only relation involving x or y ).
+On the other hand, we do expect smaller local effects in
+many natural situations; for example:
+Conjecture 12.6 .
+We have |h_{P}(y)-h_{P-x}(y)|=O(1) assuming any one of:
+(a) there is a chain x=x_{0}<x_{1}<\cdots<x_{k}=y with k=\Omega(n) ;
+(b) the distance between x and y in the cover graph of P is \Omega(n) ;
+(c) \pi(x)=O(1) .
+(The cover graph is the graph on P with x and y adjacent
+if one of them covers the other.)
+As far as we know, the weaker {\rm win}(x)=O(1) could also be enough in (c).
+Our last two questions are more miscellaneous.
+As said following Theorem  1.5 , w(P)>\log n doesn’t
+imply ( 3 )
+(i.e. \delta_{k}(P)\rightarrow 1/k! ) even for k=3 .
+Question 12.7 .
+For how large a w=w(n) can one find n -element, width w posets violating ( 3 )
+for k=3 ?
+(In the other direction we know only Theorem  1.5 (c).
+At this writing we don’t know that width \omega(\log n)
+doesn’t imply \delta_{3}\rightarrow 1/6 , though we can
+give examples with width n^{1/2-o(1)} that violate ( 3 ) for k=4 .)
+Finally, we return to the frustrating Conjecture  3.1
+and offer the following precise version, which is
+tight whenever \Pi(x)\not\sim P\setminus\Pi(x) , and is,
+at least, correct for series-parallel posets (defined e.g. in [ 27 ] ).
+Conjecture 12.8 .
+For any P and x,
+(66)
+{\rm Var}(F(x))\leq\frac{{\rm Win}(x)H(x)(1-H(x))}{2+{\rm Win}(x)}.
+In particular, when x\in\min(P) (so {\rm Win}(x)=H(x)/2 ), ( 66 ) becomes
+the appealing (also unproved)
+{\rm Var}(F(x))\leq\frac{H^{2}(x)(1-H(x))}{1+H(x)}.
+References
+[1]
+H. Acan, P. Devlin and J. Kahn,
+Proof of an entropy conjecture of Leighton and Moitra
+J. Comb. Th. (A) 19 (2019), 299-308.
+[2]
+M. Aires, draft manuscript.
+[3]
+M. Aires and J. Kahn,
+Variance vs. range for linear extensions, and
+balancing extensions in posets of bounded width,
+in preparation.
+[4]
+C. Biro and W.T. Trotter,
+A combinatorial approach to height sequences in finite partially
+ordered sets, Discrete Math. 311 (2011), 563-569.
+[5]
+B. Bollobás and G.R. Brightwell,
+Convex bodies, graphs and partial orders,
+Proc. London Math. Soc. 80 (2000), 415-450.
+[6]
+G. Brightwell, Balanced pairs in partial orders,
+Discrete Math. 201 (1999), 25-52.
+[7]
+G. Brightwell, S. Felsner and W.T. Trotter,
+Balancing pairs and the cross-product conjecture,
+Order 12 (1995), 327-349.
+[8]
+G.R. Brightwell and W.T. Trotter,
+A combinatorial approach to correlation inequalities, Discrete Math. 257 (2002), 311-327.
+[9]
+S.H. Chan and I. Pak, Linear extensions of finite posets, EMS Surv. Math. Sci. (2025), 56 pp.
+[10]
+S.H. Chan, I. Pak and G. Panova,
+Sorting probability for large Young diagrams,
+Discrete Anal. 24 (2021), 57 pp.
+[11]
+S.H. Chan, I. Pak and G. Panova,
+On the cross-product conjecture for the number of linear extensions,
+Can. J. Math. 77 (2025), 535-562.
+[12]
+P. Edelman, T. Hibi and R.P. Stanley,
+A recurrence for linear extensions, Order 6 (1989), 15-18.
+[13]
+P.C. Fishburn,
+A correlational inequality for linear extensions of a poset, Order 1 (1984),
+127-137.
+[14]
+J. Friedman, A note on poset
+geometries, SIAM J. Computing 22
+(1993), 72-78.
+[15]
+R.L. Graham et al.,
+Proceedings of the Symposium on Ordered Sets, Banff, 1981 , D. Reidel, Boston, 1982.
+[16]
+B. Grünbaum,
+Partitions of mass-distributions and of convex
+bodies by hyperplanes,
+Pac. J. Math. 10 (1960), 1257-1261.
+[17]
+J. Kahn and J.H. Kim, Entropy and sorting,
+J. Comp. Sys. Sci. 51 (1995), 390-399.
+[18]
+J. Kahn and N. Linial, Balancing extensions via
+Brunn-Minkowski, Combinatorica 11 (1991),
+363-368.
+[19]
+J. Kahn and M. Saks, Balancing poset extensions, Order 1 (1984), 113-126.
+[20]
+J. Kahn and Y. Yu, Log-concave functions and poset
+probabilities, Combinatorica , 18 (1998), 85-99.
+[21]
+A. Karzanov and L. Khachiyan,
+On the conductance of order Markov chains,
+Order 8 (1991), 7-15.
+[22]
+S.S. Kislitsyn, Finite partially
+ordered sets and their associated sets of
+permutations, Matematicheskiye Zametki
+4 (1968), 511-518.
+[23]
+D.J. Kleitman and B.L. Rothschild,
+Asymptotic enumeration of partial orders on a finite set,
+Trans. AMS 205 (1975), 205-220.
+[24]
+J. Komlós, A strange pigeon-hole
+principle, Order 7 (1990), 107-113.
+[25]
+J. Körner, Coding of an information source having
+ambiguous alphabet and the entropy of graphs, 6th Prague Conference on Information Theory (1973), 411-425.
+[26]
+A.D. Korshunov, On linear extensions of partially ordered sets (in Russian),
+Trudy Inst. Mat. (Novosibirsk) 27 (1994), 34-42.
+[27]
+E.L. Lawler, Sequencing jobs to minimize total weighted completion time subject to precedence
+constraints, Ann. Discrete Math. 2 (1978) 75-90.
+[28]
+T. Leighton and A. Moitra,
+On Entropy and Extensions of Posets, manuscript 2011.
+http://people.csail.mit.edu/moitra/docs/poset.pdf.
+[29]
+N. Linial, The information theoretic
+bound is good for merging, SIAM J. Computing
+13 (1984), 795-801.
+[30]
+L. H. Loomis and H. Whitney,
+An inequality related to the isoperimetric inequality
+Bull. Amer. Math. Soc. 55 (1949), 961-962.
+[31]
+L. Lovász and S. Vempala, The geometry of logconcave functions and sampling algorithms
+Random Struct. Alg. 30 (2007), 307-358.
+[32]
+M. Meyer, Une caractérisation volumique de certains espaces normés de dimension fnie’,
+Israel J. Math. 55 (1986) 317-327.
+[33]
+I. Rival and
+[34]
+R. Schneider, Convex Bodies:
+the Brunn-Minkowski Theory , Cambridge Univ. Pr.,
+New York, 1993.
+[35]
+L.A. Shepp, The FKG inequality and some monotonicity properties of partial orders, SIAM J. Alg. Disc. Meth. 1 (1980), 295-299.
+[36]
+L.A. Shepp,
+The XYZ conjecture and the FKG inequality,
+Ann. Prob. 10 (1982), 824-827.
+[37]
+G. Simonyi,
+Graph entropy: a survey, pp. 399-441 in
+Combinatorial Optimization , (W. Cook, L. Lovász, and P. Seymour eds.),
+DIMACS Series in Discrete Mathematics and Theoretical Computer Science
+20 (1995),
+AMS.
+[38]
+G. Stachowiak, A relation between the comparability graph and the number of linear extensions,
+Order 6 (1989), 241-244.
+[39]
+R.P. Stanley, Two combinatorial applications of the Aleksandrov-Fenchel inequalities,
+J. Comb. Th. (A) 31 (1981), 56-65.
+[40]
+R.P. Stanley, Two poset polytopes,
+Disc. Comp. Geo 1 (1986), 9-23.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

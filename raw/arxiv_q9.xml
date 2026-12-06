@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/w7YWi0p/vGabyz4qnvFWqztOgsU</id>
+  <title>arXiv Query: search_query=all:"cross product conjecture"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:25:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22cross+product+conjecture%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2306.09240v1</id>
+    <title>On the cross-product conjecture for the number of linear extensions</title>
+    <updated>2023-06-15T16:23:15Z</updated>
+    <link href="https://arxiv.org/abs/2306.09240v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.09240v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove a weak version of the cross--product conjecture: ${F}(k+1,\ell) {F}(k,\ell+1) \geq (\frac12+\varepsilon) {F}(k,\ell) {F}(k+1,\ell+1)$, where ${F}(k,\ell)$ is the number of linear extensions for which the values at fixed elements $x,y,z$ are $k$ and $\ell$ apart, respectively, and where $\varepsilon&gt;0$ depends on the poset. We also prove the converse inequality and disprove the {generalized cross--product conjecture}. The proofs use geometric inequalities for mixed volumes and combinatorics of words.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-15T16:23:15Z</published>
+    <arxiv:comment>24 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Can. J. Math.-J. Can. Math. 77 (2025) 535-562</arxiv:journal_ref>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+    <arxiv:doi>10.4153/S0008414X24000087</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4153/S0008414X24000087" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.09009v3</id>
+    <title>The cross-product conjecture for width two posets</title>
+    <updated>2022-03-10T04:00:19Z</updated>
+    <link href="https://arxiv.org/abs/2104.09009v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.09009v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The cross--product conjecture (CPC) of Brightwell, Felsner and Trotter (1995) is a two-parameter quadratic inequality for the number of linear extensions of a poset $P= (X, \prec)$ with given value differences on three distinct elements in $X$. We give two different proofs of this inequality for posets of width two. The first proof is algebraic and generalizes CPC to a four-parameter family. The second proof is combinatorial and extends CPC to a $q$-analogue. Further applications include relationships between CPC and other poset inequalities, including a new $q$-analogue of the Kahn--Saks inequality.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-19T01:52:45Z</published>
+    <arxiv:comment>31 pages, 7 figures. Counterexamples to Conjecture 11.2, 11.3, and 11.4 in v2 were found, and are now included in Section 11.5 and 11.10 of v3. To appear in Trans. Amer. Math. Soc</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Trans. Amer. Math. Soc. 375 (2022), no. 8, 5923-5961</arxiv:journal_ref>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+    <arxiv:doi>10.1090/tran/8679</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/tran/8679" title="doi"/>
+  </entry>
+</feed>

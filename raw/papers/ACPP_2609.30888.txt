@@ -1,0 +1,1700 @@
+﻿
+Breaking the Infinite Barrier in the 1/3–2/3 Conjecture
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract.
+1 Introduction
+1.1 Background
+1.2 Main result
+1.3 Posets of small range
+1.4 Poset of large width
+1.5 Poset of small width and large range
+1.6 Paper structure
+2 Preliminaries for Theorem
+2.1 Preliminaries
+2.2 Case D of Brightwell–Felsner–Trotter analysis
+3 Posets of small range
+4 Proof of Theorem
+4.1 The strategy to choose the right BFT triple
+4.2 Two key lemmas for the proof of Theorem
+4.3 Completion of the proof
+5 Preliminaries for Theorem
+5.1 The order polytope and log-concave random variables
+5.2 Three auxiliary inequalities
+6 Proof of Theorem
+6.1 Proof of Proposition
+6.2 Proof of Proposition
+6.3 Proof of Proposition
+6.4 Proof of Lemma
+7 Final remarks
+7.1
+7.2
+7.3
+7.4
+References
+A Proof of Lemma
+License: arXiv.org perpetual non-exclusive license
+arXiv:2609.30888v2 [math.CO] 28 Oct 2026
+Breaking the Infinite Barrier in the \frac{1}{3} – \frac{2}{3} Conjecture
+Max Aires
+Max Aires Department of Mathematics, USC, Los Angeles, CA 90089.
+Email address: aires@usc.edu
+,
+Swee Hong Chan
+Swee Hong Chan Department of Mathematics, Rutgers University, Piscataway, NJ 08854.
+Email address: sweehong.chan@rutgers.edu
+,
+Igor Pak
+Igor Pak Department of Mathematics, UCLA, Los Angeles, CA 90095.
+Email address: pak@math.ucla.edu
+and
+Greta Panova
+Greta Panova Department of Mathematics, USC, Los Angeles, CA 90089.
+Email address: gpanova@usc.edu
+Date: October 28, 2026
+Abstract.
+The balance constant is a poset parameter measuring how well random linear extensions
+can be split according to their relative order on two elements.
+We give an \varepsilon -improvement for the balance constant over the bound by
+Brightwell, Felsner and Trotter [ BFT95 ] , for some small \varepsilon>0 .
+This is the first general result towards the \frac{1}{3} – \frac{2}{3}  conjecture in over 30 years.
+Key words and phrases:  Partially ordered sets, linear extensions,
+1/3 – 2/3 conjecture, balance constants,
+correlation inequalities, Kahn–Saks conjecture, log-concavity
+2020 Mathematics Subject Classification Primary 06A07; Secondary 05A20, 60C05
+1. Introduction
+When a major open problem remains unresolved for decades, one can certainly
+ask why that is. In most cases, there are too many plausible answers.
+But for the   \frac{1}{3} – \frac{2}{3}  conjecture ,
+there is a standard answer that has also been known for decades: while the conjecture
+is stated for finite posets, it is false for infinite posets,
+and there are no known tools which make a distinction. This infinite barrier
+has plagued the area for over 30 years, repelling numerous attempts at
+solving the conjecture. In this paper we break the infinite barrier
+by a microscopic margin.
+1.1. Background
+Let   P:=(X,\prec)  be a finite poset, where X is a finite set of size n:=|X| , and
+\prec  is a partial order on  X . We write [n]:=\{1,\ldots,n\} .
+A linear extension of P is a bijection f:X\to[n] that is order preserving:
+x\prec y  in {{P}} implies f(x)<f(y) for all x,y\in X .
+Let \mathcal{E}(P) denote the set of linear extensions of  P .
+Conjecture 1.1 ( \frac{1}{3} – \frac{2}{3}  conjecture ).
+Let   P:=(X,\prec)  be a finite poset that is not a chain. Then there exist
+elements x,y\in X , such that
+(1.1)
+\frac{1}{3}\ \leq\ {\text{\bf P}}[f(x)\hskip 1.70709pt<\hskip 1.70709ptf(y)]\ \leq\ \frac{2}{3}\,,
+where the probability is over uniform random f\in\mathcal{E}(P) .
+The conjecture is a central open problem in order theory, independently proposed by
+Kislitsyn [ Kis68 ] and Fredman [ Fre75 ] , see also [ Lin84 ] ,
+in connection to sorting with partial information.
+The simplicity and elegance of the   \frac{1}{3} – \frac{2}{3}  conjecture
+have attracted much attention, and numerous special cases of the conjecture have
+been established in the literature.
+These known special cases include: width two posets [ Lin84 ] ,
+posets with symmetries [ GHP87 ] , semiorders [ Bri89 ] , posets of height at most c\log\log n
+for a suitable absolute constant c>0   [ Fri93 ] , 6 -thin posets [ Pec08 ] ,
+N -free posets [ Zag12 ] , Young diagrams [ OS18 ] ,
+posets whose cover graph is a forest [ Zag19 ] , and posets with at most 14 elements  [ Gup26 ] . We refer to [ CP25 , \lx@sectionsign 13]
+for an introduction to the problem, additional special cases and further references.
+In a major breakthrough, Kahn and Saks  [ KS84 ] used geometric inequalities to
+show that the inequality
+( 1.1 ) holds with slightly weaker constants:
+(1.2)
+\frac{3}{11}\ \leq\ {\text{\bf P}}[f(x)\hskip 1.70709pt<\hskip 1.70709ptf(y)]\ \leq\ \frac{8}{11}\,.
+Note that   \frac{1}{3} – \frac{2}{3}  is tight for the 3 -element poset consisting of a 2 -element chain and an isolated element, so
+the bound   \frac{3}{11}\approx 0.2727<\frac{1}{3}  leaves relatively little room for
+improvement. Despite various attempts and simplifications, see e.g. [ KL91 ] and
+[ Mat02 , \lx@sectionsign 12.3] , the Kahn–Saks bound stood unimproved for a decade.
+In another major breakthrough, Brightwell, Felsner and Trotter [ BFT95 ] used both
+the combinatorial Ahlswede–Daykin inequality [ AD78 ] and
+the geometric Alexandrov–Fenchel inequalities   [ BZ88 ] to improve on the Kahn–Saks bound:
+(1.3)
+\frac{5-\sqrt{5}}{10}\ \leq\ {\text{\bf P}}[f(x)\hskip 1.70709pt<\hskip 1.70709ptf(y)]\ \leq\ \frac{5+\sqrt{5}}{10}\,.
+Note that   \frac{5-\sqrt{5}}{10}\approx 0.2764 , so this might seem an incremental
+improvement which could perhaps be improved as new poset inequalities are added to the
+mix. Yet this BFT bound remained the best known general bound prior to the present work.
+The reason the BFT bound remained unimproved for over 30 years was the infinite barrier
+that was also introduced in the original paper [ BFT95 , \lx@sectionsign 7] , where ( 1.3 )
+was extended to infinite posets. The authors then considered an example of an
+infinite Fibonacci poset (see below), first introduced in [ Bri88 ] , and
+for which ( 1.3 ) is sharp. Despite many recent developments in both geometric
+and combinatorial inequalities, the infinite barrier gave little hope for improvement,
+see e.g. [ Bri99 ] .
+1.2. Main result
+In this paper, we overcome this infinite poset barrier and obtain the first
+improvement on the bound in ( 1.3 ), as stated in the following theorem.
+Theorem 1.2 ( Breaking the infinite barrier ).
+There exists a fixed constant \varepsilon>0 , such that for every finite poset
+P:=(X,\prec)  that is not a chain, there exist
+elements x,y\in X , s.t.
+(1.4)
+\frac{5-\sqrt{5}}{10}\hskip 1.70709pt+\hskip 1.70709pt\varepsilon\ \leq\ {\text{\bf P}}[f(x)\hskip 1.70709pt<\hskip 1.70709ptf(y)]\ \leq\ \frac{5+\sqrt{5}}{10}\hskip 1.70709pt-\hskip 1.70709pt\varepsilon\,,
+where the probability is over uniform random f\in\mathcal{E}(P) .
+The constant \varepsilon can be made explicit, but is microscopically small.
+As our primary goal is to establish a separation between finite and infinite posets
+in this context, we make no attempt to optimize this constant. For simplicity, we
+omit the explicit derivation of  \varepsilon .
+The proof of Theorem  1.2 relies on three main ingredients, each of
+independent interest. Indeed, we divide the posets into three classes:
+\circ  posets of small range,
+\circ  posets of large width, and
+\circ  posets of large range and small width.
+We treat these cases completely differently: we break the infinite
+barrier for the first case, we prove the   \frac{1}{3} – \frac{2}{3}  Conjecture
+for the second case, and we use the asymptotic bound by Kahn and the first author
+[ AK25b ] , to obtain the result in the third case. We now proceed to discuss
+each case separately, give formal statements, and present the background
+(cf.  \lx@sectionsign 7.1 ).
+1.3. Posets of small range
+To state them, we first define
+the balance constant of elements x,y\in X of a finite poset P=(X,\prec) as
+\delta(P;x,y)\ :=\ \min\big\{\hskip 1.70709pt{\text{\bf P}}[f(x)<f(y)],\,{\text{\bf P}}[f(y)<f(x)]\hskip 1.70709pt\big\},
+and of the poset itself:
+\delta({{P}})\ :=\ \max_{{x,y\in X,\ x\neq y}}\hskip 1.70709pt\delta(P;x,y).
+Here and throughout the paper, the probability is over uniform random f\in\mathcal{E}({{P}}) .
+Denote   C_{\mathrm{BFT}}:=\frac{5-\sqrt{5}}{10} .
+In this notation, the \frac{1}{3} – \frac{2}{3} Conjecture asserts
+that \delta({{P}})\geq 1/3 for every finite poset {{P}} that is not a chain.
+Similarly, Theorem  1.2 says that there exists an absolute constant   \varepsilon>0  such that
+\delta({{P}})\geq C_{\mathrm{BFT}}+\varepsilon  for every such  P .
+For x\in X , let \pi(x) denote the number of elements of P incomparable to x .
+Define the range 1 1
+1
+For
+D\geq 2 , a poset {P} is called D -thin if   \pi({P})\leq D .
+We prefer range over thinness which is more standard in the literature.
+of  P as
+\pi(P)\,:=\,\max_{x\in X}\hskip 1.70709pt\pi(x).
+The first ingredient in the proof of Theorem  1.2 is
+an explicit bound on the balance constant for posets of small range.
+Theorem 1.3 ( The case of small range ).
+For an integer D\geq 2 ,
+let   P=(X,\prec)  be a finite poset that is not a chain, such that \pi(P)\leq D .
+Then:
+\delta(P)\ >\ \frac{5-\sqrt{5}}{10}\hskip 1.70709pt+\hskip 1.70709pt\eta_{D}\quad\text{where}\quad\eta_{D}\ :=\ \frac{(D+1)^{-3(D+1)}}{12}.
+We will prove Theorem  1.3 in Section  4 .
+Note that for D\leq 5 , Brightwell and Wright [ BW92 ] proved a
+stronger bound   \delta({P})\geq\frac{1}{3} , establishing the   \frac{1}{3} – \frac{2}{3}  Conjecture for such posets.
+In  [ Pec08 ] , Peczarski extended this result to D\leq 6 .
+Unfortunately, their methods break down for larger  D .
+We emphasize that the finiteness assumption in Theorem  1.3 is essential.
+Define the infinite Fibonacci poset \mathcal{F}=(X,\prec) on X=\{x_{i}:i\in\mathbb{Z}\} ,
+where x_{i}\prec x_{j} if and only if j-i\geq 2 .
+Let \mathcal{F}_{m} , where m\geq 1 , be the (finite) Fibonacci poset obtained by
+restriction of \mathcal{F} to a finite subset X_{m}:=\{x_{-m},\ldots,x_{m}\} , cf.  [ MPP18 ] . Define
+\delta(\mathcal{F};x_{i},x_{j})\,:=\,\lim_{m\to\infty}\delta(\mathcal{F}_{m};x_{i},x_{j})
+and let
+\delta({{\mathcal{F}}})\ :=\ \sup_{{i,j\in\mathbb{Z},\hskip 1.70709pti<j}}\hskip 1.70709pt\delta(\mathcal{F};x_{i},x_{j}).
+This poset satisfies   \pi({\mathcal{F}})=2 , since each element is
+incomparable with exactly two others, and yet it can be shown that
+\delta({\mathcal{F}})=C_{\mathrm{BFT}} , see  [ BFT95 , §7] . 2 2
+2
+As one would expect, we have   \max\delta(\mathcal{F}_{m};x_{i},x_{j})\geq\frac{1}{3} . This is a typical case when the order of operations matters:   \lim_{m\to\infty}\max_{i<j}\delta(\mathcal{F}_{m};x_{i},x_{j})\neq\sup_{i<j}\lim_{m\to\infty}\delta(\mathcal{F}_{m};x_{i},x_{j}) .
+Our proof builds on the approach of Brightwell–Felsner–Trotter  [ BFT95 ] ,
+which in turn builds on the approach of Kahn–Saks  [ KS84 ] .
+The original strategy is to find a special triple of elements called a BFT triple ,
+and the BFT analysis shows that it contains a pair with balance at least  C_{\mathrm{BFT}} .
+Our strategy is to improve this bound by choosing the BFT triple more carefully.
+The finite restrictions of the Fibonacci poset illustrate why this choice matters.
+Consider the restriction to X_{m} and note that
+as m\to\infty , the adjacent pairs at any fixed (i,j) , the balance constant \delta(\mathcal{F}_{m};x_{i},x_{j})\to C_{\mathrm{BFT}}\approx 0.2764 , while for the pairs   (i,j)=(m-1,m)  at the endpoints
+we have
+\delta(\mathcal{F}_{m};x_{m-1},x_{m})\to\frac{3-\sqrt{5}}{2}\approx 0.3820 .
+Thus these finite posets contain substantially better-balanced pairs near their boundaries.
+In the two-sided infinite limit, however, the endpoints recede to infinity, and these favorable pairs are lost.
+This explains the obstruction posed by the infinite example: choosing triples near the center cannot yield a uniform improvement over ( 1.3 ).
+In other words, we need a way to distinguish the better-balanced triples from those that reproduce the behavior of the infinite poset.
+Our main new tool for making this distinction is the displacement of an element from its
+position in the height order. Formally, let
+h(x)\,:=\,\mathbf{E}[f(x)]
+denote the height of x in a uniform random linear extension f\in\mathcal{E}(P) .
+Now let X=\{v_{1},\ldots,v_{n}\} , where elements v_{i} are written in nondecreasing
+order of  h . Finally, define
+d_{i}\,:=\,h(v_{i})-i\qquad\text{and}\qquad M\,:=\,\max_{1\leq i\leq n}\hskip 1.70709pt|d_{i}|\hskip 0.85355pt,
+the displacement and maximal absolute displacement , respectively.
+In \mathcal{F}_{m} , the displacement \to 0 on every element x_{i} , as m\to\infty ,
+while the maximal absolute displacement remains bounded away from zero.
+In other words, the displacement detects the boundary behavior that would disappear
+in the limit.
+Our strategy is therefore to choose a BFT triple with one of its elements attaining the
+maximum absolute displacement M . We then derive a lower bound on the best pair balance of the selected triple in terms of M .
+In turn, M admits a positive lower bound depending only on the range \pi({P}) , which explains the role of the range assumption in the theorem.
+Together, these bounds yield Theorem  1.3 .
+Establishing them accounts for most of the technical work in the proof.
+1.4. Poset of large width
+Note that the improvement over C_{\mathrm{BFT}} in Theorem  1.3 tends to zero
+as the range \pi({P}) grows:   \eta_{D}\to 0  as   D\to\infty .
+Thus, we need a completely different strategy in this case.
+Recall that the width w({P}) of a poset {P} is the maximum
+size of an antichain (set of pairwise incomparable elements of {P} ).
+Theorem 1.4 ( The case of large width ).
+There exists a universal constant K>0 , such that for
+every finite poset P=(X,\prec)  of width w(P)>K ,
+we have:
+\delta(P)\ >\ e^{-1}\hskip 1.70709pt-\hskip 1.70709pt10^{-100}.
+We prove Theorem  1.4 in Section  6 .
+Note that   e^{-1}\approx{0.3679}\hskip 1.70709pt>\hskip 1.70709pt\frac{1}{3}\hskip 0.85355pt , so the result implies the   \frac{1}{3} – \frac{2}{3}  Conjecture
+in this case.
+The constant e^{-1} in Theorem  1.4 is an artifact of our use
+of Grünbaum-type inequalities  [ Gru60 ] as the log-concavity input in the proof.
+The celebrated Kahn–Saks conjecture [ KS84 , p. 114] claims
+a stronger conclusion, that   \delta({P})\to\frac{1}{2}  as   w({P})\to\infty .
+This conjecture was recently resolved by the first author in a companion
+paper  [ Air26 ] (in fact, that paper gave an inspiration for this work),
+and the proof requires substantially more involved technical estimates.
+In particular, it replaces the log-concavity input used here with the more refined
+Komlós selection theorem of  [ AK25a , Thm. 8.1] , itself inspired by the ingenious work
+of Komlós  [ Kom90 ] .
+We present the e^{-1} bound here because it admits a much simpler proof
+and already suffices for our purposes.
+The proof of Theorem  1.4 centers on the following statistic
+of P . As before, list the elements as v_{1},\ldots,v_{n} in nondecreasing
+order of height, and define
+\gap(P)\quad:=\quad\max\bigl\{h(v_{1}),\ h(v_{i+1})-h(v_{i})\ (1\leq i<n),\ n+1-h(v_{n})\bigr\},
+the largest gap between consecutive terms of
+0,h(v_{1}),\ldots,h(v_{n}),n+1 .
+Our proof introduces two distinct, entirely new strategies for choosing a balancing pair.
+For the first strategy, we show that there exist two consecutive
+elements x,y\in X in the height order satisfying
+\delta(P;x,y)\quad\geq\quad e^{-1}-\frac{2\sqrt{3}\,\gap(P)}{w(P)}.
+This lower bound follows from a short argument combining the log-concave
+estimates of Lovász–Vempala  [ LV07 ] with the window estimates of Aires–Kahn  [ AK25a ] .
+This gives the desired bound when the ratio \gap(P)/w(P)
+is relatively small .
+For the second strategy, under some technical assumptions, we construct an antichain containing distinct elements x,y
+satisfying
+\delta(P;x,y)\quad\geq\quad e^{-1}\ -\ C\hskip 1.70709pt\frac{(\log\gap(P))^{2}}{\gap(P)},
+for some absolute constant C>0 .
+When the ratio \gap(P)/w(P) is relatively large ,
+the lower bound w(P)>K forces \gap(P) to be large as well.
+Since (\log t)^{2}/t tends to zero as t grows, this estimate
+then gives the desired lower bound.
+Constructing such an antichain accounts for the bulk of the technical
+work. In addition to the estimates of Lovász–Vempala  [ LV07 ]
+and Aires–Kahn  [ AK25a ] used above, we rely on Shepp’s
+XYZ correlation inequality   [ She82 ]
+(see also  [ AS16 , CP25 ] ) and Haqi’s remarkable recent proof of the
+Haqi–Kahn ideal inequality   [ Haq26 ] .
+1.5. Poset of small width and large range
+It remains to show that Theorem  1.2 holds for posets with small width
+and large range . This is achieved by the following theorem of Aires and
+Kahn  [ AK25b ] which gives a much stronger asymptotic bound than we need:
+Theorem 1.5 ( The case of small width and large range   [ AK25b , Thm 1.6] ).
+For all K,\epsilon>0 , there exists L=L(K,\epsilon)>0 , such that
+for every finite poset P=(X,\prec)  of width w(P)<K and range \pi(P)>L , we have:
+\delta(P)\hskip 1.70709pt>\hskip 1.70709pt\frac{1}{2}\hskip 1.70709pt-\hskip 1.70709pt\epsilon\hskip 0.85355pt.
+In other words, for posets of bounded width w(P)<K , we have:
+\pi(P)\hskip 1.70709pt\to\hskip 1.70709pt\infty\quad\ \ \Longrightarrow\quad\ \ \delta(P)\hskip 1.70709pt\to\hskip 1.70709pt\frac{1}{2}\hskip 1.70709pt.
+Clearly, by taking \epsilon=\frac{1}{6} we obtain the   \frac{1}{3} – \frac{2}{3}  Conjecture for all posets of bounded width and large enough range.
+Theorem  1.2 now follows from combining Theorem  1.3 ,
+Theorem  1.4 , and Theorem  1.5 .
+We note that all constants in Theorems  1.4 and  1.5 can be made explicit.
+We omit their values from the theorem statements for readability, as determining them is not a primary aim of this paper,
+see also  \lx@sectionsign 7.4 .
+1.6. Paper structure
+The paper is organized as follows.
+In Section  2 , we review results in the literature, and
+in Section  3 we establish new technical lemmas we need
+towards the proof of Theorem  1.3 .
+The proof of Theorem  1.3 is given in Section  4 .
+Then, in Section  5 , we review the results in the literature
+towards the proof of Theorem  1.4 . The proof itself is given in
+Section  6 . We conclude with final remarks in Section  7 .
+2. Preliminaries for Theorem  1.3
+2.1. Preliminaries
+Throughout this paper, let   P=(X,\prec)  be a finite poset,
+where X is the ground set and \prec is a partial order on X .
+Write n:=|X| and [n]:=\{1,\ldots,n\} .
+We use f to denote a uniformly random linear extension of P ,
+and P and \mathbf{E} to denote the corresponding probability measure
+and expectation, respectively.
+Let
+C_{\mathrm{BFT}}\ :=\ \frac{5-\sqrt{5}}{10}\ \approx\ {0.276393\ldots}
+We begin with a lemma that will be used repeatedly throughout the next three sections.
+Lemma 2.1 ( [ KL91 , p. 365] , [ AK25a , Cor. 5.1(b)] ).
+Let x,y be distinct elements satisfying h(x)\leq h(y) .
+Then
+{\text{\bf P}}[f(y)<f(x)]\ \leq\ 1-e^{-1}.
+This result was first proved by Kahn and Linial  [ KL91 , p. 365] via Grünbaum-type inequalities  [ Gru60 ] .
+Note that they stated the result for the case h(x)=h(y) , although their proof also covers the general case.
+A proof of the general statement appears in  [ AK25a , Cor. 5.1(b)] .
+The following consequence of Lemma  2.1 will be especially useful.
+Corollary 2.2 .
+Suppose that \delta(P)<e^{-1} . Then,
+for all distinct x,y\in X satisfying h(x)\leq h(y) ,
+\delta(P;x,y)\ =\ {\text{\bf P}}[f(y)<f(x)].
+Proof.
+Suppose to the contrary that the claim is false.
+It then follows from Lemma  2.1 that
+\delta(P;x,y)\quad=\quad{\text{\bf P}}[f(x)<f(y)]\quad\geq\quad e^{-1},
+contradicting the assumption that \delta(P)<e^{-1} .
+∎
+We now review the results of Brightwell, Felsner, and Trotter  [ BFT95 ] that will be used in the proof of Theorem  1.3 .
+For an element x of a poset {P} , the height h(x):=\mathbf{E}[f(x)] is the expected position of x in a uniformly random linear extension f of {P} .
+We call a triple (x,y,z) of distinct elements of {P} a BFT triple if these elements do not form a chain and
+h(x)\ \leq\ h(y)\ \leq\ h(z)\ \leq\ h(x)+2.
+The use of height functions in this setting goes back to the breakthrough work of Kahn and Saks  [ KS84 ] , who used pairs of incomparable elements x,y satisfying h(x)\leq h(y)\leq h(x)+1 to establish the bound
+\delta({P};x,y)\geq 3/11\approx 0.2727.
+Building on this approach, Brightwell, Felsner, and Trotter  [ BFT95 ] showed that a BFT triple (x,y,z) yields
+\max\big\{\delta({P};x,y),\hskip 1.70709pt\delta({P};x,z),\hskip 1.70709pt\delta({P};y,z)\big\}\ >\ C_{\mathrm{BFT}}\ \approx\ {0.276393\ldots}.
+In this paper, we refine this approach by showing that every finite nonchain poset {P} with at least three elements and   \pi({P})\leq D  contains a BFT triple (x,y,z) satisfying the stronger bound
+\max\big\{\delta({P};x,y),\hskip 1.70709pt\delta({P};x,z),\hskip 1.70709pt\delta({P};y,z)\big\}\ >\ C_{\mathrm{BFT}}+\frac{(D+1)^{-3(D+1)}}{12},
+thereby proving Theorem  1.3 .
+Write   u\parallel v  if u and v are incomparable in {P} .
+Following  [ BFT95 , Section 4] , and passing to the dual poset and reversing the order of the triple if necessary, we split the analysis into the following four cases:
+Case A.
+x\prec z ,   y\prec z ,  and   x\parallel y .
+Case B.
+y\prec z ,   x\parallel y ,  and   x\parallel z .
+Case C.
+x,y,z are pairwise incomparable.
+Case D.
+x\prec z ,   x\parallel y ,  and   y\parallel z .
+Cases A and B were treated in  [ BFT95 , Thms. 4.1 and 4.2] , where it was shown that
+{\text{\bf P}}[f(y)\hskip 1.70709pt<\hskip 1.70709ptf(x)]\quad\geq\quad\frac{1}{3}.
+Together with Lemma  2.1 , this gives 3 3
+3
+Note that the upper bound 2/3 for {\text{\bf P}}[f(y)<f(x)] and
+{\text{\bf P}}[f(z)<f(y)] was stated in  [ BFT95 , p. 348] .
+This bound can be deduced from their methods, although its
+justification was not given explicitly. Here we use the
+stronger upper bound 1-e^{-1} provided by
+Lemma  2.1 .
+\frac{1}{3}\quad\leq\quad{\text{\bf P}}[f(y)\hskip 1.70709pt<\hskip 1.70709ptf(x)]\quad\leq\quad 1-e^{-1}\quad<\quad\frac{2}{3}.
+Thus, in either case,   \delta({P};x,y)\geq 1/3  .
+In Case C, Brightwell, Felsner, and Trotter  [ BFT95 , Sec. 6] established the bound \delta(P)\geq C_{\mathrm{BFT}} , which is insufficient for the conclusion of Theorem  1.3 .
+Nevertheless, their argument yields the following slightly stronger bound.
+Lemma 2.3 ( Case C of BFT   [ BFT95 , §6] ).
+Let (x,y,z) be a BFT triple whose elements are pairwise incomparable.
+Then
+\max\big\{\delta(P;x,y),\hskip 1.70709pt\delta(P;y,z)\big\}\ >\ \frac{67}{242}\ \approx\ {0.27686}.
+We include the details to verify that their argument yields the bound \frac{67}{242} in Appendix  A .
+2.2. Case D of Brightwell–Felsner–Trotter analysis
+Our treatment of Case D requires new arguments involving the range \pi(P) .
+We develop these in Sections  3 and  4 ,
+building on the following quantitative analysis of Case D.
+Let (x,y,z) be a BFT triple in Case D, i.e. h(x)\leq h(y)\leq h(z)\leq h(x)+2 and
+x\prec z,\qquad x\parallel y,\qquad y\parallel z.
+For i,j\in\mathbb{Z} , let
+p(i,j)\quad:=\quad{\text{\bf P}}[f(y)-f(x)=i,\ f(z)-f(y)=j].
+We also write
+p\ :=\ {\text{\bf P}}[f(y)\hskip 1.70709pt<\hskip 1.70709ptf(x)],\qquad p^{\prime}\ :=\ {\text{\bf P}}[f(z)\hskip 1.70709pt<\hskip 1.70709ptf(y)],\qquad S\ :=\ p+p^{\prime},
+and set
+a_{1}\ :=\ p(1,1),\qquad a_{2}\ :=\ p(1,2)+p(2,1),\qquad a_{3}\ :=\ p(2,2).
+The inequalities in  [ BFT95 , (5.2), (5.5), (5.7)–(5.8)] give
+(2.1)
+\displaystyle 2a_{1}+a_{2}
+\displaystyle\ \leq\ S,
+\displaystyle 2a_{2}+2a_{3}
+\displaystyle\ \leq\ S,
+(2.2)
+\displaystyle 4a_{1}a_{3}
+\displaystyle\ \leq\ a_{2}^{2},
+\displaystyle 7
+\displaystyle\ \leq\ 9S+7a_{1}+3a_{2}+3a_{3}.
+In particular, the quadratic inequality in ( 2.2 ) follows from the special case of the cross-product inequality proved in  [ BFT95 , Thm. 3.2] ,
+and the general case of the inequality  [ BFT95 , Conj. 3.1] remains a challenging open problem.
+Let
+(2.3)
+R\quad:=\quad S-2a_{1}-a_{2}.
+Note that we have
+(2.4)
+0\ \leq\ R\ \leq\ S\ =\ p+p^{\prime}\ \leq\ 1,
+where the first inequality is because of ( 2.1 ), and the last inequality is because
+the events   \{f(y)<f(x)\}  and   \{f(z)<f(y)\}  are disjoint (because of the assumption x\prec z ).
+The next lemma shows that a lower bound for R will give an improvement to the BFT bound.
+Lemma 2.4 ( Case D of BFT ).
+Let (x,y,z) be a BFT triple satisfying Case D. Then
+(2.5)
+\max\big\{\delta(P;x,y),\hskip 1.70709pt\delta(P;y,z)\big\}\quad\geq\quad C_{\mathrm{BFT}}+\frac{R}{5+3\sqrt{5}},
+where R is as defined in ( 2.3 ).
+Moreover,
+(2.6)
+R\quad\geq\quad{\text{\bf P}}[f(x)-f(y)\geq 2]\ +\ {\text{\bf P}}[f(y)-f(z)\geq 2].
+In  [ BFT95 , §5] , only the weaker bound obtained by dropping the term involving R was used, whereas we will need to use the full strength of Lemma  2.4 in the proof of Theorem  1.3 .
+The proof of this lemma closely follows the argument in  [ BFT95 , §5] .
+Proof.
+Since x\parallel y and y\parallel z , we have S>0 .
+Set
+b_{i}\ :=\ \frac{a_{i}}{S}\quad(i=1,2,3),\qquad s\ :=\ 1-\frac{R}{S}.
+Then s\in[0,1] , and ( 2.1 )–( 2.4 ) imply
+(2.7)
+2b_{1}+b_{2}\ =\ s,\qquad b_{2}+b_{3}\ \leq\ \frac{1}{2},\qquad 4b_{1}b_{3}\ \leq\ b_{2}^{2}.
+Let F(s) (for s\in[0,1] ) be given by
+F(s)\quad:=\quad\max\left\{\frac{7}{2}s,\,\frac{7}{2}\sqrt{s^{2}+\frac{1}{4}}-\frac{1}{4}\right\}.
+Claim 2.5 .
+We have
+(2.8)
+7b_{1}+3b_{2}+3b_{3}\quad\leq\quad F(s).
+Proof.
+When b_{1}=0 , the constraint   b_{2}+b_{3}\leq 1/2  gives
+7b_{1}+3b_{2}+3b_{3}\quad=\quad 3(b_{2}+b_{3})\quad\leq\quad\frac{3}{2}.
+On the other hand, by the definition of F(s) ,
+F(s)\quad\geq\quad\frac{7}{2}\sqrt{s^{2}+\frac{1}{4}}-\frac{1}{4}\quad\geq\quad\frac{7}{2}\cdot\frac{1}{2}-\frac{1}{4}\quad=\quad\frac{3}{2}.
+Combining these bounds proves ( 2.8 ) when b_{1}=0 .
+Otherwise, write u:=b_{1}>0 .
+By ( 2.7 ), we have u\leq s/2 and
+b_{2}+b_{3}\quad\leq\quad b_{2}+\frac{b_{2}^{2}}{4u}\quad=\quad\frac{s^{2}}{4u}-u.
+It follows that
+7b_{1}+3b_{2}+3b_{3}\quad\leq\quad 7u+3\min\left\{\frac{1}{2},\,\frac{s^{2}}{4u}-u\right\}.
+The two expressions inside the minimum are equal when u is equal to
+u_{0}\quad:=\quad\frac{\sqrt{1+4s^{2}}-1}{4}.
+For 0<u\leq u_{0} , the right side is 7u+3/2 , which is increasing in u .
+For u_{0}\leq u\leq s/2 , it is 4u+3s^{2}/(4u) , which is convex in u and hence is maximized at an endpoint.
+Evaluating at   u=u_{0}  and   u=s/2  proves ( 2.8 ).
+∎
+Now, note that
+the function F is convex on [0,1] , with
+F(0)\ =\ \frac{3}{2},\qquad F(1)\ =\ \frac{7\sqrt{5}-1}{4}\ =:\ c.
+Thus F lies below the chord joining these two endpoint values, so
+F(s)\quad\leq\quad c-\left(c-\frac{3}{2}\right)(1-s).
+Combining this with ( 2.2 ) and ( 2.8 ), we obtain
+\displaystyle 7
+\displaystyle\ \leq\ 9S+S(7b_{1}+3b_{2}+3b_{3})\ \leq\ S\bigl(9+F(s)\bigr)
+\displaystyle\ \leq\ (9+c)S-\left(c-\frac{3}{2}\right)R.
+Since
+\frac{7}{2(9+c)}\ =\ C_{\mathrm{BFT}},\qquad\frac{c-3/2}{2(9+c)}\ =\ \frac{1}{5+3\sqrt{5}},
+it follows that
+\frac{S}{2}\quad\geq\quad C_{\mathrm{BFT}}+\frac{R}{5+3\sqrt{5}}.
+This implies that
+(2.9)
+\max\{p,p^{\prime}\}\quad\geq\quad\frac{S}{2}\quad\geq\ \quad C_{\mathrm{BFT}}+\frac{R}{5+3\sqrt{5}}.
+On the other hand, we have
+\max\{p,p^{\prime}\}\quad\leq\quad 1-{e^{-1}}\quad<\quad 1-\big(C_{\mathrm{BFT}}+\frac{1}{5+3\sqrt{5}}\big)\quad\leq\quad 1-\big(C_{\mathrm{BFT}}+\frac{R}{5+3\sqrt{5}}\big),
+where the first inequality is because of Lemma  2.1 , and the last inequality is because of ( 2.4 ).
+Combining this inequality with ( 2.9 ) proves ( 2.5 ).
+To prove ( 2.6 ), note that swapping adjacent incomparable elements gives
+p(-1,j)=p(1,j-1),\qquad p(j,-1)=p(j-1,1)\qquad(j\geq 2).
+Consequently,
+2a_{1}+a_{2}\quad=\quad p(-1,2)+p(-1,3)+p(2,-1)+p(3,-1).
+The four events on the right are disjoint and are contained in the two events defining S (i.e.   \{f(x)-f(y)\geq 1\}  and   \{f(y)-f(z)\geq 1\}  ).
+These two events are themselves disjoint, since x\prec z .
+Subtracting the four events from these two events immediately implies ( 2.6 ).
+∎
+3. Posets of small range
+Let D\geq 2 throughout this section.
+In this section, we start using the assumption   \pi({P})\leq D  from Theorem  1.3 .
+Recall that the range \pi(P) is the
+maximum, over x\in X , of the number of elements incomparable with x .
+We begin with the following simple lemma.
+Let S\subseteq X be a subset.
+We say that an event E is S -dependent if it is specified by a fixed collection of comparisons among elements of S , that is,
+E\ =\ \bigcap_{i=1}^{k}\{f(u_{i})<f(v_{i})\},\qquad\text{ where \ $u_{i},v_{i}\in S$ \ for all \hskip 1.70709pt$i\in[k]$\hskip 1.70709pt.}
+Write
+q_{0}\,:=\,1,\qquad q_{m}\,:=\,(D+1)^{-m(D+1)}\quad\text{for}\ \ m\geq 1,
+and note that
+(3.1)
+\eta_{D}\ =\ \frac{(D+1)^{-3(D+1)}}{12}\ =\ \frac{q_{3}}{12}\,,
+where \eta_{D} is the constant in Theorem  1.3 .
+Lemma 3.1 .
+Let {P} be a finite poset satisfying \pi({P})\leq D , and let S\subseteq X .
+Let E be an S -dependent event with {\text{\bf P}}[E]>0 . Then
+{\text{\bf P}}[E]\quad\geq\quad q_{m},
+where m:=|S| .
+Proof.
+Set
+T\ :=\ S\cup\{v\in X:\ v\parallel s\text{ for some }s\in S\},\qquad U\ :=\ X\smallsetminus T.
+The assumption on the range gives
+|T|\quad\leq\quad\sum_{s\in S}\bigl(1+\pi(s)\bigr)\quad\leq\quad m(D+1).
+Let Q be obtained from {P} by adjoining the comparisons specified by E and taking the transitive closure.
+Since {\text{\bf P}}[E]>0 , these comparisons are consistent with the partial order of {P} , so Q is a well-defined poset. We denote the strict partial orders of {P} and Q by \prec_{{P}} and \prec_{Q} , respectively.
+We first show that, for all   u,v\in U  ,
+u\hskip 1.70709pt\prec_{{Q}}\hskip 1.70709ptv\quad\Longrightarrow\quad u\hskip 1.70709pt\prec_{P}\hskip 1.70709ptv.
+Indeed,
+if   u\hskip 1.70709pt\prec_{P}\hskip 1.70709ptv  , there is nothing to prove.
+Otherwise, a path witnessing u\prec_{{Q}}v must use an added
+comparison from E , so there exists s\in S such that
+u\hskip 1.70709pt\prec_{{Q}}\hskip 1.70709pts\hskip 1.70709pt\prec_{{Q}}\hskip 1.70709ptv.
+By the definition of U , both u and v are comparable with s in {P} .
+Since Q extends {P} , these comparisons must have the same orientations in both posets.
+Hence
+u\hskip 1.70709pt\prec_{P}\hskip 1.70709pts\hskip 1.70709pt\prec_{P}\hskip 1.70709ptv,
+which implies   u\hskip 1.70709pt\prec_{P}\hskip 1.70709ptv , as desired.
+In particular, this implies that
+(3.2)
+Q[U]\quad=\quad{P}[U],
+where {P}[U] denotes the subposet induced by U , with the order inherited from \prec_{P} .
+For a finite poset R , let e(R) denote its number of linear extensions.
+It follows from ( 3.2 ) that
+(3.3)
+e(Q)\quad\geq\quad e(Q[U])\quad=\quad e({P}[U]).
+We next give an upper bound for e(P) .
+For t\in T , let
+d(t)\ :=\ \bigl|\{v\in X:v\prec_{P}t\}\bigr|.
+In any linear extension g of P , we have
+d(t)+1\quad\leq\quad g(t)\quad\leq\quad d(t)+1+\pi(t).
+Thus g(t) has at most   \pi(t)+1\leq D+1  possible values.
+Once the relative order on U is fixed, the positions g(t)
+for t\in T determine the entire linear extension, as the elements
+of U fill the remaining positions in their prescribed order.
+Consequently,
+(3.4)
+e({P})\quad\leq\quad e({P}[U])\,(D+1)^{|T|}.
+Combining ( 3.3 ) and ( 3.4 ), we therefore obtain
+{\text{\bf P}}[E]\quad=\quad\frac{e(Q)}{e({P})}\quad\geq\quad(D+1)^{-|T|}\quad\geq\quad(D+1)^{-m(D+1)}\quad=\quad q_{m},
+as desired.
+∎
+We now combine Lemma  3.1 with Lemma  2.4
+to describe the structure of BFT triples when \delta({P}) is close to C_{\mathrm{BFT}} .
+Let G({P}) denote the incomparability graph of {P} ,
+whose vertex set is X and whose edges join incomparable elements.
+An edge is a bridge if deleting it increases the number of connected components.
+For subsets V,W\subseteq X , we write   V\prec W  if every element of V precedes every element of W in {P} .
+For two distinct elements x,y\in X ,
+we say that y covers x , denoted by
+x\lessdot y  , if   x\prec y  and no element w\in X satisfies   x\prec w\prec y  .
+We use the same notation when either set consists of a single element, identifying that singleton with its element.
+Lemma 3.2 ( Structure of BFT triples ).
+Let {P} be a finite poset satisfying
+\pi({P})\ \leq\ D\qquad\text{ and }\qquad\delta({P})\ \leq\ C_{\mathrm{BFT}}+\eta_{D},
+and let (x,y,z) be a BFT triple.
+Then the following statements hold:
+(i)
+The triple (x,y,z) is in Case D;
+(ii)
+z covers x ;
+(iii)
+y is incomparable only with x and z ;
+(iv)
+The edges xy and yz are bridges of G({P}) ;
+(v)
+Writing
+L\ :=\ \{w\in X:w\prec y\},\qquad U\ :=\ \{w\in X:y\prec w\},
+we have the following partition of the ground set
+(3.5)
+X\quad=\quad L\,\sqcup\,\{x,y,z\}\,\sqcup\,U,
+and
+(3.6)
+L\cup\{x\}\quad\prec\quad U\cup\{z\}.
+Intuitively, Lemma  3.2 states that, under its hypotheses, every BFT triple induces a copy of the (2+1) poset and interacts with the rest of the poset in a highly constrained way.
+Here, (2+1) -poset is the disjoint union of a two-element chain
+and a singleton. Equivalently, it consists of three elements x,y,z
+with x\prec z and y incomparable to both x and z .
+Since the (2+1) poset itself has balance constant 1/3 , such triples are natural places to look for well-balanced pairs.
+Proof.
+We start by proving (i).
+Since D\geq 2 , we have
+\delta({P})\quad\leq\quad C_{\mathrm{BFT}}+\eta_{D}\quad\leq\quad C_{\mathrm{BFT}}+\frac{3^{-9}}{12}\quad<\quad 0.2764.
+Cases A and B, including their duals, give a pair with balance constant at least 1/3 , contradicting \delta({P})<0.2764 .
+Case C is excluded by Lemma  2.3 .
+Thus the triple is in Case D, proving (i).
+To prove (ii), suppose to the contrary that there exists w satisfying x\prec w\prec z .
+Then every linear extension g of P satisfies
+g(z)-g(x)\quad\geq\quad 2.
+Since x\parallel y and y\parallel z , the event
+\{f(x)<f(y)<f(z)\}  has positive probability (recall that f is the uniform random linear extension of P ).
+On this event, both w and y lie between x and z , so the gap is at least three.
+Taking expectations gives
+h(z)-h(x)\quad=\quad\mathbf{E}[f(z)-f(x)]\quad>\quad 2,
+contradicting the definition of a BFT triple.
+Thus   x\lessdot z  , proving (ii).
+For (iii), we first establish two consequences of the bound on \delta({P}) .
+By Lemma  2.4 ,
+C_{\mathrm{BFT}}+\frac{R}{5+3\sqrt{5}}\quad\leq\quad\delta({P})\quad\leq\quad C_{\mathrm{BFT}}+\eta_{D}.
+Consequently,
+(3.7)
+R\quad\leq\quad(5+3\sqrt{5})\eta_{D}\quad=\quad\frac{5+3\sqrt{5}}{12}\,q_{3}\quad<\quad q_{3},
+where the equality is due to ( 3.1 ), and the last inequality is due to   5+3\sqrt{5}\hskip 1.70709pt\approx\hskip 1.70709pt11.7  .
+Suppose that some linear extension g satisfies
+g(y)<g(w)<g(x)  for an element w\in X\smallsetminus\{x,y\} .
+Then the event
+E\ :=\ \{f(y)<f(w)<f(x)\}
+is \{x,y,w\} -dependent and has positive probability.
+Lemma  3.1 and ( 2.6 ) give
+q_{3}\quad\leq\quad{\text{\bf P}}[E]\quad\leq\quad{\text{\bf P}}[f(x)-f(y)\geq 2]\quad\leq\quad R,
+contradicting ( 3.7 ).
+Thus every linear extension g satisfies
+g(y)<g(x)  only if   g(x)=g(y)+1 .
+The same argument applies to the pair y,z , so
+(3.8)
+\displaystyle g(y)<g(x)
+\displaystyle\Longrightarrow\quad g(x)=g(y)+1,
+\displaystyle g(z)<g(y)
+\displaystyle\Longrightarrow\quad g(y)=g(z)+1.
+The first condition in ( 3.8 ) implies that,
+for every w\in X\smallsetminus\{x,y\} ,
+(3.9)
+w\prec y\qquad\text{or}\qquad x\prec w.
+Indeed, if neither relation holds, then there would be a linear extension g with
+g(y)<g(w)<g(x) , contradicting ( 3.8 ).
+Similarly, the second condition implies that,
+for every w\in X\smallsetminus\{y,z\} ,
+(3.10)
+w\prec z\qquad\text{or}\qquad y\prec w.
+If an element w\notin\{x,y,z\} were incomparable with y ,
+then ( 3.9 ) and ( 3.10 ) would give
+x\prec w\prec z  .
+This contradicts (ii).
+Thus y is incomparable only with x and z , proving (iii).
+We now prove (v).
+The partition in ( 3.5 ) follows from (iii).
+For w\in L , equation ( 3.10 ) gives w\prec z .
+For w\in U , equation ( 3.9 ) gives x\prec w .
+Also, L\prec U follows by transitivity through y .
+Finally, these relations, together with x\prec z , give
+L\cup\{x\}\quad\prec\quad U\cup\{z\}.
+This proves ( 3.6 ), and hence (v).
+We now prove (iv).
+By (v), there are no incomparability edges between L\cup\{x\} and U\cup\{z\} .
+By (iii), the only edges incident with y are xy and yz .
+Deleting xy therefore separates L\cup\{x\} from its complement,
+while deleting yz separates U\cup\{z\} from its complement.
+Thus both edges are bridges, proving (iv).
+∎
+4. Proof of Theorem  1.3
+In this section, we prove Theorem  1.3 .
+Throughout this section, let {P} be a finite nonchain poset satisfying   \pi({P})\leq D  .
+We may assume without loss of generality that the incomparability graph G({P}) is connected.
+Indeed, the conclusion for {P} follows from that for the subposet induced by any connected component with at least two vertices, since comparison probabilities within a component are unchanged.
+We will also assume that {P} has n\geq 3 elements, as otherwise \delta({P})=1/2 .
+4.1. The strategy to choose the right BFT triple
+Our starting point is the approach introduced by Kahn – Saks  [ KS84 ] , and refined by Brightwell–Felsner–Trotter  [ BFT95 ] .
+We list the elements of {P} as v_{1},\ldots,v_{n} in nondecreasing order of height,
+h(v_{1})\quad\leq\quad\cdots\quad\leq\quad h(v_{n}),
+breaking ties arbitrarily.
+The strategy of Brightwell–Felsner–Trotter is to find three consecutive elements (v_{k},v_{k+1},v_{k+2}) that form a BFT triple.
+Applying the arguments outlined in Section  2 to this triple then yields   \delta({P})\geq C_{\mathrm{BFT}}=\frac{5-\sqrt{5}}{10}  .
+Our strategy builds on the BFT approach by choosing the BFT triple more carefully .
+To see why the choice of triple matters, consider finite restrictions of the infinite Fibonacci poset \mathcal{F} defined in Section  1.3 :
+Let m be a positive even integer, and let \mathcal{F}_{m} be the poset with ground set \{x_{-m},x_{-m+1},\ldots,x_{m-1},x_{m}\} , with   x_{i}\prec x_{j}  if and only if   j-i\geq 2  .
+The consecutive triples centered at odd indices are all BFT triples, but some can contain much better-balanced pairs than others.
+Indeed, writing F_{k} for the Fibonacci numbers, with F_{0}=0 and F_{1}=1 , a direct count gives
+\delta(\mathcal{F}_{m};x_{i},x_{i+1})\quad=\quad\frac{F_{m+i+1}F_{m-i}}{F_{2m+2}}.
+It follows from direct calculation that, at the center ( i=0 ),
+\delta(\mathcal{F}_{m};x_{0},x_{1})\quad\longrightarrow\quad\frac{5-\sqrt{5}}{10}\quad\approx\quad 0.276393,
+whereas
+at the boundary ( i=m-1 ),
+\delta(\mathcal{F}_{m};x_{m-1},x_{m})\quad\longrightarrow\quad\frac{3-\sqrt{5}}{2}\quad\approx\quad 0.381966.
+Thus, in this case, the best-balanced pairs lie near the boundary, while choosing pairs near the center is suboptimal.
+As m\to\infty , the boundary recedes to infinity, while the balance of every adjacent pair at a fixed index converges to C_{\mathrm{BFT}} . The best-balanced pairs near the boundary are therefore lost in the limit.
+This illustrates why the 1/3 – 2/3 conjecture can fail for infinite posets and suggests how to improve the bound for finite posets:
+we must find a way to distinguish these better balanced pairs from the suboptimal ones.
+To identify promising BFT triples, we introduce the displacement of an element from its position in the height order.
+For each i\in[n] , let
+d_{i}\ :=\ h(v_{i})-i,\qquad M\ :=\ \max_{i\in[n]}|d_{i}|.
+Note that in the Fibonacci example, we have
+\big|h(x_{i})-(m+i+1)\big|\quad=\quad\frac{F_{2|i|}}{F_{2m+2}}.
+Thus the displacement at every fixed index tends to zero as m\to\infty , while its maximum absolute value is attained at the boundary and remains bounded away from zero.
+This suggests that the displacement function may help locate the better-balanced pairs that are lost in the infinite-volume limit.
+The next two lemmas make this observation rigorous.
+4.2. Two key lemmas for the proof of Theorem  1.3
+Lemma 4.1 ( Choosing a BFT triple ).
+Suppose that G({P}) is connected and n\geq 3 .
+Then there exists k\in[n-2] such that (v_{k},v_{k+1},v_{k+2}) is a BFT triple and
+\max\big\{|d_{k}|,\,|d_{k+2}|\big\}\quad=\quad M.
+Proof.
+Since the positions in a linear extension are distinct integers in [n] , we have
+d_{1}\geq 0,\qquad d_{n}\leq 0,\qquad d_{1}+d_{2}\geq 0,\qquad d_{n-1}+d_{n}\leq 0.
+It follows that either d_{i}=M for some i\leq n-2 , or d_{j}=-M for some j\geq 3 .
+Set k=i in the first case and k=j-2 in the second.
+In either case,
+h(v_{k+2})-h(v_{k})\quad=\quad 2+d_{k+2}-d_{k}\quad\leq\quad 2,
+and the displacement of one of the two endpoints has absolute value M .
+It remains to show that these three elements do not form a chain.
+Write   x:=v_{k} ,   y:=v_{k+1} ,  and   z:=v_{k+2}  and suppose that they form a chain. Then x\prec y\prec z , so every linear extension g satisfies g(z)-g(x)\geq 2 .
+The bound on the mean span would therefore force g(z)-g(x)=2 in every linear extension.
+Since G(P) is connected, there exists an element w which is incomparable with y .
+Then neither w\prec x nor z\prec w can hold.
+So there exists a linear extension g with g(x)<g(w)<g(z) .
+This implies that both w and y would lie between x and z , giving g(z)-g(x)\geq 3 , a contradiction.
+∎
+Fix the triple (x,y,z) from Lemma  4.1 .
+The next estimate uses the structural conclusions of Lemma  3.2 to obtain a lower bound for the balance of this triple in terms of M .
+Lemma 4.2 .
+Let {P} be a finite poset satisfying
+\pi({P})\ \leq\ D\qquad\text{ and }\qquad\delta({P})\ \leq\ C_{\mathrm{BFT}}+\eta_{D},
+and let (x,y,z) be a BFT triple chosen as in Lemma  4.1 .
+Then
+(4.1)
+\max\big\{\delta({P};x,y),\,\delta({P};y,z)\big\}\quad\geq\quad C_{\mathrm{BFT}}+\frac{M}{6}.
+Proof.
+Let p,p^{\prime} be given by
+p\ :=\ {\text{\bf P}}[f(y)<f(x)],\qquad p^{\prime}\ :=\ {\text{\bf P}}[f(z)<f(y)].
+It follows from Corollary  2.2 that
+\delta(P;x,y)=p,\qquad\delta(P;y,z)=p^{\prime}.
+Now, by Lemma  3.2 , the triple (x,y,z) satisfies all
+the structural conclusions stated there.
+Let L,U be as in that lemma, and let   m:=|L|+1  .
+Since L\prec y\prec U and x,y,z are consecutive in the height order, every element of L occurs before x in that order, and every element of U occurs after z .
+Thus   x=v_{m} ,   y=v_{m+1} ,  and   z=v_{m+2}  .
+We now write
+\alpha\ :=\ \mathbf{E}\bigl[|\{w\in L:f(x)<f(w)\}|\bigr],\qquad\beta\ :=\ \mathbf{E}\bigl[|\{w\in U:f(w)<f(z)\}|\bigr].
+Counting the elements before x and z now gives
+h(x)\ =\ m+p-\alpha,\qquad h(z)\ =\ m+2+\beta-p^{\prime},
+and hence
+(4.2)
+d_{m}=p-\alpha,\qquad d_{m+2}=\beta-p^{\prime}.
+The assumption   h(z)-h(x)\leq 2  therefore gives
+(4.3)
+d_{m+2}\ \leq\ d_{m}.
+Now, let
+a:=\max\{p,p^{\prime}\}=\max\bigl\{\delta(P;x,y),\,\delta(P;y,z)\bigr\}.
+Note that our assumption implies
+a\leq\delta(P)\leq C_{\mathrm{BFT}}+\eta_{D}<\frac{1}{3}  .
+For t\in[0,1/3) ,
+let V(t) be given by
+V(t):=\frac{(1-t)(1-3t)}{1-2t}.
+The following claim gives an upper and lower bound for ( 4.3 ) in terms of a and V(a) .
+Claim 4.3 .
+We have
+V(a)-a\quad\leq\quad d_{m+2}\quad\leq\quad d_{m}\quad\leq\quad a-V(a).
+Proof.
+Let
+L^{\prime}:=L\cup\{x\},\qquad U^{\prime}:=U\cup\{z\}.
+Let f_{L^{\prime}} and f_{U^{\prime}} be independent uniform linear
+extensions of P[L^{\prime}] and P[U^{\prime}] , respectively.
+Set
+r\ :=\ {\text{\bf P}}[f_{L^{\prime}}(x)=m],\qquad s\ :=\ {\text{\bf P}}[f_{U^{\prime}}(z)=1].
+By ( 3.6 ), we have
+L^{\prime}\quad\prec\quad U^{\prime}.
+Note that
+each pair of linear extensions of {P}[L^{\prime}] and {P}[U^{\prime}] gives exactly one extension of {P} in which x precedes y and y precedes z : concatenate the two extensions and insert y between them.
+There is one additional extension with y preceding x precisely when x is last in the left extension, and one with z preceding y precisely when z is first in the right extension.
+These three possibilities exhaust the linear extensions of {P} .
+Consequently,
+e({P})\quad=\quad e({P}[L^{\prime}])\hskip 1.70709pte({P}[U^{\prime}])\hskip 1.70709pt(1+r+s),
+which implies that
+p\ =\ {\text{\bf P}}[f(y)<f(x)]\ =\ \frac{r}{1+r+s},\qquad p^{\prime}\ =\ {\text{\bf P}}[f(z)<f(y)]\ =\ \frac{s}{1+r+s}.
+Since 1-p-p^{\prime}=\frac{1}{1+r+s} , we have
+r\ =\ \frac{p}{1-p-p^{\prime}}\ \leq\ \frac{a}{1-2a},\qquad s\ =\ \frac{p^{\prime}}{1-p-p^{\prime}}\leq\frac{a}{1-2a}.
+We now give a lower bound for \alpha in terms of r,s .
+First note that it follows from the definition of \alpha that
+\alpha\quad\geq\quad{\text{\bf P}}\bigl[\exists\hskip 1.70709ptw\in L\hskip 1.70709pt:\hskip 1.70709ptf(x)<f(w)\bigr].
+Now note that, the existence of   w\in L  satisfying   f(x)<f(w)  , implies that
+f(x)<f(y) .
+Conditional on the latter event, note that the induced total order on L^{\prime} by f is uniform.
+Therefore,
+\displaystyle\alpha\quad
+\displaystyle\geq\quad{\text{\bf P}}\bigl[\exists\hskip 1.70709ptw\in L\hskip 1.70709pt:\hskip 1.70709ptf(x)<f(w)\bigr]\quad=\quad{\text{\bf P}}[f(y)>f(x)]\hskip 1.70709pt{\text{\bf P}}[f_{L^{\prime}}(x)<m]
+\displaystyle=\quad(1-p)(1-r).
+The analogous argument applied to \beta gives
+\beta\ \geq\ (1-p^{\prime})(1-s).
+It follows that
+\alpha,\beta\quad\geq\quad(1-a)\left(1-\frac{a}{1-2a}\right)\quad=\quad V(a).
+Combining these bounds with
+( 4.2 ), we obtain
+\displaystyle d_{m}\ =\ p-\alpha\ \leq\ a-V(a),\qquad d_{m+2}\ =\ \beta-p^{\prime}\ \geq\ V(a)-a.
+Together with ( 4.3 ), this completes the proof of the claim.
+∎
+We now give an estimate for a-V(a) that follows from an elementary argument.
+Claim 4.4 .
+We have
+0\ \leq\ a-V(a)\ \leq\ 6\hskip 1.70709pt(a-C_{\mathrm{BFT}}).
+Proof.
+Note that it follows directly from Claim  4.3 that a\geq V(a) .
+This implies that
+5a-5a^{2}-1\hskip 1.70709pt\geq\hskip 1.70709pt0  .
+Since a<1/3 , this implies a\geq C_{\mathrm{BFT}} .
+We now have
+\displaystyle a-V(a)\quad=\quad\frac{5a-5a^{2}-1}{1-2a}\quad=\quad 5(a-C_{\mathrm{BFT}})\left(1+\frac{a-C_{\mathrm{BFT}}}{1-2a}\right).
+where the second equality uses   5C_{\mathrm{BFT}}-5C_{\mathrm{BFT}}^{2}-1=0  .
+Now note that, since C_{\mathrm{BFT}}\leq a<1/3 , we then have
+\frac{a-C_{\mathrm{BFT}}}{1-2a}\quad\leq\quad 1\ -\ 3\hskip 1.70709ptC_{\mathrm{BFT}}\quad<\quad\frac{1}{5},
+This completes the proof. ∎
+Now, it follows from
+Claim 4.3 and Claim  4.4 that
+M\ =\ \max\{|d_{m}|,|d_{m+2}|\}\ \leq\ a-V(a)\ \leq\ 6(a-C_{\mathrm{BFT}}).
+Rearranging gives
+\max\bigl\{\delta(P;x,y),\,\delta(P;y,z)\bigr\}\ =\ a\ \geq\ C_{\mathrm{BFT}}+\frac{M}{6},
+as desired.
+∎
+4.3. Completion of the proof
+Since G({P}) is connected, some element v_{j} is incomparable with v_{1} .
+The event   f(v_{j})<f(v_{1})  has positive probability and involves only two elements.
+Lemma  3.1 therefore gives
+(4.4)
+M\quad\geq\quad d_{1}\quad=\quad\sum_{j=2}^{n}{\text{\bf P}}[f(v_{j})<f(v_{1})]\quad\geq\quad q_{2}.
+(Note that finiteness is important here. It guarantees the existence of
+a first element v_{1} in the height order, whose displacement
+d_{1}=h(v_{1})-1=\sum_{j=2}^{n}{\text{\bf P}}[f(v_{j})<f(v_{1})]
+is a sum of nonnegative terms. The displacement of a general element,
+however, may involve both positive and negative contributions.
+Such a first element need not exist in an infinite poset, as illustrated
+by the infinite Fibonacci poset.)
+We may assume
+\delta({P})\ \leq\ C_{\mathrm{BFT}}+\eta_{D} , as otherwise the result is immediate.
+Choose (x,y,z) as in Lemma  4.1 .
+Lemma  4.2
+and ( 4.4 ) therefore give
+\displaystyle{\delta({P})}
+\displaystyle{\ \geq\ \max\big\{\delta({P};x,y),\,\delta({P};y,z)\big\}}
+\displaystyle{\ \geq\ C_{\mathrm{BFT}}+\frac{M}{6}\ \geq\ C_{\mathrm{BFT}}+\frac{q_{2}}{6}\ >\ C_{\mathrm{BFT}}+\frac{q_{3}}{12}\ =\ C_{\mathrm{BFT}}+\eta_{D},}
+which proves the theorem. ∎
+Remark 4.5 .
+In fact, our proof yields the slightly stronger bound for Theorem  1.3 :
+\delta(P)\ >\ \frac{5-\sqrt{5}}{10}\hskip 1.70709pt+\hskip 1.70709pt\frac{(D+1)^{-3(D+1)}}{5+3\sqrt{5}},
+where   5+3\sqrt{5}\approx 11.7082<12  .
+We retain the denominator 12 in Theorem  1.3
+for aesthetic reasons and to simplify some steps of the proof.
+5. Preliminaries for Theorem  1.4
+In this section we review results in the literature that will be used in the proof of Theorem  1.4 .
+5.1. The order polytope and log-concave random variables
+Let {P}=(X,\prec) be a finite poset with n elements.
+The order polytope of {P} , introduced by Stanley  [ Sta81 , Sta86 ] , is
+\mathcal{O}({P})\quad:=\quad\bigl\{(z_{x})_{x\in X}\in[0,1]^{X}:z_{x}\leq z_{y}\text{ whenever }x\prec y\bigr\}.
+Let   \mathbf{F}=(F_{x})_{x\in X}  be chosen uniformly from \mathcal{O}({P}) .
+The random point \mathbf{F} can be coupled with a uniformly random linear extension f of {P}
+by requiring that, almost surely,
+F_{x}<F_{y}\quad\Longleftrightarrow\quad f(x)<f(y)\qquad(x,y\in X).
+Note that
+the induced linear extension is uniform because the simplices corresponding
+to the linear extensions of {P} have equal volume.
+In particular, the comparisons among the coordinates of \mathbf{F} have the same probabilities as the corresponding comparisons in f .
+Throughout this section and the next, we use the notation
+Z_{x}\ :=\ (n+1)F_{x},\qquad\Delta(x,y)\ :=\ |h(x)-h(y)|,\qquad\dev(x,y)\ :=\ \sqrt{\operatorname{Var}(Z_{x}-Z_{y})}.
+Note that we have   \mathbf{E}[Z_{x}]=\mathbf{E}[f(x)]=h(x)  ,
+the height function of {P} .
+We will use the following folklore result that is a consequence of the Brunn–Minkowski inequality, and for which the earliest written
+reference we have found is  [ AK25a , Cor. 5.1(a)] .
+Lemma 5.1 ( Log-concave density   [ AK25a , Cor. 5.1(a)] ).
+For distinct x,y\in X ,
+the random variable Z_{x}-Z_{y} has a nondegenerate log-concave density.
+The following two elementary estimates follow from the results of Lovász and Vempala  [ LV07 , Lems. 5.4, 5.5(a), and 5.7] .
+We include a short derivation here, as our formulation differs slightly
+from the cited statements.
+Lemma 5.2 ( Log-concave estimates ).
+For every random variable V with a log-concave density, mean \mu , and standard deviation \sigma>0 ,
+(5.1)
+\min\bigl\{{\text{\bf P}}[V<0],\,{\text{\bf P}}[V>0]\bigr\}\quad\geq\quad e^{-1}-\frac{|\mu|}{\sigma},
+and
+(5.2)
+{\text{\bf P}}[|V-\mu|>t\sigma]\quad\leq\quad e^{-t+1}\qquad(t\geq 0).
+Proof.
+For ( 5.1 ), set W=(V-\mu)/\sigma , and let g be its density function.
+Applying [ LV07 , Lem. 5.4] to W and -W gives
+\min\{{\text{\bf P}}[W<0],\,{\text{\bf P}}[W>0]\}\quad=\quad\min\{{\text{\bf P}}[W\leq 0],\,{\text{\bf P}}[W\geq 0]\}\quad\geq\quad e^{-1}.
+(Since W has a density, it has no atoms, so strict and weak
+inequalities in the probability events are interchangeable.)
+Since W has mean zero and variance one, [ LV07 , Lem. 5.5(a)] gives
+g\leq 1 . Thus moving the threshold from 0 to -\mu/\sigma
+changes either probability by at most
+\int_{\min\{0,-\mu/\sigma\}}^{\max\{0,-\mu/\sigma\}}g(s)\,ds\quad\leq\quad\frac{|\mu|}{\sigma}.
+This implies
+\min\{{\text{\bf P}}[V<0],\,{\text{\bf P}}[V>0]\}\quad\geq\quad e^{-1}-\frac{|\mu|}{\sigma},
+as desired.
+For ( 5.2 ),
+we apply  [ LV07 , Lem. 5.7] to   (V-\mu)/\sigma  to get
+the stated conclusion for t>1 .
+For the case t\in[0,1] , the bound
+is trivial since e^{1-t}\geq 1 .
+∎
+5.2. Three auxiliary inequalities
+For each x\in X , let
+Q_{x}\ :=\ \max_{y\prec x}F_{y},\qquad R_{x}\ :=\ \min_{x\prec y}F_{y}{\color[rgb]{1,0,0},}
+where an empty maximum is 0 and an empty minimum is 1 .
+Let
+a_{x}\ :=\ (n+1)\mathbf{E}[F_{x}-Q_{x}]\ =\ \frac{n+1}{2}\mathbf{E}[R_{x}-Q_{x}],
+where the second equality follows because, conditional on all coordinates
+other than F_{x} , the random variable F_{x} is uniform on [Q_{x},R_{x}] ,
+so F_{x}-Q_{x} has conditional mean (R_{x}-Q_{x})/2 .
+The number 2a_{x} is known as the discrete window parameter \operatorname{win}(x)
+in the work of Aires and Kahn  [ AK25a , (6)] .
+The following lemma follows from the estimates in [ AK25a , Eq. (24), Thm. 2.9] .
+We include a short derivation here, as our formulation differs slightly
+from the cited statements.
+Lemma 5.3 ( Window estimates ).
+For distinct x,y\in X and every antichain B\subseteq X ,
+a_{x}\ \geq\ 1,\qquad\dev(x,y)\ \geq\ \frac{a_{x}}{\sqrt{3}},\qquad\sum_{x\in B}a_{x}\ \geq\ \frac{|B|^{2}}{2}.
+Proof.
+The coupling between {\mathbf{F}} and f gives
+a_{x}\ =\ \mathbf{E}\bigl[f(x)-\max_{y\prec x}f(y)\bigr]\ \geq\ 1,
+where the empty maximum is 0 .
+This proves the first claim.
+For the second claim, we use the same conditioning argument applied in [ AK25a , Eq. (24)] .
+Let \mathcal{G}=\sigma(F_{z}:z\neq x) .
+Conditional on \mathcal{G} , the variable
+F_{x} is uniform on [Q_{x},R_{x}] , and hence
+\operatorname{Var}(Z_{x}-Z_{y}\mid\mathcal{G})=(n+1)^{2}\operatorname{Var}(F_{x}\mid\mathcal{G})=\frac{(n+1)^{2}}{12}(R_{x}-Q_{x})^{2}.
+The law of total variance now gives
+\displaystyle\dev(x,y)^{2}\ =\ \operatorname{Var}(Z_{x}-Z_{y})
+\displaystyle=\mathbf{E}\bigl[\operatorname{Var}(Z_{x}-Z_{y}\mid\mathcal{G})\bigr]+\operatorname{Var}\bigl(\mathbf{E}[Z_{x}-Z_{y}\mid\mathcal{G}]\bigr)
+\displaystyle\geq\mathbf{E}\bigl[\operatorname{Var}(Z_{x}-Z_{y}\mid\mathcal{G})\bigr]
+\displaystyle=\frac{(n+1)^{2}}{12}\mathbf{E}[(R_{x}-Q_{x})^{2}]\ \geq\ \frac{a_{x}^{2}}{3},
+where the last inequality is because of Jensen’s inequality.
+For the third claim, notice that a_{x}=\operatorname{win}(x)/2 in the notation
+of  [ AK25a ] . Thus  [ AK25a , Thm. 2.9] gives
+\sum_{x\in B}a_{x}\ \geq\ \frac{n+1}{2n}|B|^{2}\ \geq\ \frac{|B|^{2}}{2},
+as desired.
+∎
+The following lemma is a consequence of the continuous form of Shepp’s XYZ inequality  [ She82 , Sec. 2] ,
+which in turn is a consequence of the classical FKG inequality  [ FKG71 ] .
+Lemma 5.4 ( Correlation inequality ).
+For all x,y,z\in X , we have
+\dev(x,z)^{2}\quad\leq\quad\dev(x,y)^{2}\ +\ \dev(y,z)^{2}.
+Proof.
+The continuous form of Shepp’s XYZ inequality  [ She82 ]
+says that the random variables   Z_{x}-Z_{y}  and   Z_{z}-Z_{y}  are positively associated.
+In particular, they have nonnegative covariance and hence
+\displaystyle\dev(x,z)^{2}
+\displaystyle\ =\ \operatorname{Var}\bigl((Z_{x}-Z_{y})-(Z_{z}-Z_{y})\bigr)
+\displaystyle\ \leq\ \operatorname{Var}(Z_{x}-Z_{y})+\operatorname{Var}(Z_{z}-Z_{y})\ =\ \dev(x,y)^{2}+\dev(y,z)^{2},
+as desired.
+∎
+The next lemma follows from the Haqi–Kahn ideal inequality ,
+formerly known as Kahn’s ideal conjecture, which was recently proved
+by Haqi  [ Haq26 , Thm. 4.1] .
+An order ideal is a subset I\subseteq X such that   x\in I  and   y\prec x  imply   y\in I  .
+We write   \max(I):=\max_{P}(I)  and   \min(J):=\min_{P}(J)  for the sets of maximal elements of {P}[I] and minimal elements of {P}[J] , respectively.
+Lemma 5.5 .
+Let I be a nonempty proper order ideal of {P} , and let   J:=X\setminus I  .
+Then
+\min_{y\in J}h(y)-\max_{x\in I}h(x)\quad\leq\quad|\max(I)|+|\min(J)|-1.
+Proof.
+Haqi–Kahn ideal inequality  [ Haq26 , Thm. 4.1] gives
+\max_{x\in I}h(x)\quad\geq\quad|I|-|\max(I)|+1.
+Applying the same inequality to J in the dual poset gives
+\min_{y\in J}h(y)\ =\ n+1-\max_{y\in J}h^{*}(y)\ \leq\ n+1-(|J|-|\min(J)|+1)\ =\ |I|+|\min(J)|,
+where h^{*} is the height function in the dual poset.
+Taking the difference of the two inequalities proves the result.
+∎
+6. Proof of Theorem  1.4
+Throughout this section, we write
+\tau\ :=\ 10^{-100},
+and we assume that the width of P satisfies
+w(P)\ >\ \frac{18432\times 3061260}{\tau^{4}}.
+We will work toward showing that   \delta(P)>e^{-1}-\tau , thereby proving Theorem  1.4 .
+We may assume without loss of generality that {P} has a unique minimum element
+and a unique maximum element, since adjoining these elements changes neither
+\delta({P}) nor w({P}) .
+We list the elements of {P} as v_{1},\ldots,v_{n} in nondecreasing
+order of height,
+h(v_{1})\quad{\leq}\quad\cdots\quad{\leq}\quad h(v_{n}),
+and write
+\gap({P})\quad:=\quad\max\bigl\{h(v_{1}),\ h(v_{i+1})-h(v_{i})\ (1\leq i<n),\ n+1-h(v_{n})\bigr\}.
+Since {P} has a minimum element and a maximum element, we have
+h(v_{1})=n+1-h(v_{n})=1  and so   \gap({P})\geq 1  .
+The proof of Theorem  1.4 uses the following two different lower bounds for \delta(P) , both of them being consequences of log-concave estimates of Lovász–Vempala (Lemma  5.2 ).
+Proposition 6.1 ( First lower bound for \delta(P) ).
+There exist distinct x,y\in X such that
+\delta(P;x,y)\quad\geq\quad e^{-1}\ -\ \frac{2\sqrt{3}\hskip 1.70709pt\gap(P)}{w(P)}.
+We will prove Proposition  6.1 in Section  6.1 .
+Note that Theorem  1.4 immediately follows from the proposition if \gap(P) is relatively small , i.e. if   \gap(P)\ <\ \tfrac{\tau}{2\sqrt{3}}\hskip 1.70709ptw(P)  .
+Thus we will assume for the rest of the proof that   \gap(P) is relatively big , i.e.
+(6.1)
+\gap(P)\ \geq\ \frac{\tau}{2\sqrt{3}}\hskip 1.70709ptw(P)\ >\ \frac{(18432\times 510210)\sqrt{3}}{\tau^{3}}.
+The second lower bound for \delta(P) requires the following notation.
+For a nonempty subset B\subseteq X , let
+H(B)\quad:=\quad\max_{x\in B}h(x)\ -\ \min_{x\in B}h(x),
+the span of the average heights in B .
+Proposition 6.2 ( Second lower bound for \delta(P) ).
+Let B\subseteq X be an antichain of P with |B|\geq 2 . Then
+there exist distinct x,y\in B such that
+\delta(P;x,y)\quad\geq\quad e^{-1}\ -\ \frac{4\sqrt{3}\hskip 1.70709ptH(B)}{|B|^{2}}.
+We will prove Proposition  6.2 in Section  6.2 .
+We will apply this proposition to an antichain B that satisfies the following properties.
+For the rest of the proof we will further assume that
+(6.2)
+\delta({P})\quad\leq\quad e^{-1}-\tau,
+as otherwise Theorem  1.4 would follow immediately.
+Proposition 6.3 ( Existence of nice antichains ).
+Under assumptions ( 6.1 ) and ( 6.2 ), there exists an antichain B satisfying
+|B|\ \geq\ \frac{\gap(P)}{4}\quad\text{ and }\quad H(B)\ \leq\ \frac{288}{\tau^{2}}\gap(P)\hskip 1.70709pt(\log\gap(P))^{2}.
+We will prove Proposition  6.3 in Section  6.3 .
+Combining Propositions  6.2 and 6.3 , we obtain
+\displaystyle\delta(P)\quad\geq\quad e^{-1}\ -\ \frac{18432\sqrt{3}}{\tau^{2}}\hskip 1.70709pt\frac{(\log\gap(P))^{2}}{\gap(P)}\quad
+\displaystyle\geq\quad e^{-1}\ -\ \frac{\tau}{510210}\left(\log\frac{(18432\cdot 510210)\sqrt{3}}{\tau^{3}}\right)^{2}
+\displaystyle\approx\quad e^{-1}\ -\ 0.999998\hskip 1.70709pt\tau\quad>\quad e^{-1}\ -\ \tau,
+where the second inequality follows from ( 6.1 ).
+We have thus proved Theorem  1.4 modulo the three propositions, whose proofs are given in the remainder of this section.
+6.1. Proof of Proposition  6.1
+Let B\subseteq X be an antichain of size w(P) .
+By the third part of Lemma  5.3 , we have
+\sum_{z\in B}a_{z}\quad\geq\quad\frac{w(P)^{2}}{2}.
+Thus there exists x\in B such that
+a_{x}\quad\geq\quad\frac{w(P)}{2}.
+Choose y adjacent to x in the height order
+v_{1},\ldots,v_{n} . By the definition of \gap(P) , we have
+\Delta(x,y)\quad\leq\quad\gap(P).
+On the other hand,
+the second part of Lemma  5.3 gives
+\dev(x,y)\quad\geq\quad\frac{a_{x}}{\sqrt{3}}\quad\geq\quad\frac{w(P)}{2\sqrt{3}}.
+By Lemma  5.1 , the random variable Z_{x}-Z_{y}
+has a log-concave density, with mean h(x)-h(y) and
+standard deviation \dev(x,y) .
+Applying Lemma  5.2 , we then obtain
+\delta(P;x,y)\quad\geq\quad e^{-1}-\frac{\Delta(x,y)}{\dev(x,y)}\quad\geq\quad e^{-1}-\frac{2\sqrt{3}\,\gap(P)}{w(P)},
+as desired. ∎
+6.2. Proof of Proposition  6.2
+Write b:=|B| , and list the elements of B as
+x_{1},\ldots,x_{b} in nondecreasing order of height.
+Let y_{i}:=x_{i+1} for i\in\{1,2,\ldots,b-1\} , and let
+y_{b}:=x_{b-1} . Then
+\sum_{i=1}^{b}\Delta(x_{i},y_{i})\quad=\quad H(B)+h(x_{b})-h(x_{b-1})\quad\leq\quad 2\hskip 1.70709ptH(B).
+On the other hand, the third part of Lemma  5.3 gives
+\sum_{i=1}^{b}a_{x_{i}}\quad\geq\quad\frac{b^{2}}{2}.
+Since a_{x_{i}} are positive by the first part of Lemma  5.3 , there exists an index j such that
+(6.3)
+\frac{\Delta(x_{j},y_{j})}{a_{x_{j}}}\quad\leq\quad\frac{\sum_{i=1}^{b}\Delta(x_{i},y_{i})}{\sum_{i=1}^{b}a_{x_{i}}}\quad\leq\quad\frac{4H(B)}{b^{2}}.
+Set x:=x_{j} and y:=y_{j} , which are distinct elements of B by the definition of y_{j} ’s.
+By Lemma  5.1 , the random variable Z_{x}-Z_{y}
+has a log-concave density, with mean h(x)-h(y) and
+standard deviation \dev(x,y) .
+We then obtain
+\displaystyle\delta(P;x,y)\quad
+\displaystyle\geq\quad e^{-1}-\frac{\Delta(x,y)}{\dev(x,y)}\quad\geq\quad e^{-1}-\frac{\sqrt{3}\,\Delta(x,y)}{a_{x}}
+\displaystyle\geq e^{-1}-\frac{4\sqrt{3}\,H(B)}{|B|^{2}},
+where the first inequality is due to ( 5.1 ), the
+second inequality is due to the second part of
+Lemma  5.3 ,
+and the third inequality is due to ( 6.3 ).
+This completes the proof.
+∎
+6.3. Proof of Proposition  6.3
+For the rest of this section, we retain assumptions
+( 6.1 ) and ( 6.2 ).
+Our goal is to find an antichain B with large size |B| and with small span H(B) .
+We first explain how the antichain is constructed, and then prove
+the estimates needed to bound the two given parameters.
+Since ( 6.1 ) implies \gap(P)>1 , there are
+consecutive elements u,v in the height order such that
+h(v)-h(u)\hskip 1.70709pt=\hskip 1.70709pt\gap(P)  .
+Set
+I\ :=\ \{x\in X:h(x)\leq h(u)\},\qquad J\ :=\ X\setminus I\ =\ \{y\in X:h(y)\geq h(v)\}.
+Note that I is a nonempty proper order ideal of P .
+The natural candidates for the antichain B are the two antichains of the following form
+(6.4)
+\max(I)\qquad\text{and}\qquad\min(J),
+where \min(S) and \max(S) denote the sets of
+minimal and maximal elements of the induced poset {P}[S] ,
+respectively.
+We call the sets in ( 6.4 ) canopy antichains . 4 4
+4
+The name comes from viewing these antichains as canopies over the
+corresponding order ideals in the poset or its dual. There are two reasons for choosing sets of this form.
+The first reason comes from the
+Haqi–Kahn ideal inequality (Lemma  5.5 ),
+which gives
+|\max(I)|+|\min(J)|-1\quad\geq\quad h(v)-h(u)\quad=\quad\gap(P).
+Thus at least one of these antichains, say \max(I) , has size at least
+\gap(P)/2 , which is twice the lower bound required in
+Proposition  6.3 .
+The second reason is a bit of wishful thinking :
+when \gap(P) is very large, say close to n , one would expect
+the average heights of elements in \max(I) to cluster near h(u) ,
+giving the antichain a small height span.
+One might hope that this remains true whenever \gap(P) is large,
+even when it is much smaller than n .
+Unfortunately, we cannot prove this directly, so we instead
+force this clustering by adding relations .
+These relations exclude elements whose average heights lie far below
+h(u) from the canopy.
+We will show that this construction produces a canopy antichain
+of size at least \gap(P)/4 . Thus we lose only a factor of 2
+in the lower bound, which still meets the requirement of
+Proposition  6.3 .
+We now build toward the proof of Proposition  6.3 .
+Set
+(6.5)
+\ell\ :=\ \frac{288}{\tau^{2}}\hskip 1.70709pt\gap({P})\hskip 1.70709pt(\log\gap({P}))^{2}.
+We want the elements in the lower canopy to have their heights in
+(h(u)-\ell,h(u)] , and the elements in the upper canopy to have their
+heights in [h(v),h(v)+\ell) .
+Thus, let Q be obtained from P by adding
+the comparisons
+(6.6)
+z\prec_{Q}u\quad\text{if }\quad h(z)\leq h(u)-\ell,\qquad\text{ and }\qquad v\prec_{Q}z\quad\text{if }\quad h(z)\geq h(v)+\ell,
+and taking the transitive closure.
+Note that
+every added comparison is oriented in increasing order
+of the heights in P , so these comparisons are consistent with \prec_{P} and thus
+Q is a poset.
+Moreover, each added comparison is between two elements
+of I or between two elements of J , so I remains
+an order ideal of Q .
+From now on, we write h_{P} and h_{Q} to distinguish
+the two height functions.
+The quantities \Delta , \dev , a_{x} , and H(B) continue
+to refer to the original poset P .
+Define
+B_{0}\ :=\ \max_{Q}(I),\qquad B_{1}\ :=\ \min_{Q}(J),
+and let B be the larger of B_{0} and B_{1} .
+Both sets are nonempty antichains of Q , and hence
+also antichains of P .
+The desired bound for H(B) now follows directly from
+the construction.
+Indeed, every z\in I with   h_{P}(z)\leq h_{P}(u)-\ell  lies below u in Q , and therefore cannot belong to B_{0} .
+The analogous observation applies to B_{1} , giving
+\displaystyle h_{P}(u)-\ell
+\displaystyle\ <\ h_{P}(z)\ \leq\ h_{P}(u)
+\displaystyle\text{for all }z\in B_{0},
+\displaystyle h_{P}(v)
+\displaystyle\ \leq\ h_{P}(z)\ <\ h_{P}(v)+\ell
+\displaystyle\text{for all }z\in B_{1}.
+Consequently,
+(6.7)
+H(B_{0})\leq\ell\qquad\text{ and }\qquad H(B_{1})\leq\ell.
+It remains to prove that |B|\geq\gap(P)/4 .
+This requires the following lemma.
+Lemma 6.4 .
+Under assumptions ( 6.1 ) and ( 6.2 ),
+\min_{t\in J}h_{Q}(t)-\max_{s\in I}h_{Q}(s)\quad\geq\quad\frac{\gap(P)}{2}.
+We remark that the constant 1/2 on the right-hand side of
+Lemma  6.4 can be replaced by a constant
+much closer to 1 , but the stated bound suffices for our purposes.
+We briefly postpone the proof of Lemma  6.4
+to show how it completes the proof of Proposition  6.3 .
+We return to the proof of the lemma immediately afterward.
+Proof of Proposition  6.3 .
+Since I is a nonempty proper order ideal of Q ,
+the Haqi–Kahn ideal inequality (Lemma  5.5 ) applied in Q (rather than in P ), gives
+|B_{0}|+|B_{1}|-1\quad\geq\quad\min_{t\in J}h_{Q}(t)-\max_{s\in I}h_{Q}(s)\quad\geq\quad\frac{\gap(P)}{2},
+where the last inequality is
+due to Lemma  6.4 .
+It then follows that
+|B|\quad\geq\quad\frac{|B_{0}|+|B_{1}|}{2}\quad\geq\quad\frac{\gap(P)}{4}.
+Also, B is an antichain of P , and
+( 6.7 ) gives
+H(B)\quad\leq\quad\ell\quad=\quad\frac{288}{\tau^{2}}\gap(P)(\log\gap(P))^{2}.
+This proves the proposition.
+∎
+It remains only to prove Lemma  6.4 ,
+whose proof is given in the next subsection.
+6.4. Proof of Lemma  6.4
+The intuition behind Lemma  6.4 is that
+the additional relations defining Q already hold with very high
+probability in a uniformly random linear extension of P .
+Since passing from P to Q amounts to conditioning on these relations,
+we thus expect the differences of average heights to change only slightly.
+Making this intuition rigorous requires the following three technical lemmas.
+Lemma 6.5 .
+Under assumption ( 6.2 ), we have,
+for all distinct x,y\in X ,
+(6.8)
+\displaystyle\frac{\Delta(x,y)}{\tau}\quad
+\displaystyle\geq\quad\dev(x,y),\quad\text{ and }
+(6.9)
+\displaystyle{\Delta(x,y)}\quad
+\displaystyle\geq\quad\frac{\tau}{\sqrt{3}}.
+Proof.
+By Lemma  5.1 , the random variable Z_{x}-Z_{y}
+has a log-concave density, mean h_{P}(x)-h_{P}(y) , and
+standard deviation \dev(x,y) .
+Thus ( 5.1 ) and
+( 6.2 ) give
+e^{-1}-\frac{\Delta(x,y)}{\dev(x,y)}\ \leq\ \delta(P;x,y)\ \leq\ \delta(P)\ \leq\ e^{-1}-\tau,
+from which ( 6.8 ) follows.
+Lemma  5.3 then gives
+1\ \leq\ a_{x}\ \leq\ \sqrt{3}\,\dev(x,y)\ \leq\ \frac{\sqrt{3}}{\tau}\Delta(x,y),
+which proves ( 6.9 ).
+∎
+Lemma 6.6 .
+Under assumption ( 6.2 ), we have,
+for all x,y\in X ,
+\dev(x,y)^{2}\quad\leq\quad\frac{\gap(P)\Delta(x,y)}{\tau^{2}}.
+Proof.
+The lemma follows immediately if x=y , so we assume that x and y are distinct.
+Let i,j\in[n] be such that x=v_{i} and y=v_{j} , and without loss of generality we assume i<j .
+Repeated applications of Lemma  5.4 ,
+followed by ( 6.8 ), give
+\displaystyle\dev(v_{i},v_{j})^{2}\quad\leq\quad\sum_{k=i}^{j-1}\dev(v_{k},v_{k+1})^{2}\quad\leq\quad\frac{1}{\tau^{2}}\sum_{k=i}^{j-1}\bigl(h_{P}(v_{k+1})-h_{P}(v_{k})\bigr)^{2}
+\displaystyle\quad\leq\quad\frac{\gap(P)}{\tau^{2}}\sum_{k=i}^{j-1}\bigl(h_{P}(v_{k+1})-h_{P}(v_{k})\bigr)\quad=\quad\frac{\gap(P)}{\tau^{2}}\bigl(h_{P}(v_{j})-h_{P}(v_{i})\bigr),
+as desired.
+∎
+We now estimate the probability that the added comparisons in ( 6.6 )
+fail.
+Recall that \mathcal{O}(P) is the order polytope of P .
+Let \mathbf{F} be a random point of \mathcal{O}(P) ,
+and
+let E be the event that all comparisons in
+( 6.6 ) hold in \mathbf{F} .
+Lemma 6.7 .
+Under assumptions ( 6.1 ) and ( 6.2 ),
+{\text{\bf P}}[E^{c}]\quad\leq\quad\frac{10\hskip 1.70709pte\hskip 1.70709pt(1+\sqrt{3})}{\tau^{3}}\gap({P})^{-5}.
+Proof.
+Let x,y be any elements satisfying h_{{P}}(y)>h_{{P}}(x) .
+Let V:=Z_{y}-Z_{x} .
+Note that V has mean
+\Delta(x,y)=h_{P}(y)-h_{P}(x)>0 and standard deviation \dev(x,y) .
+Applying ( 5.2 ) with
+t=\Delta(x,y)/\dev(x,y)  gives
+\displaystyle{\text{\bf P}}[Z_{y}<Z_{x}]\quad
+\displaystyle=\quad{\text{\bf P}}[V<0]\quad\leq\quad{\text{\bf P}}[|V-\Delta(x,y)|>\Delta(x,y)]
+\displaystyle\leq\quad\exp\left(1-\frac{\Delta(x,y)}{\dev(x,y)}\right).
+Applying Lemma  6.6 then gives us
+(6.10)
+{\text{\bf P}}[Z_{y}<Z_{x}]\quad\leq\quad\exp\left(1-\tau\sqrt{\frac{\Delta(x,y)}{\gap({P})}}\right).
+We now sum this bound over the added comparisons and group
+them according to their height differences.
+By the union bound,
+{\text{\bf P}}[E^{c}]\ \leq\ \sum_{{h_{{P}}(z)\leq h_{{P}}(u)-\ell}}{\text{\bf P}}[Z_{u}<Z_{z}]+\sum_{{h_{{P}}(z)\geq h_{{P}}(v)+\ell}}{\text{\bf P}}[Z_{z}<Z_{v}].
+We now group the terms in the sums in the following way:
+For the first family, take (x,y):=(z,u) ; for the second,
+take (x,y):=(v,z) .
+Then,
+group the comparisons in each family according to
+j\gap({P})\ \leq\ \Delta(x,y)\ <\ (j+1)\gap({P}).
+For each fixed j , this condition places {h_{{P}}(z)} in an interval
+of length \gap({P}) .
+Now note that it follows from
+( 6.9 ) that the heights of any two distinct
+elements differ by at least \tau/\sqrt{3} .
+This implies that every interval of length
+\gap({P}) contains the heights of at most
+1+(\sqrt{3}/\tau)\hskip 1.70709pt\gap({P})  elements.
+Moreover, ( 6.10 ) gives
+{\text{\bf P}}[Z_{y}<Z_{x}]\ \leq\ \exp\left(1-\tau\sqrt{\frac{\Delta(x,y)}{\gap({P})}}\right)\ \leq\ e^{1-\tau\sqrt{j}}.
+Every added comparison satisfies \Delta(x,y)\geq\ell ,
+so its interval index is at least
+j_{0}\ :=\ \left\lfloor\frac{\ell}{\gap({P})}\right\rfloor.
+Summing over these intervals and accounting for both families,
+we obtain
+{\text{\bf P}}[E^{c}]\ \leq\ 2\hskip 1.70709pte\left(1+\frac{\sqrt{3}\gap({P})}{\tau}\right)\sum_{j\geq j_{0}}e^{-\tau\sqrt{j}}.
+Comparison with an integral gives
+\displaystyle\sum_{j\geq j_{0}}e^{-\tau\sqrt{j}}
+\displaystyle\quad\leq\quad e^{-\tau\sqrt{j_{0}}}+\int_{j_{0}}^{\infty}e^{-\tau\sqrt{t}}\,dt\quad=\quad\left(1+\frac{2\sqrt{j_{0}}}{\tau}+\frac{2}{\tau^{2}}\right)e^{-\tau\sqrt{j_{0}}}
+\displaystyle\quad=\quad\frac{e^{-\tau\sqrt{j_{0}}/2}}{\tau^{2}}\left(\tau^{2}e^{-\tau\sqrt{j_{0}}/2}+2(\tau\sqrt{j_{0}}+1)\hskip 1.70709pte^{-\tau\sqrt{j_{0}}/2}\right)\quad\leq\quad\frac{5}{\tau^{2}}\hskip 1.70709pte^{-\tau\sqrt{j_{0}}/2},
+where the last inequality uses   \tau<1  and
+(t+1)\hskip 1.70709pte^{-t/2}\hskip 1.70709pt\leq\hskip 1.70709pt2  for   t:=\tau\sqrt{j_{0}}\geq 0  .
+Now note that the definition of \ell in ( 6.5 ) gives
+\sqrt{j_{0}}\quad=\quad\sqrt{\left\lfloor\frac{288}{\tau^{2}}\hskip 1.70709pt(\log\gap({P}))^{2}\right\rfloor}\quad\geq\ \quad\sqrt{\frac{144}{\tau^{2}}\hskip 1.70709pt(\log\gap({P}))^{2}}\quad\geq\quad\frac{12}{\tau}\log\gap({P}),
+where we use the assumption that   \gap(P)\geq 2  (which follows from ( 6.1 )) in the first inequality.
+Since \gap({P})\geq 1 and \tau<1 , it follows that
+\displaystyle{\text{\bf P}}[E^{c}]\quad\leq\quad\frac{10\hskip 1.70709pte\hskip 1.70709pt(1+\sqrt{3})}{\tau^{3}}\gap({P})\hskip 1.70709pte^{-\tau\sqrt{j_{0}}/2}\quad\leq\quad\frac{10\hskip 1.70709pte\hskip 1.70709pt(1+\sqrt{3})}{\tau^{3}}\gap({P})^{-5}.
+This proves the lemma.
+∎
+We are now ready to prove Lemma  6.4 .
+Proof of Lemma  6.4 .
+Recall that \mathbf{F} is a random point of \mathcal{O}(P) ,
+and
+that E is the event that all comparisons in
+( 6.6 ) hold in \mathbf{F} .
+Note that
+conditioning \mathbf{F} on E makes it uniform on \mathcal{O}(Q) .
+The ground set is unchanged, so the normalization
+Z_{x}=(n+1)F_{x}  is the same for both posets.
+In particular,
+h_{Q}(x)\quad=\quad\mathbf{E}[Z_{x}\mid E].
+For any square-integrable random variable V ,
+Cauchy–Schwarz gives
+(6.11)
+\bigl|\mathbf{E}[V\mid E]-\mathbf{E}[V]\bigr|\quad=\quad\frac{|\operatorname{Cov}(V,\mathbf{1}_{E})|}{{\text{\bf P}}[E]}\quad\leq\quad\sqrt{\operatorname{Var}(V)}\sqrt{\frac{{\text{\bf P}}[E^{c}]}{1-{\text{\bf P}}[E^{c}]}}.
+On the other hand, plugging the lower bound for \gap(P) in assumption ( 6.1 ) into Lemma  6.7 , we get
+\displaystyle{\text{\bf P}}[E^{c}]
+\displaystyle\quad<\quad\frac{10e(1+\sqrt{3})\,\tau^{12}}{(18432\cdot 510210\sqrt{3})^{5}}\quad\approx\quad(0.26\times 10^{-1048})\hskip 1.70709pt\frac{\tau^{2}}{\tau^{2}+{4}}\quad<\quad\frac{\tau^{2}}{\tau^{2}+{4}},
+which implies
+\sqrt{\frac{{\text{\bf P}}[E^{c}]}{1-{\text{\bf P}}[E^{c}]}}\ \leq\ \frac{\tau}{2}.
+Plugging this into ( 6.11 ) gives us
+(6.12)
+\bigl|\mathbf{E}[V\mid E]-\mathbf{E}[V]\bigr|\quad\leq\quad\frac{\tau}{2}\hskip 1.70709pt\sqrt{\operatorname{Var}(V)}.
+Now let   V:=Z_{t}-Z_{s}  for s\in I and t\in J .
+Since s\in I and t\in J , we have
+{\Delta(s,t)\ =\ h_{{P}}(t)-h_{{P}}(s)\ \geq\ h_{{P}}(v)-h_{{P}}(u)\ =\ \gap({P}).}
+We then have
+\displaystyle h_{Q}(t)-h_{Q}(s)\quad=\quad\mathbf{E}[V\mid E]\quad\geq\quad\Delta(s,t)\ -\ \frac{\tau}{2}\sqrt{\operatorname{Var}(V)}
+\displaystyle\quad\geq\quad\Delta(s,t)-\frac{\sqrt{\gap({P})\Delta(s,t)}}{2}\quad\geq\quad\frac{\Delta(s,t)}{2}\quad\geq\quad\frac{\gap({P})}{2},
+where the first inequality is due to ( 6.12 ),
+the second inequality is due to Lemma  6.6 ,
+the third and fourth inequalities are because \Delta(s,t)\geq\gap({P}) .
+This completes the proof.
+∎
+7. Final remarks
+7.1.
+To give a quick summary, the proof of Theorem  1.2 draws on
+log-concavity arising from
+deep results in convex geometry  [ Sta89 , KS84 , BFT95 ] ,
+combinatorial counting arguments in the spirit of  [ CPP25 ] ,
+and Shepp’s XYZ correlation inequality  [ She82 ] .
+These are combined with the geometry of order polytopes,
+the window estimates in  [ AK25a ] ,
+probabilistic conditioning, and Haqi’s recent proof of the
+Haqi–Kahn ideal inequality  [ Haq26 ] .
+It is perhaps somewhat surprising to see so many different tools and techniques
+from across the area come together in the proof of such a small numerical
+improvement to break the infinite barrier.
+This brings to mind the following quote by Gian-Carlo Rota, from one
+of his last publications:
+“The solution [...] always comes as
+an unexpected application of theories that were previously developed without a
+specific purpose, theories whose effectiveness was at first thought to be highly
+questionable.” [ Rota98 ] .
+7.2.
+The proof of Theorem  1.5 in [ AK25b ] combines two key ideas: (1) every poset of large range
+must contain an element x whose position f(x) in a uniformly random
+linear extension has large variance, and (2) every such element in a poset
+of bounded width belongs to a relatively balanced pair.
+The first assertion is by far the harder to establish: an element
+with large range need not be one whose position has large variance.
+Nevertheless, such an element can be found in the union of a maximal
+pair of sets with no comparabilities between them. The proof relies
+on a reduction to a special class of posets of width two, followed
+by a careful analysis of their linear extensions. For the second
+assertion, repeated applications of the XYZ inequality  [ She82 ] show that
+an element in a poset of bounded width that belongs to no relatively
+balanced pair must have bounded variance.
+Both parts make use of various correlation and log-concavity inequalities.
+7.3.
+While the \frac{1}{3} – \frac{2}{3}  Conjecture may seem like an
+ultimate result in the area, the Kahn–Saks Conjecture   \delta(P)\to\frac{1}{2}  as   w(P)\to\infty  resolved in [ Air26 ] , is much more natural.
+Indeed, it was shown by Aigner [ Aig85 ] that for width 2 posets the equality   \delta(P)=\frac{1}{3}  holds if and only if P is an ordinal sum of C_{1}\cup C_{2} ’s
+and C_{1} ’s, where C_{n} denotes the chain of n elements and \cup denotes the disjoint union of posets.
+See also [ Chen18 , Sah21 ] for variations on this result.
+In fact, one would want to prove the polynomial rate of convergence   \delta(P)\to\frac{1}{2}  as the last three authors do in [ CPP21a , CPP21b ] .
+7.4.
+We expect—and sincerely hope—that the bound established in
+this paper will soon be surpassed. While we would be astonished
+to see a complete resolution of the   \frac{1}{3} – \frac{2}{3}  Conjecture,
+perhaps one could expect an explicit improvement by, say, 0.001 ,
+rather than by the unspecified microscopic amount in Theorem  1.2 . Clearly, new tools and
+fresh ideas are needed to obtain any such bound, especially given how slow
+the progress has been until this point.
+Use of AI
+Generative AI models were used to help with proof details and optimizations in several technical lemmas,
+mainly Lemmas  4.2 and  6.4 .
+The first arXiv preprint of the paper ( arXiv:2609.30888v1 ) included relatively rough proofs of these two lemmas based on these arguments.
+For the current paper ( arXiv:2609.30888v2 ), the authors obtained without use of these models a simpler and stronger form of
+Lemma  4.2 and refined the proof of
+Lemma  6.4 , improving its clarity and adding
+intuitive explanations.
+We also used these models for light editing, reference checking and various computations, many of which were redone by the authors.
+As always, the authors take full responsibility for
+the content of the paper in its entirety.
+Acknowledgements
+We are grateful to Jeff Kahn, János Komlós, and Mike Saks for many helpful discussions and remarks on the
+subject.
+Swee Hong Chan, Igor Pak and Greta Panova were partially supported
+by the National Science Foundation.
+References
+[AD78]
+Rudolf Ahlswede and David E. Daykin,
+An inequality for the weights of two families of sets, their unions and intersections,
+Z. Wahrsch. Verw. Gebiete   43 (1978), 183–185.
+[Aig85]
+Martin Aigner, A note on merging, Order 2 (1985), 257–264.
+[Air26]
+Max Aires, Proof of the Kahn–Saks conjecture, preprint (2026), 25 pp.;   arXiv:2609.30895 .
+[AK25a]
+Max Aires and Jeff Kahn,
+Balancing extensions in posets of large width,
+preprint (2025), 24 pp.;   arXiv:2509.11549 .
+[AK25b]
+Max Aires and Jeff Kahn,
+Variance vs. range for linear extensions, and balancing extensions in posets of bounded width,
+preprint (2025), 11 pp.;   arXiv:2510.26134v1 .
+[AS16]
+Noga Alon and Joel H. Spencer, The probabilistic method (Fourth ed.),
+John Wiley, Hoboken, NJ, 2016, 375 pp.
+[BLL98]
+François Bergeron, Gilbert Labelle and Pierre Leroux,
+Combinatorial species and tree-like structures ,
+Cambridge Univ. Press, Cambridge, UK, 1998, 457 pp.
+[Bri88]
+Graham Brightwell,
+Linear extensions of infinite posets ,
+Discrete Math. 70 (1988), 113–136.
+[Bri89]
+Graham Brightwell,
+Semiorders and the \frac{1}{3} – \frac{2}{3} conjecture,
+Order   5 (1989), 369–380.
+[Bri99]
+Graham Brightwell, Balanced pairs in partial orders,
+Discrete Math.   201 (1999), 25–52.
+[BFT95]
+Graham Brightwell, Stefan Felsner and William T. Trotter,
+Balancing pairs and the cross product conjecture,
+Order   12 (1995), 327–349.
+[BW92]
+Graham Brightwell and Colin Wright,
+The 1/3\text{--}2/3 conjecture for 5 -thin posets,
+SIAM J. Discrete Math.   5 (1992), 467–474.
+[BZ88]
+Yuri D. Burago and Victor A. Zalgaller,
+Geometric inequalities ,
+Springer, Berlin, 1988, 331 pp.
+[CP25]
+Swee Hong Chan and Igor Pak, Linear extensions of finite posets,
+EMS Surveys in Mathematical Sciences ,
+published online (2025), 56 pp.
+[CPP21a]
+Swee Hong Chan, Igor Pak and Greta Panova,
+Sorting probability for large Young diagrams, Discrete Anal.   2021 (2021),
+Paper No. 24, 57 pp.
+[CPP21b]
+Swee Hong Chan, Igor Pak and Greta Panova, Sorting probability of Catalan posets,
+Advances Applied Math.   129 (2021), Paper No. 102221, 13 pp.
+[CPP25]
+Swee Hong Chan, Igor Pak and Greta Panova,
+On the cross-product conjecture for the number of linear extensions,
+Canadian Jour. Math. 77 (2025), 535–562.
+[Chen18]
+Evan Chen, A family of partially ordered sets with small balance constant,
+Electron. J. Combin. 25 (2018), no. 4, Paper No. 4.43, 13 pp.
+[FKG71]
+Cornelius M. Fortuin, Pieter W. Kasteleyn and Jean Ginibre,
+Correlation inequalities on some partially ordered sets,
+Comm. Math. Phys.   22 (1971), 89–103.
+[Fre75]
+Michael L. Fredman,
+How good is the information theory bound in sorting?,
+Theoret. Comput. Sci.   1 (1976), 355–361.
+[Fri93]
+Joel Friedman,
+A note on poset geometries,
+SIAM J. Comput.   22 (1993), 72–78.
+[GHP87]
+Bernhard Ganter, Gerhart Häfner and Werner Poguntke,
+On linear extensions of ordered sets with a symmetry,
+Discrete Math.   63 (1987), 153–156.
+[Gru60]
+Branko Grünbaum,
+Partitions of mass-distributions and of convex bodies by hyperplanes,
+Pacific J. Math.   10 (1960), 1257–1261.
+[Gup26]
+Anish Gupta,
+Balance constants, majority cycles,
+and the Gold Partition Conjecture
+through fourteen elements, preprint (2026), 16 pp.;   arXiv:2607.23926 .
+[Haq26]
+Alireza Haqi,
+On the gap of finite posets, preprint (2026), 25 pp.;   arXiv:2608.12678 .
+[KL91]
+Jeff Kahn and Nathan Linial, Balancing extensions via Brunn–Minkowski,
+Combinatorica   11 (1991), 363–368.
+[KS84]
+Jeff Kahn and Michael Saks,
+Balancing poset extensions,
+Order   1 (1984), 113–126.
+[Kis68]
+Sergey S. Kislitsyn, A finite partially ordered set and its
+corresponding set of permutations,
+Math. Notes   4 (1968), 798–801.
+[Kom90]
+János Komlós, A strange pigeonhole principle,
+Order   7 (1990), 107–113.
+[LV07]
+László Lovász and Santosh Vempala,
+The geometry of logconcave functions and sampling algorithms,
+Random Structures Algorithms   30 (2007), 307–358.
+[Lin84]
+Nathan Linial, The information-theoretic bound is good for merging,
+SIAM J. Comput.   13 (1984), 795–801.
+[Mat02]
+Jiří Matoušek, Lectures on discrete geometry ,
+Springer, New York, 2002, 481 pp.
+[MPP18]
+Alejandro H. Morales, Igor Pak and Greta Panova,
+Why is   \pi<2\hskip 0.85355pt\phi ?   Amer. Math. Monthly   125 (2018), 715–723.
+[OS18]
+Emily J. Olson and Bruce E. Sagan,
+On the   \frac{1}{3} – \frac{2}{3}  conjecture,
+Order   35 (2018), 581–596.
+[Pec08]
+Marcin Peczarski,
+The gold partition conjecture for 6 -thin posets,
+Order   25 (2008), 91–103.
+[Rota98]
+G.-C. Rota, Foreword to [ BLL98 ] .
+[Sah21]
+Ashwin Sah,
+Improving the \frac{1}{3} - \frac{2}{3} conjecture for
+width two posets, Combinatorica 41 (2021), 99–126.
+[She82]
+Lawrence A. Shepp,
+The XYZ conjecture and the FKG inequality,
+Ann. Probab.   10 (1982), 824–827.
+[Sta81]
+Richard P. Stanley,
+Two combinatorial applications of the Aleksandrov–Fenchel inequalities,
+J. Combin. Theory, Ser. A 31 (1981), 56–65.
+[Sta86]
+Richard P. Stanley, Two poset polytopes,
+Discrete Comput. Geom.   1 (1986), no. 1, 9–23.
+[Sta89]
+Richard P. Stanley,
+Log-concave and unimodal sequences in algebra, combinatorics, and geometry,
+in Graph theory and its applications , New York Acad. Sci.,
+New York, 1989, 500–535.
+[Zag12]
+Imed Zaguia,
+The   \frac{1}{3} – \frac{2}{3}  conjecture for N -free ordered sets,
+Electron. J. Combin.   19 (2012), no. 2, Paper 29, 5 pp.
+[Zag19]
+Imed Zaguia,
+The   \frac{1}{3} – \frac{2}{3}  conjecture for ordered sets whose cover
+graph is a forest, Order   36 (2019), 335–347.
+Appendix A Proof of Lemma  2.3
+We reproduce the proof of Brightwell–Felsner–Trotter  [ BFT95 , §6] , making the constant 67/242\approx 0.27686 explicit for use in this paper.
+We prove Lemma  2.3 by contradiction.
+Suppose to the contrary that
+\delta(P;x,y)\quad\leq\quad\frac{67}{242},\qquad\delta(P;y,z)\quad\leq\quad\frac{67}{242}.
+Set
+p\ :=\ {\text{\bf P}}[f(y)\hskip 1.70709pt<\hskip 1.70709ptf(x)],\qquad p^{\prime}\ :=\ {\text{\bf P}}[f(z)\hskip 1.70709pt<\hskip 1.70709ptf(y)].
+Since h(x)\leq h(y)\leq h(z) , Lemma  2.1 gives
+1-p\quad\geq\quad e^{-1}\quad>\quad\frac{67}{242},\qquad 1-p^{\prime}\quad\geq\quad e^{-1}\quad>\quad\frac{67}{242}.
+The assumption at the beginning of the proof therefore implies
+0\ <\ p\ =\ \delta(P;x,y)\ \leq\ \frac{67}{242},\qquad 0\ <\ p^{\prime}\ =\ \delta(P;y,z)\ \leq\ \frac{67}{242}.
+Let t,t^{\prime}\in(0,1] be
+t\ :=\ \frac{{\text{\bf P}}[f(x)=f(y)+1]}{p},\qquad t^{\prime}\ :=\ \frac{{\text{\bf P}}[f(y)=f(z)+1]}{p^{\prime}}.
+By  [ BFT95 , Lem. 6.2] ,
+{\text{\bf P}}[f(x)-f(y)\geq 2]\ +\ {\text{\bf P}}[f(y)-f(z)\geq 2]\ \geq\ \frac{1}{11},
+which in our notation is equivalent to
+(A.1)
+p(1-t)+p^{\prime}(1-t^{\prime})\quad\geq\quad\frac{1}{11}.
+We recall the definition of the packed height function from  [ BFT95 , Section 2] .
+Fix   q\in(0,\tfrac{67}{242}]  and   u\in(0,1]  .
+A pair of nonnegative sequences (a_{i})_{i\geq 1} and (b_{i})_{i\geq 1} is called packed with parameters (q,u) if, for some integer k\geq 1 ,
+b_{i}\ =\ qu(1-u)^{i-1}\quad(i\geq 1),\qquad a_{i}\ =\ qu(1+u)^{i-1}\quad(1\leq i\leq k),
+and
+a_{k+1}+a_{k+2}\ =\ 1-q-\sum_{i=1}^{k}a_{i},\qquad a_{i}\ =\ 0\quad(i>k+2),
+with one of the following two conditions:
+(i)
+k\geq 2 ,   a_{k+2}=0 ,  and
+\frac{u}{1+u}\quad\leq\quad\frac{a_{k+1}}{a_{k}}\quad\leq\quad 1.
+(ii)
+a_{k+1}=a_{k}+a_{k+2}  and
+1\quad\leq\quad\frac{a_{k+1}}{a_{k}}\quad\leq\quad 1+u.
+Note that these sequences satisfy   \sum_{i\geq 1}b_{i}=q  and   b_{1}/q=u .
+For each (q,u) in this range, it was shown in [ KS84 , Sec. 3] that there is a unique pair of sequences of this form.
+The packed height function is defined by
+H(q,u)\quad:=\quad\sum_{i\geq 1}i(a_{i}-b_{i}).
+The formulas in  [ BFT95 , (2.9)–(2.10)] give
+(A.2)
+H(q,u)\ =\ \begin{cases}\displaystyle k+1-\frac{q(1+u)^{k+1}}{u},&\text{in case (i)},\\[8.0pt]
+\displaystyle k+\frac{3}{2}-\frac{q(1+u)^{k-1}(4u^{2}+5u+2)}{2u},&\text{in case (ii)}.\end{cases}
+Claim A.1 .
+For any q\in(0,\tfrac{67}{242}] and u\in(0,1] ,
+(A.3)
+H(q,u)\quad\geq\quad H(q,1)\quad\geq\quad\frac{5-11q}{2}.
+Proof.
+The first inequality follows from
+the monotonicity lemma in  [ BFT95 , Lem. 2.3] (note that we invoke \tfrac{67}{242}<1-1/\sqrt{2}\approx 0.293 to use this lemma).
+We now prove the second inequality.
+First, for q\geq 1/5 , the packed sequence at u=1 is in case (ii) with k=1 . Thus the formula for H gives
+(A.4)
+H(q,1)\quad=\quad 1+\frac{3}{2}-\frac{q(4+5+2)}{2}\quad=\quad\frac{5-11q}{2}.
+Now suppose that 0<q<1/5 .
+At u=1 , the definition of a packed sequence gives
+b_{1}=q,\qquad b_{i}=0\quad(i\geq 2),\qquad a_{1}=q,\qquad a_{2}=2q.
+Since \sum_{i\geq 1}a_{i}=1-q , the remaining positive mass is
+\sum_{i\geq 3}a_{i}\quad=\quad 1-4q.
+Every term in this remaining mass has index at least three. It thus follows from the two equations above that
+\displaystyle H(q,1)\ =\ \sum_{i\geq 1}i(a_{i}-b_{i})\ =\ \sum_{i\geq 1}ia_{i}-q\ \geq\ q+4q+3(1-4q)-q
+\displaystyle\quad\ =\ 3-8q\ \geq\ \frac{5-11q}{2},
+where the last inequality uses the assumption that q<1/5 . This completes the proof.
+∎
+The packing lemma  [ BFT95 , Lem. 2.2] gives
+(A.5)
+2\quad\geq\quad h(z)-h(x)\quad\geq\quad H(p,t)+H(p^{\prime},t^{\prime}).
+It then follows from ( A.3 ) that
+2\ \geq\ 5-\frac{11}{2}(p+p^{\prime})\quad\text{ and thus }\quad p+p^{\prime}\ \geq\ \frac{6}{11},
+which in turn implies
+\frac{65}{242}\ =\ \frac{6}{11}-\frac{67}{242}\quad\leq\quad p,p^{\prime}\quad\leq\quad\frac{67}{242}.
+In particular, we have p,p^{\prime}\geq 1/5 , so it follows from ( A.4 )
+that
+(A.6)
+H(p,1)\ =\ \frac{5-11p}{2},\qquad H(p^{\prime},1)\ =\ \frac{5-11p^{\prime}}{2}.
+For q\in\{p,p^{\prime}\} , let v_{q} be the positive solution of
+(1+v_{q})(1+2v_{q})\quad=\quad\frac{1}{q}.
+Since q\in[\tfrac{65}{242},\tfrac{67}{242}] , we have   3/5<v_{q}<1  .
+Suppose first that t\leq v_{p} or t^{\prime}\leq v_{p^{\prime}} , say t\leq v_{p} .
+Writing v:=v_{p} ,
+we then have
+p\ =\ \frac{1}{(1+v)(1+2v)}.
+This implies
+H(p,v)\ =\ 3-\frac{p(1+v)^{3}}{v},\qquad H(p,1)\ =\ \frac{5-11p}{2},
+where the first equality holds at the boundary of case (i) with k=2 ,
+and the second is because of ( A.6 ).
+It then follows from
+the monotonicity lemma  [ BFT95 , Lem. 2.3] that
+(A.7)
+H(p,t)-H(p,1)\quad\geq\quad H(p,v)-H(p,1)\quad=\quad\frac{-3v^{2}+6v-2}{2v(1+v)(1+2v)}\quad\geq\quad\frac{1}{12},
+where in the last inequality we use the fact that 1/2\leq v\leq 1 .
+Consequently,
+\displaystyle h(z)-h(x)\quad\geq\quad H(p,t)+H(p^{\prime},t^{\prime})
+\displaystyle\quad\geq\quad H(p,1)+H(p^{\prime},1)+\frac{1}{12}\quad=\quad\frac{5-11p}{2}+\frac{5-11p^{\prime}}{2}+\frac{1}{12}
+\displaystyle\quad\geq\quad 5-11\cdot\frac{67}{242}+\frac{1}{12}\quad>\quad 2,
+where the first inequality uses ( A.5 ), the second inequality uses ( A.7 ),
+and the equality uses ( A.6 ).
+This contradicts the assumption that (x,y,z) is a BFT triple.
+We may therefore assume that   t>v_{p}  and   t^{\prime}>v_{p^{\prime}}  .
+Claim A.2 .
+Assume that   t>v_{p}  and   t^{\prime}>v_{p^{\prime}}  .
+Then
+(A.8)
+H(p,t)-H(p,1)\quad\geq\quad\frac{1}{2}p(1-t).
+Moreover, the inequality is strict whenever t<1 .
+The analogous statements hold for p^{\prime},t^{\prime} .
+Proof.
+The case t=1 is immediate, so we assume t<1 .
+Also note that t>v_{p}>3/5 .
+We start with the case   1/p\leq 1+2t+2t^{2}  .
+This hypothesis places (p,t) in packed case (ii) with k=1 .
+Hence
+H(p,t)\ =\ \frac{5}{2}-\frac{p(4t^{2}+5t+2)}{2t},\quad H(p,1)\ =\ \frac{5-11p}{2},
+which in turn implies
+\displaystyle H(p,t)-H(p,1)\ =\ p(1-t)\left(2-\frac{1}{t}\right).
+Moreover, the inequalities   1/p\leq 1+2t+2t^{2}  and p\leq\frac{67}{242} imply that   (2-1/t)>1/2  .
+Thus ( A.8 ) holds in this case.
+We now deal with the case   1/p>1+2t+2t^{2}  .
+Note that this implies
+1+2t+2t^{2}\quad<\quad\frac{1}{p}\quad<\quad(1+t)(1+2t),
+where the right inequality is because of the assumption that   t>v_{p}  .
+These inequalities then put us in packed case (i) with k=2 .
+The formula for case (i) in ( A.2 ) therefore gives
+H(p,t)\quad=\quad 3-\frac{p(1+t)^{3}}{t}.
+Set
+g(t)\ :=\ \frac{2}{t}-4+5t+2t^{2}.
+A direct calculation gives
+H(p,t)-H(p,1)-\frac{1}{2}p(1-t)\quad=\quad\frac{1-p\hskip 1.70709ptg(t)}{2}.
+If   t\geq 2/3  , then
+1+2t+2t^{2}-g(t)\quad=\quad\frac{(1-t)(3t-2)}{t}\quad\geq\quad 0,
+so g(t)<1/p .
+If 3/5<t<2/3 , bounding the terms of g(t) separately gives
+g(t)\quad<\quad\frac{32}{9}\quad<\quad\frac{242}{67}\quad\leq\quad\frac{1}{p}.
+This proves ( A.8 ) in both scenarios.
+The same argument applies to p^{\prime},t^{\prime} .
+∎
+We now have
+\displaystyle h(z)-h(x)
+\displaystyle\ >\ H(p,1)+H(p^{\prime},1)+\frac{1}{2}\bigl(p(1-t)+p^{\prime}(1-t^{\prime})\bigr)
+\displaystyle\ \geq\ 5-\frac{11}{2}(p+p^{\prime})+\frac{1}{22}
+\displaystyle\ \geq\ 5-11\cdot\frac{67}{242}+\frac{1}{22}\ =\ 2,
+where the first inequality is due to ( A.5 ) and ( A.8 ) (note that we can use the strict version of ( A.8 ) because at least one of t,t^{\prime} is strictly less than 1 by ( A.1 )),
+and the second inequality is due to ( A.6 ) and ( A.1 ).
+This contradicts the defining inequality for a BFT triple and completes the proof.
+∎
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

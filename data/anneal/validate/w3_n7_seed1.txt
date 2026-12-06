@@ -1,0 +1,11 @@
+n 7
+width_cap 3
+seed 1
+steps 100000
+restarts 4
+evaluations 397603
+best 14/39
+best_decimal 0.358974359
+best_poset covers: 1<2 0<3 2<3 1<4 0<5 2<5 4<6 5<6
+restart_bests 14/39 14/39 14/39 14/39
+seconds 1.2

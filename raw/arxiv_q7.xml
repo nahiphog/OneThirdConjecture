@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/mfXNMyZa6BxsdtjABhH+1ei2ip0</id>
+  <title>arXiv Query: search_query=all:"1/3-2/3" AND all:"partially ordered"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:25:03Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%221/3-2/3%22+AND+all:%22partially+ordered%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1706.04985v2</id>
+    <title>On the $1/3-2/3$ Conjecture</title>
+    <updated>2018-01-31T20:15:22Z</updated>
+    <link href="https://arxiv.org/abs/1706.04985v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.04985v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(P,\leq)$ be a finite poset (partially ordered set), where $P$ has cardinality $n$. Consider linear extensions of $P$ as permutations $x_1x_2\cdots x_n$ in one-line notation. For distinct elements $x,y\in P$, we define $\mathbb{P}(x\prec y)$ to be the proportion of linear extensions of $P$ in which $x$ comes before $y$. For $0\leq α\leq \frac{1}{2}$, we say $(x,y)$ is an $α$-balanced pair if $α\leq \mathbb{P}(x\prec y) \leq 1-α.$ The $1/3-2/3$ Conjecture states that every finite partially ordered set which is not a chain has a $1/3$-balanced pair. We make progress on this conjecture by showing that it holds for certain families of posets. These include lattices such as the Boolean, set partition, and subspace lattices; partial orders that arise from a Young diagram; and some partial orders of dimension $2$. We also consider various posets which satisfy the stronger condition of having a $1/2$-balanced pair. For example, this happens when the poset has an automorphism with a cycle of length $2$. Various questions for future research are posed.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-15T17:38:48Z</published>
+    <arxiv:comment>V2 is revised to reflect referee's comments, notation change in Prop 3.4, other typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Emily J. Olson</name>
+    </author>
+    <author>
+      <name>Bruce E. Sagan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1302.5967v1</id>
+    <title>Antimatroids and Balanced Pairs</title>
+    <updated>2013-02-24T23:18:23Z</updated>
+    <link href="https://arxiv.org/abs/1302.5967v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1302.5967v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize the 1/3-2/3 conjecture from partially ordered sets to antimatroids: we conjecture that any antimatroid has a pair of elements x,y such that x has probability between 1/3 and 2/3 of appearing earlier than y in a uniformly random basic word of the antimatroid. We prove the conjecture for antimatroids of convex dimension two (the antimatroid-theoretic analogue of partial orders of width two), for antimatroids of height two, for antimatroids with an independent element, and for the perfect elimination antimatroids and node search antimatroids of several classes of graphs. A computer search shows that the conjecture is true for all antimatroids with at most six elements.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-02-24T23:18:23Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Order 31(1):81-99, 2014</arxiv:journal_ref>
+    <author>
+      <name>David Eppstein</name>
+    </author>
+    <arxiv:doi>10.1007/s11083-013-9289-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11083-013-9289-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.05753v2</id>
+    <title>A Family of Partially Ordered Sets with Small Balance Constant</title>
+    <updated>2021-10-18T00:04:55Z</updated>
+    <link href="https://arxiv.org/abs/1709.05753v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.05753v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a finite poset $\mathcal P$ and two distinct elements $x$ and $y$, we let $\operatorname{pr}_{\mathcal P}(x \prec y)$ denote the fraction of linear extensions of $\mathcal P$ in which $x$ precedes $y$. The balance constant $δ(\mathcal P)$ of $\mathcal P$ is then defined by \[ δ(\mathcal P) = \max_{x \neq y \in \mathcal P} \min \left\{ \operatorname{pr}_{\mathcal P}(x \prec y), \operatorname{pr}_{\mathcal P}(y \prec x) \right\}. \] The $1/3$-$2/3$ conjecture asserts that $δ(\mathcal P) \ge \frac13$ whenever $\mathcal P$ is not a chain, but except from certain trivial examples it is not known when equality occurs, or even if balance constants can approach $1/3$.
+  In this paper we make some progress on the conjecture by exhibiting a sequence of posets with balance constants approaching $\frac{1}{32}(93-\sqrt{6697}) \approx 0.3488999$, answering a question of Brightwell. These provide smaller balance constants than any other known nontrivial family.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-18T02:54:23Z</published>
+    <arxiv:comment>11 pages, 4 figures. Latest version fixed a small typo reported by A Gudibanda in July 2017, and is otherwise unchanged</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Electr. J. Comb., 2018, 25: P4.43</arxiv:journal_ref>
+    <author>
+      <name>Evan Chen</name>
+    </author>
+    <arxiv:doi>10.37236/7337</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.37236/7337" title="doi"/>
+  </entry>
+</feed>

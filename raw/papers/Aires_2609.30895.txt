@@ -1,0 +1,1149 @@
+﻿
+Proof of the Kahn–Saks Conjecture
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract
+1 Introduction
+2 Common Tools
+3 Komlós selection
+4 Proof of Theorem
+5 Counterexamples for window and local width thresholds
+5.1 A recursive example without balanced triples
+5.2 A maximum antichain without balanced triples
+6 Reduction to small gaps
+7 Proof of Theorem
+References
+License: CC BY 4.0
+arXiv:2609.30895v1 [math.CO] 25 Sep 2026
+Proof of the Kahn–Saks Conjecture
+Max Aires
+† † thanks: Department of Mathematics, University of Southern California
+Abstract
+Let \mathbb{P}(x\prec y) be the probability that x precedes y in a uniformly random linear extension of an n -element poset P , and define the balancing coefficient to be \delta(x,y)=\min(\mathbb{P}(x\prec y),\mathbb{P}(y\prec x)) with \delta(P)=\max_{x,y}\delta(x,y) . Building on work in  [ 3 ] , we prove (Theorem  1 ) that sufficiently large width forces \delta(P) to be arbitrarily close to 1/2 , answering a long-standing conjecture of Kahn and Saks  [ 14 ] . In fact, we prove the stronger result (Theorem  2 ) that large width forces one of two configurations in our poset: either a nearly uniform order on k vertices, or an almost fixed order on t vertices with one further vertex inserted uniformly among the t+1 slots. We also show that, for fixed k , the first possibility must occur within any antichain X of size \Omega(n^{2/3}) .
+1 Introduction
+Let P be a partially ordered set; we shall abuse notation by also using P for its ground set. A linear extension of P is a linear order of the elements of P which agrees with the poset relations. See  [ 8 ] for a good survey on linear extensions.
+Much effort over the years has been dedicated to giving lower bounds on \delta(P) , and in particular to proving the famed “1/3-2/3 Conjecture” that \delta(P)\geq 1/3 whenever P is not a chain, posed independently in  [ 15 ] and  [ 12 ] ; see  [ 14 ] , [ 19 ] , [ 6 ] , [ 2 ] for a (non-exhaustive) sampling of partial progress. Our focus here is instead on conditions which force \delta(P) to be close to 1/2 , i.e. that force the existence of a pair of elements which appear in either order with roughly equal probability.
+Intuitively, such elements should almost always exist for a “typical” poset, and a variety of general, sufficient conditions have been proposed. Most notably, in 1984, Kahn and Saks  [ 14 ] conjectured that, if w(P) is the width of P ,
+w(P)\to\infty\hskip 12.0pt\implies\hskip 12.0pt\delta(P)\to 1/2.
+Here and below all limits are along sequences of posets with n=|P|\to\infty . Until recently, the best result in this direction was by Komlós, who proved  [ 17 ] in 1990 that \delta(P)\to 1/2 under the stronger hypothesis that |\min(P)|=\Omega(n) ; in particular, by a result of Kleitman and Rothschild [ 16 ] this implies that \delta(P)\to 1/2 asymptotically almost surely for a uniformly random poset on [n] (see also [ 18 ] ). Aires and Kahn  [ 3 ] obtained \delta(P)\to 1/2 when w(P)=\Omega(n) or |\min(P)|=\omega(\log n) . For further work, see  [ 10 ] and  [ 4 ] .
+Our main result is a positive answer to this conjecture:
+Theorem 1 .
+If w(P)\to\infty then \delta(P)\to 1/2 .
+We derive Theorem  1 as a corollary of Theorem  2 below.
+The difficulty in proving \delta(P)\to 1/2 lies in finding where the balanced elements are; even a slight perturbation to a poset may change the location of a balanced pair. Previous results on balancing, especially those on the 1/3-2/3 Conjecture, have focused on pairs with similar height statistics (see Section 2), but this approach appears to work only up to \delta(P)\geq 1/e-o(1) . We give a simpler proof that large width implies this weaker lower bound in Section 6.
+It turns out the key to finding pairs with balancing coefficient near 1/2 is to actually look for two quite different stronger configurations, which we describe below.
+For a set Z\subseteq P , let \mathcal{S}_{Z} be the set of linear orders on Z , and let \mathcal{L}_{P;Z} be the law of a uniform linear extension restricted to Z .
+For two laws \mu,\nu on \mathcal{S}_{Z} , put
+d_{\mathrm{TV}}(\mu,\nu)=\frac{1}{2}\sum_{\sigma\in\mathcal{S}_{Z}}|\mu(\sigma)-\nu(\sigma)|.
+Let \mathcal{U}_{k} be the uniform law on the k! orders of a k -element set.
+We call a k -element set Z\subseteq P an \varepsilon -pseudo antichain if
+d_{\mathrm{TV}}(\mathcal{L}_{P;Z},\mathcal{U}_{k})\leq\varepsilon .
+Similarly, let \mathcal{I}_{t} be the law assigning mass 1/(t+1) to each of the orders y_{1}\prec\cdots\prec y_{j}\prec x\prec y_{j+1}\prec\cdots\prec y_{t} for 0\leq j\leq t ; equivalently \mathcal{I}_{t} is the uniform extension law of the disjoint union of a t -element chain with an isolated element. We call a (t+1) -element set
+Z\subseteq P an \varepsilon -pseudo insertor if it has a labelling
+Z=\{x,y_{1},\ldots,y_{t}\} for which
+d_{\mathrm{TV}}(\mathcal{L}_{P;Z},\mathcal{I}_{t})\leq\varepsilon , identifying the labels of \mathcal{I}_{t} with those
+of Z .
+The following is our main result, which has a Ramsey-theoretic flavor:
+Theorem 2 .
+For every fixed k\geq 2 , t\geq 1 , and \varepsilon>0 , there is a
+W_{k,t,\varepsilon} such that every poset P with w(P)>W_{k,t,\varepsilon}
+contains at least one of the following:
+1.
+an \varepsilon -pseudo antichain of size k ;
+2.
+an \varepsilon -pseudo insertor of size t+1 .
+To deduce Theorem  1 , apply Theorem  2 with k=2 and t=1 . Since \mathcal{I}_{1}=\mathcal{U}_{2} , either alternative gives distinct x,y\in P with
+|\mathbb{P}(x\prec y)-1/2|\leq\varepsilon , and hence \delta(P)\geq 1/2-\varepsilon . Note that both possibilities in Theorem  2 are necessary: an n -element antichain has no pseudo-insertor with t\geq 2 , while Theorem  6 shows that a poset may have arbitrarily large width but no pseudo-antichain with k\geq 3 .
+Let \pi(x) be the number of y\in P which are incomparable to x , and let \pi(P)=\max_{x\in P}\pi(x) . While we shall not focus on \pi(P) , we note that [ 4 , Theorem 1.7] shows that Theorem  1 may be strengthened as follows:
+Theorem 3 .
+If \pi(P)\to\infty then \delta(P)\to 1/2 .
+Theorem  2 is deduced from Theorem  14 in
+Section  6 ; the latter is proved in
+Section  7 .
+To state our remaining results, we first must introduce some notation. Let F be uniform in the order polytope \mathcal{O}(P)=\{z\in[0,1]^{P}:z_{x}\leq z_{y}\text{ if }x<_{P}y\} , and put
+Q_{x}=\max_{y<x}F(y),\hskip 24.0ptR_{x}=\min_{y>x}F(y),\hskip 24.0ptc_{x}=\EE(F(x)-Q_{x})=\EE(R_{x}-F(x)),
+with Q_{x}=0 and R_{x}=1 when x is minimal or maximal, respectively. Following a volume-preserving bijection of Stanley  [ 23 ] , we may equivalently view c as the centroid of the chain polytope \mathcal{C}(P)=\{z\in[0,1]^{P}:\sum_{x\in C}z_{x}\leq 1\text{ for all chains }C\subseteq P\} . Write S_{X}=\sum_{x\in X}c_{x} .
+For X\subseteq P with |X|\geq k , define
+\delta_{k}(X;P)=\max_{\begin{subarray}{c}x_{1},\dots,x_{k}\in X\\
+\text{pairwise distinct}\end{subarray}}\min_{\pi\in S_{k}}\mathbb{P}\left(x_{\pi(1)}\prec\cdots\prec x_{\pi(k)}\right).
+Write \delta_{k}(P)=\delta_{k}(P;P) , so that \delta(P)=\delta_{2}(P) . Note that if Z is a k -element set with \delta_{k}(Z;P)\geq 1/k!-\beta , then d_{\mathrm{TV}}(\mathcal{L}_{P;Z},\mathcal{U}_{k})\leq k!\beta .
+It follows from [ 3 ] that
+S_{X}=\Omega(n)\hskip 12.0pt\implies\hskip 12.0pt\delta_{k}(X;P)\geq 1/k!-\varepsilon.
+This is strengthened in the following:
+Theorem 4 .
+For every fixed k\geq 2 and X\subseteq P with |X|\geq k ,
+S_{X}=\omega(|X|^{1/2})\hskip 12.0pt\implies\hskip 12.0pt\delta_{k}(X;P)\to 1/k!.
+Moreover, for every \varepsilon>0 , there is \eta=\eta(k,\varepsilon)>0
+such that
+S_{X}=\omega(|X|^{1/2-\eta})\hskip 12.0pt\implies\hskip 12.0pt\delta_{k}(X;P)\geq 1/k!-\varepsilon.
+(1)
+Hence, ( 6 ) and Theorem  4 give
+Corollary 5 .
+For every k\geq 2 and \varepsilon>0 , there is \eta^{\prime}=\eta^{\prime}(k,\varepsilon)>0 such that, for every antichain A\subseteq P ,
+|A|=\omega(n^{2/3-\eta^{\prime}})\hskip 12.0pt\implies\hskip 12.0ptS_{A}\geq\frac{|A|^{2}}{2n}=\omega(|A|^{1/2-\eta})\hskip 12.0pt\implies\hskip 12.0pt\delta_{k}(A;P)\geq 1/k!-\varepsilon.
+In particular, w(P)=\omega(n^{2/3}) implies \delta_{k}(P)\to 1/k! .
+The next two constructions demonstrate the tightness of Theorem  4 .
+Theorem 6 .
+For every fixed 0<\varepsilon<1/2 , there exist \eta_{\varepsilon}>0 and a sequence of posets P , with n=|P|\to\infty , such that
+S_{P}=\omega(n^{1/2-\varepsilon}),\hskip 24.0pt\delta_{3}(P)\leq 1/6-\eta_{\varepsilon}.
+Furthermore, w(P)=\omega(n^{1/2-\varepsilon}) and \delta(P)=1/2.
+Theorem 7 .
+For every fixed 0<\varepsilon<1/6 , there exist \eta_{\varepsilon}>0 and a sequence of posets P with maximum antichains A , where n=|P|\to\infty , such that
+|A|=\omega(n^{2/3-\varepsilon}),\hskip 24.0pt\delta_{3}(A;P)\leq 1/6-\eta_{\varepsilon}.
+Furthermore, S_{P}=\omega(n^{2/3-\varepsilon}) and
+\delta_{k}(P)=1/k! for fixed k and sufficiently large n .
+Theorem  4 is proved in Section  4 ; Theorems  6 and  7 are proved in Section  5 .
+The following question remains open:
+Question 1 (Width and tuple balance) .
+Does there exist a fixed \eta>0 such that
+w(P)=\omega(n^{2/3-\eta})\hskip 12.0pt\implies\hskip 12.0pt\delta_{3}(P)\to 1/6\ ?
+2 Common Tools
+We shall work with the following statistics of F :
+\mu_{x}=\EE F(x),\hskip 24.0pt\sigma_{x}^{2}=\text{Var}F(x).
+Let f:P\to[n] be a uniform order-preserving bijection, so that we have the coupling F(x)=U_{(f(x))} where U_{(j)} are the order statistics of n independent uniforms, independent of f . It is convenient to work with a scaled multiple of F rather than F itself: let
+Z_{x}=(n+1)F(x).
+Then we have the height statistic
+h_{P}(x)=\EE Z_{x}=\EE f(x)=(n+1)\mu_{x}
+and, for distinct x,y ,
+\mathbb{P}(x\prec y)=\mathbb{P}(F(x)<F(y))=\mathbb{P}(Z_{x}<Z_{y})=\mathbb{P}(f(x)<f(y)).
+Let
+\Delta(x,y):=|h(x)-h(y)|,\hskip 24.0ptd(x,y)=(n+1)\sqrt{\text{Var}(F(x)-F(y))}=\sqrt{\text{Var}(Z_{x}-Z_{y})}.
+We write h_{P},\Delta_{P}(x,y), etc. when the underlying poset is unclear.
+Conditional on the other coordinates, F(x) is uniform on [Q_{x},R_{x}] . Consequently
+\sigma_{x}^{2}\geq c_{x}^{2}/3,\qquad\EE|F(x)-F(y)|\geq c_{x}/2\quad(x\neq y).
+(2)
+For a random variable V whose density g_{V} is log-concave, we have the following standard bounds (see [ 20 ] for the first two bounds and [ 3 , Lemma 4.4] for the third):
+\|g_{V}\|_{\infty}\leq\frac{\sqrt{2}}{\sqrt{\text{Var}V}},\hskip 24.0pt\mathbb{P}(V\geq\EE V),\mathbb{P}(V\leq\EE V)\geq 1/e,\hskip 24.0pt\mathbb{P}(|V|\leq h)\leq\frac{3h}{\EE|V|}.
+(3)
+Since the law of F(x)-F(y) is log-concave, we have \mathbb{P}(|F(x)-F(y)|\leq h)\leq 6h/c_{x} in particular.
+If V has a log-concave density, \EE V=0 , and
+\sigma=\|V\|_{2}>0 , then Lovász–Vempala  [ 20 , Lemma 5.7] gives
+\mathbb{P}(|V|>t\sigma)\leq e^{1-t}\qquad(t\geq 0).
+(4)
+The case 0\leq t\leq 1 is trivial. Integrating gives
+\EE V^{4}\leq 24e\,\sigma^{4} .
+For x\neq y , conditional on every coordinate except F(x) , the distribution of Z_{x}-Z_{y} is uniform on [(n+1)Q_{x}-Z_{y},(n+1)R_{x}-Z_{y}] . Total variance and Jensen give
+d(x,y)^{2}\geq(n+1)^{2}\EE(R_{x}-Q_{x})^{2}/12\geq(n+1)^{2}c_{x}^{2}/3 .
+Interchange x,y to get
+d(x,y)\geq(n+1)\frac{\max(c_{x},c_{y})}{\sqrt{3}}.
+(5)
+For an antichain A , we have the following inequality from [ 3 , Theorem 5.4] , which follows from observing that c_{x}\geq\frac{e(P)}{2ne(P-x)} and applying Cauchy-Schwarz with the inequality e(P)\geq\sum_{x\in A}e(P-x) from [ 11 ] or [ 22 ] (or an equivalent geometric version from [ 5 ] ):
+\sum_{x\in A}c_{x}\geq\frac{|A|^{2}}{2n}.
+(6)
+For an interval I , let T_{I} denote clipping to I (so T_{[a,b]}(x)=\min(b,\max(a,x)) ). Then
+\operatorname{Cov}(T_{I}(F(x)),T_{I}(F(y)))\geq 0,\hskip 24.0pt\sum_{y}\operatorname{Cov}(T_{I}(F(x)),T_{I}(F(y)))\leq|I|/4.
+(7)
+To see ( 7 ), put H_{a}(t)=\min(t,a)-at . Conditioning on all but one uniform gives
+\operatorname{Cov}(\mathbf{1}_{\{U_{(j)}>t\}},\sum_{i}\mathbf{1}_{\{U_{i}>a\}})=p_{j}(t)H_{a}(t) , where p_{j}
+is the density of U_{(j)} . Integrating in t and averaging over
+f(x) yields
+\sum_{y}\operatorname{Cov}(F(x),\mathbf{1}_{\{F(y)>a\}})=\EE H_{a}(F(x))\leq 1/4.
+Now integrate over a\in I\cap[0,1] . FKG applies to the uniform measure
+on the order polytope; since both T_{I}(t) and t-T_{I}(t) are
+increasing, it gives the claimed bound and nonnegativity of every summand.
+The following is a direct consequence of the continuous form of Shepp’s XYZ inequality [ 21 ] (see also [ 9 ] for a version for weak order-preserving maps): for any distinct x,y,z ,
+\operatorname{Cov}(F(y)-F(x),F(z)-F(y))\leq 0.
+(8)
+In particular,
+d(x,y)^{2}\leq d(x,z)^{2}+d(z,y)^{2}.
+(9)
+For any event E with \mathbb{P}(E)>0 and any variable V of finite variance,
+Cauchy–Schwarz gives
+(\EE[V\mid E]-\EE V)^{2}\leq\text{Var}(V)(1/\mathbb{P}(E)-1),\hskip 24.0pt\text{Var}(V\mid E)\leq\text{Var}(V)/\mathbb{P}(E).
+(10)
+Finally, we need a recent result of Haqi [ 13 ] , solving affirmatively a conjecture of Kahn (see for instance [ 7 ] ): for a nonempty ideal I of P ,
+\max_{x\in I}h(x)\geq|I|-|\max(I)|+1
+(11)
+Here \min(I) and \max(I) are the sets of minimal and maximal elements, respectively. Applying ( 11 ) to both P and its dual, we derive the following easy corollary: for any nonempty proper ideal I of P ,
+\min_{y\in I^{c}}h(y)-\max_{x\in I}h(x)\leq|\max(I)|+|\min(I^{c})|-1.
+(12)
+3 Komlós selection
+The fixed- k Komlós theorem [ 3 , Theorem 8.1] , extending
+[ 17 ] , yields the following form.
+Theorem 8 (Komlós selection) .
+Fix k\geq 2 and A,B,\varepsilon>0 . There is an integer M_{k,A,B,\varepsilon} such that the following holds. Let V_{1},\dots,V_{m} be jointly distributed real random variables, with m\geq M_{k,A,B,\varepsilon} , satisfying
+\EE V_{i}^{2}\leq A,\qquad\mathbb{P}(|V_{i}-V_{j}|\leq h)\leq Bh\quad(i\neq j,\ h>0).
+(13)
+Then there are distinct
+i_{1},\cdots,i_{k} such that, for every \pi\in S_{k} ,
+\mathbb{P}(V_{i_{\pi(1)}}<\cdots<V_{i_{\pi(k)}})\geq 1/k!-\varepsilon.
+Proof.
+Fix k\geq 2 and A,B,\varepsilon>0 . Choose T large and h>0 small enough so that kA/T^{2}+\binom{k}{2}Bh\leq\varepsilon/2 . Partition [-T,T] into intervals of length at most h and add the two tail intervals. Then, for V_{i_{1}},\dots,V_{i_{k}} , the probability that two V_{i} ’s are in the same interval is at most
+\sum_{a}\mathbb{P}(|V_{i_{a}}|>T)+\sum_{a<b}\mathbb{P}(|V_{i_{a}}-V_{i_{b}}|\leq h)\leq kA/T^{2}+\binom{k}{2}Bh\leq\varepsilon/2.
+Let B_{i} be the index of the interval containing V_{i} , with the
+intervals indexed from left to right. Apply [ 3 , Theorem 8.1]
+to the finite-valued variables B_{i} , with error \varepsilon/4 . For sufficiently
+large m , it supplies distinct indices i_{1},\dots,i_{k} for which the
+probabilities p_{\pi}=\mathbb{P}(B_{i_{\pi(1)}}<\cdots<B_{i_{\pi(k)}}) differ from one another by at most \varepsilon/2 . The collision estimate gives \sum_{\pi}p_{\pi}\geq 1-\varepsilon/2 , so p_{\pi}\geq\frac{1-\varepsilon/2}{k!}-\varepsilon/2\geq 1/k!-\varepsilon . A strict order of interval indices implies the same strict order of the
+original variables. Hence \mathbb{P}(V_{i_{\pi(1)}}<\cdots<V_{i_{\pi(k)}})\geq 1/k!-\varepsilon
+for every \pi , as required.
+∎
+The following consequence of Theorem  8 will be used in
+Sections  6 and  7 . Put
+\ell(x,y)=\Delta(x,y)+d(x,y).
+Lemma 9 .
+If P has no \varepsilon -pseudo antichain (in particular if \delta_{k}(P)<1/k!-\varepsilon ), every \ell -ball of radius r is covered by at most N_{k,\varepsilon} balls of radius r/2 .
+Proof.
+Take an r/2 -separated subset of the \ell -ball centered at b . Partition the heights into a bounded number of intervals of length r/8 . Within one interval, distinct points satisfy
+d(s,t)=\ell(s,t)-\Delta(s,t)>r/2-r/8=3r/8.
+Apply Theorem  8 with the fixed k to
+X_{z}=(Z_{z}-Z_{b})/r for the vertices in this interval. Since they lie in the
+ball,
+\EE X_{z}^{2}=\frac{\Delta(z,b)^{2}+d(z,b)^{2}}{r^{2}}\leq 1.
+Moreover, \operatorname{sd}(X_{s}-X_{t})>3/8 , so log-concavity and ( 3 ) give
+\mathbb{P}(|X_{s}-X_{t}|\leq u)\leq Cu\hskip 24.0pt(u>0).
+These are precisely the two hypotheses of Theorem  8 . If the interval contained sufficiently many selected vertices, it would give a k -tuple with every order probability at least 1/k!-\varepsilon/(2k!) , and hence an \varepsilon -pseudo antichain, contrary to the hypothesis. Thus the number of selected vertices in each interval, and hence in the ball, is bounded in terms of k,\varepsilon . A maximal r/2 -separated subset supplies centers for the required covering.
+∎
+In particular, balls of bounded radius have covering numbers at most
+Cr^{-D} at scale 0<r\leq 1 , for constants depending only on
+k,\varepsilon .
+4 Proof of Theorem  4
+Proof of Theorem  4 .
+Fix k\geq 2 , and put
+K_{X}:=\sup_{\begin{subarray}{c}0<u\leq 1/2\\
+b\in\mathbb{R}\end{subarray}}u\,|\{x\in X:\mu_{x}\in[b,b+u),\ u\leq\sigma_{x}<2u\}|.
+We first show that, for every nonempty X\subseteq P and
+0<s\leq 1/2 ,
+|\{x\in X:\sigma_{x}\geq s\}|\leq CK_{X}s^{-2},
+(14)
+where C is an absolute constant.
+At each dyadic scale u=2^{j}s\leq 1/2 , partition [0,1] into
+O(1/u) intervals of length u . Each contains at most
+K_{X}/u elements with u\leq\sigma_{x}<2u . Summing
+O(K_{X}/u^{2}) proves ( 14 ). Since c_{x}\leq\sqrt{3}\sigma_{x}
+and c_{x}\leq 1/2 , integration gives
+S_{X}=\int_{0}^{1/2}|\{x\in X:c_{x}>t\}|\,dt\leq\int_{0}^{\infty}\min\{|X|,CK_{X}t^{-2}\}\,dt=O(\sqrt{|X|K_{X}}).
+Hence K_{X}=\Omega(S_{X}^{2}/|X|) , so S_{X}=\omega(|X|^{1/2}) implies K_{X}\to\infty .
+If K_{X}\to\infty , we now show that \delta_{k}(X;P)\to 1/k! . We will find a growing subset of X
+whose normalized coordinates satisfy the two hypotheses of
+Theorem  8 : bounded second moments and a uniform
+small-ball bound for every pair.
+By the definition of K_{X} , choose u,b so that
+A=\{x\in X:\mu_{x}\in[b,b+u),\ u\leq\sigma_{x}<2u\},\hskip 24.0ptm=|A|,\hskip 24.0ptmu\geq K_{X}/2\longrightarrow\infty.
+For x\in A , put V_{x}=(F(x)-b)/u . Then
+0\leq\EE V_{x}<1 and 1\leq\text{Var}V_{x}<4 , so
+\EE V_{x}^{2}\leq 5 . It remains to find many of these coordinates
+whose pairwise differences do not concentrate near zero.
+Put Y_{x}=T_{[-10,10]}(V_{x}) . The density bound in
+( 3 ) gives \|g_{V_{x}}\|_{\infty}\leq\sqrt{2} , and
+Markov’s inequality gives \mathbb{P}(|V_{x}|>10)\leq 1/20 .
+For any interval J of length 1/4 , therefore,
+\mathbb{P}(Y_{x}\in J)\leq\mathbb{P}(V_{x}\in J)+\mathbb{P}(|V_{x}|>10)\leq\frac{\sqrt{2}}{4}+\frac{1}{20}<\frac{1}{2}.
+Taking J=[\EE Y_{x}-1/8,\EE Y_{x}+1/8] shows that
+\text{Var}Y_{x}\geq(1/8)^{2}/2=:v=1/128 .
+For I=[b-10u,b+10u] , we have
+Y_{x}=(T_{I}(F(x))-b)/u . Since every covariance in
+( 7 ) is nonnegative, restricting its sum to A gives
+\sum_{y\in A}\operatorname{Cov}(Y_{x},Y_{y})=u^{-2}\sum_{y\in A}\operatorname{Cov}(T_{I}(F(x)),T_{I}(F(y)))\leq u^{-2}\frac{20u}{4}=\frac{5}{u}.
+Join distinct x,y\in A by an edge when
+\operatorname{Cov}(Y_{x},Y_{y})>v/2 . Each vertex has degree at most
+10/(vu) . Greedily keeping a vertex and deleting its neighbors
+therefore produces a set B\subseteq A with
+|B|\geq\frac{m}{1+10/(vu)}=\Omega(mu)\longrightarrow\infty,\qquad\operatorname{Cov}(Y_{x},Y_{y})\leq v/2\quad(x\neq y\in B).
+Here the implied constant is absolute, since u\leq 1/2 . For distinct x,y\in B ,
+\EE(Y_{x}-Y_{y})^{2}\geq\text{Var}Y_{x}+\text{Var}Y_{y}-2\operatorname{Cov}(Y_{x},Y_{y})\geq v.
+Clipping is 1 -Lipschitz and |Y_{x}-Y_{y}|\leq 20 , hence
+\EE|V_{x}-V_{y}|\geq\EE|Y_{x}-Y_{y}|\geq\frac{\EE(Y_{x}-Y_{y})^{2}}{20}\geq\frac{v}{20}.
+The difference V_{x}-V_{y}=(F(x)-F(y))/u has a log-concave
+density. Thus ( 3 ) gives, for every h>0 ,
+\mathbb{P}(|V_{x}-V_{y}|\leq h)\leq\frac{3h}{\EE|V_{x}-V_{y}|}\leq\frac{60}{v}h.
+Together with \EE V_{x}^{2}\leq 5 and |B|\to\infty , this verifies
+all hypotheses of Theorem  8 . It supplies k
+elements of B\subseteq X with every ordering probability
+1/k!+o(1) . The common positive rescaling preserves their orders,
+and the orders under F have the same law as under f .
+Therefore \delta_{k}(X;P)\to 1/k! . Together with the bound on K_{X} , this proves the first assertion.
+Now fix \varepsilon>0 , and suppose \delta_{k}(X;P)<1/k!-\varepsilon ; all constants below may depend on k,\varepsilon . The preceding argument gives K_{X}=O_{k,\varepsilon}(1) .
+Thus ( 14 ) implies
+|\{x\in X:\sigma_{x}>s\}|\leq Cs^{-2}\qquad(s>0).
+(15)
+We refine the count by covering in the difference metric d in rank units.
+Choose an integer L\geq 2 large enough that the finite selection
+theorem applies to L variables satisfying
+\EE V_{i}^{2}\leq 5 and
+\mathbb{P}(|V_{i}-V_{j}|\leq h)\leq 4\sqrt{2}\,h , with target error
+\varepsilon/2 . Put D=\log_{2}L . We claim that, if 0<u\leq s
+and Y\subseteq X satisfies
+\mu_{x}\in[b,b+u),\qquad\sigma_{x}\leq s,\qquad c_{x}\geq u\quad(x\in Y),
+then
+|Y|\leq C(s/u)^{D}.
+(16)
+Consider a ball in Y , centered at a\in Y , of radius
+r\geq(n+1)u/2 . For any subset in this ball with pairwise distances
+greater than r/2 , set V_{x}=(Z_{x}-Z_{a})/r . Then
+\EE V_{x}^{2}=\frac{d(x,a)^{2}+(n+1)^{2}(\mu_{x}-\mu_{a})^{2}}{r^{2}}\leq 5,\qquad\mathbb{P}(|V_{x}-V_{y}|\leq h)\leq\frac{2\sqrt{2}\,hr}{d(x,y)}\leq 4\sqrt{2}\,h.
+The second bound follows from the log-concave density bound in
+( 3 ). Subtracting the same random coordinate preserves
+all orders. The deficit therefore forces this separated subset to
+have fewer than L elements. Taking a maximal separated subset
+covers the ball by at most L balls of radius r/2 , with centers
+in Y .
+The diameter of Y is at most 2(n+1)s . Start with a ball of radius
+2^{J}(n+1)u , where J=\lceil\log_{2}(2s/u)\rceil , and apply the
+covering step J+2 times. The final radii are (n+1)u/4 .
+By ( 5 ), distinct points of Y have distance at least
+(n+1)u/\sqrt{3}>(n+1)u/2 , so each final ball contains at most one point.
+Hence |Y|\leq L^{J+2}\leq C(s/u)^{D} , proving
+( 16 ).
+For 0<u\leq 1/2 , separate the elements with c_{x}\geq u into
+those with \sigma_{x}>s and those with \sigma_{x}\leq s .
+Use ( 15 ) for the first group and partition
+the second group’s coordinate means into O(1/u) intervals of length u .
+Equation ( 16 ) gives, for any s\geq u ,
+|\{x\in X:c_{x}\geq u\}|\leq C\left(s^{-2}+s^{D}u^{-(D+1)}\right).
+Choose s=u^{(D+1)/(D+2)} . Both terms are u^{-p} , where
+p=2(D+1)/(D+2)\in(1,2) . Integrating this count, using
+c_{x}\leq 1/2 , yields
+S_{X}\leq\int_{0}^{\infty}\min\{|X|,Cu^{-p}\}\,du\leq C^{\prime}|X|^{1-1/p}=C^{\prime}|X|^{1/2-\gamma},\hskip 24.0pt\gamma=\frac{1}{2(D+1)}>0.
+Taking \eta=\gamma , the contrapositive proves ( 1 ).
+∎
+5 Counterexamples for window and local width thresholds
+Let C_{t} be the chain of size t . We use P+Q to denote the parallel sum (disjoint union) of P and Q , and P\oplus Q for the series sum (i.e. every element of P precedes every element of Q . Both constructions in this section are series-parallel, meaning they can be formed from chains by + and \oplus .
+Note that both constructions generalize to \delta_{k} , as for every fixed k\geq 3 , restricting a k -tuple to three elements gives, for any set X of size at least k ,
+\delta_{k}(X;P)\leq\frac{6}{k!}\delta_{3}(X;P)
+5.1 A recursive example without balanced triples
+Fix 0<\theta<1 and a sufficiently large integer N . Starting from
+P_{0}=C_{N} , put
+n_{r}=|P_{r}|,\qquad p_{r}=\lceil\theta n_{r}\rceil,\qquad B_{r}=C_{p_{r}}\oplus P_{r}\oplus P_{r}\oplus C_{p_{r}},\qquad P_{r+1}=B_{r}+B_{r}.
+(17)
+Copies in these expressions are disjoint. Clearly \delta(P_{r})=1/2 when r\geq 1 .
+Taking an n -element component in a series sum of total size b multiplies each c_{x} by (n+1)/(b+1) , while parallel composition leaves c_{x} unchanged. Each end-chain element contributes 1/(2n_{r}+2p_{r}+1) . Thus
+n_{r+1}=4(n_{r}+p_{r}),\hskip 24.0ptw(P_{r})=2^{r},\hskip 24.0ptS_{P_{r+1}}=\frac{4(n_{r}+1)}{2n_{r}+2p_{r}+1}S_{P_{r}}+\frac{4p_{r}}{2n_{r}+2p_{r}+1}.
+The size multiplier tends to 4(1+\theta) and the S_{P} multiplier to 2/(1+\theta)>1 , with summable errors O(1/n_{r}) . Consequently, for fixed N ,
+n_{r}=\Theta\bigl((4(1+\theta))^{r}\bigr),\qquad w(P_{r})=\Theta(n_{r}^{\beta_{\theta}}),\qquad S_{P_{r}}=\Theta(n_{r}^{a_{\theta}}),
+(18)
+where
+\beta_{\theta}=\frac{\log 2}{\log(4(1+\theta))},\hskip 24.0pta_{\theta}=3\beta_{\theta}-1=\frac{\log(2/(1+\theta))}{\log(4(1+\theta))}.
+Both exponents approach 1/2 from below as \theta\to 0 .
+Write U\leq_{\rm st}V if \mathbb{P}(U>t)\leq\mathbb{P}(V>t) for every t .
+We use the following observation.
+Lemma 10 (Nearly uniform triples) .
+Let X,Y,Z have continuous, stochastically ordered marginal laws,
+with Z independent of (X,Y) . Suppose the conditional law of either
+of X,Y , given the other, increases stochastically with the conditioning
+value. If each of the six orders has probability at least 1/6-\varepsilon ,
+where \varepsilon\geq 0 , then, for every s,t\in\mathbb{R} ,
+0\leq\mathbb{P}(X\leq s,Y\leq t)-\mathbb{P}(X\leq s)\mathbb{P}(Y\leq t)\leq 48\varepsilon.
+(19)
+Proof.
+Write H_{X},H_{Y},H_{Z} for the distribution functions, and put
+U=H_{X}(X) , V=H_{Y}(Y) , W=H_{Z}(Z) . These variables are uniform
+on [0,1] , with W independent of (U,V) . Stochastic ordering
+makes \{X<Z\} and \{U<W\} nested almost surely, so
+\mathbb{P}\bigl(\{X<Z\}\mathbin{\triangle}\{U<W\}\bigr)=|\mathbb{P}(X<Z)-1/2|\leq 3\varepsilon.
+The same holds for Y,Z . Thus
+q:=\mathbb{P}(\min(U,V)<W<\max(U,V))\geq 1/3-8\varepsilon .
+Put D(u,v)=\mathbb{P}(U\leq u,V\leq v)-uv . Conditional monotonicity
+makes D concave in each coordinate, with zero boundary values,
+so D\geq 0 . Independence of W gives
+\int_{0}^{1}D(t,t)\,dt=\frac{1/3-q}{2}\leq 4\varepsilon.
+Concavity in the two coordinates also gives
+D(t,t)\geq\min\{t,1-t\}^{2}D(u,v) for all u,v,t\in[0,1] .
+Integrating yields D(u,v)\leq 48\varepsilon ; take u=H_{X}(s) and
+v=H_{Y}(t) to obtain ( 19 ).
+∎
+The order-polytope density is log-supermodular, since its support is closed
+under coordinatewise minimum and maximum. The Ahlswede–Daykin
+Four-Functions theorem  [ 1 ] , applied on grids and then by approximation,
+gives the same property for each two-coordinate marginal density g :
+g(x,s)g(x^{\prime},t)\geq g(x,t)g(x^{\prime},s)\qquad(x<x^{\prime},\ s<t).
+Integrating over s\leq a<t and normalizing shows that
+\mathbb{P}(Y>a\mid X=x) is nondecreasing in x . Exchanging X,Y
+gives conditional stochastic monotonicity in both directions.
+Proof of triple bound in Theorem  6 .
+The coordinate laws of P_{r} are totally stochastically ordered:
+this holds for a chain, series sums preserve it by their common
+increasing affine embeddings, and parallel duplication repeats the same
+list of laws. Put n=n_{r} , p=p_{r} , b=2n+2p . An old copy preceded
+by a\in\{p,p+n\} has embedding
+F^{\prime}_{i}=L+TF_{i},\qquad(L,T,1-L-T)\sim\operatorname{Dirichlet}(a,n+1,b-a-n),
+(20)
+independently of its old coordinates. Total variance and Dirichlet
+moments give
+2b\text{Var}(F^{\prime}_{i})\leq\frac{2b(n+1)(n+2)}{n(b+1)(b+2)}\,n\text{Var}(F_{i})+1/2.
+The coefficient tends to 1/(1+\theta)<1 , and end-chain coordinates
+have scaled variance at most 1/2 . For sufficiently large N ,
+iteration therefore gives
+\sup_{r,x\in P_{r}}n_{r}\text{Var}(F_{x})\leq C_{\theta}.
+(21)
+Consider an antichain triple with least ordering probability 1/6-\xi .
+Restrict it to its smallest recursive component P_{s} , preserving its
+ordering law, and put n=n_{s-1} , p=p_{s-1} , b=2n+2p ,
+so m=|P_{s}|=2b . Two elements x,y share an old copy in one branch,
+while z lies in the other and is independent of them.
+In ( 20 ), put R=L+T . The old covariance is nonnegative by FKG, and \text{Var}L,\text{Var}R\geq\operatorname{Cov}(L,R) .
+Since conditional means are convex combinations of L,R , total covariance gives
+m\operatorname{Cov}(F_{x},F_{y})\geq 2b\operatorname{Cov}(L,R)=\frac{2b\,p(n+p)}{(b+1)^{2}(b+2)}\geq c_{\theta}>0.
+(22)
+Put A=\sqrt{m}(F_{x}-\mu_{x}) and B=\sqrt{m}(F_{y}-\mu_{y}) . Then
+\text{Var}A,\text{Var}B\leq C_{\theta} and \operatorname{Cov}(A,B)\geq c_{\theta} .
+The tail bound ( 4 ) and Cauchy–Schwarz allow a fixed
+K=K_{\theta}\geq\sqrt{C_{\theta}} such that clipping both variables to [-K,K]
+leaves covariance at least c_{\theta}/2 .
+Apply Lemma  10 to (F_{x},F_{y},F_{z}) .
+Its rectangle bound is preserved by separate increasing affine changes
+of coordinates. Integrating the indicator covariances over [-K,K]^{2}
+therefore gives
+c_{\theta}/2\leq\operatorname{Cov}\bigl(T_{[-K,K]}(A),T_{[-K,K]}(B)\bigr)\leq 48\xi(2K)^{2}.
+Hence \xi\geq\eta_{\theta}:=c_{\theta}/(384K_{\theta}^{2})>0 , uniformly in the
+depth and in sufficiently large seed sizes. Since \eta_{\theta}\leq 1/384 ,
+triples containing a comparable pair satisfy the same bound trivially. Finally, choose \theta so that a_{\theta}>1/2-\varepsilon , and fix such an N .
+Equation ( 18 ), together with \delta(P_{r})=1/2
+for r\geq 1 , proves Theorem  6 .
+∎
+5.2 A maximum antichain without balanced triples
+Proof of Theorem  7 .
+Take H=P_{r} from the preceding construction, with M=|H| and
+w=2^{r}=\Theta(M^{\beta_{\theta}}) . Choose one seed-chain vertex and,
+at each step, its descendants in the first old copy of each branch.
+They form a maximum antichain D of size w . Symmetry gives
+identical marginals on D , and ( 21 ) gives
+\EE F_{x}=\mu,\qquad\text{Var}(F_{x})\leq C_{\theta}/M\quad(x\in D).
+Fix a sufficiently large constant L=L(\theta) , and put
+h=\left\lceil L\sqrt{M}\right\rceil,\hskip 24.0ptT=\left\lfloor M/(2h)\right\rfloor.
+Put
+Q_{j}=C_{jh}\oplus H\oplus C_{M-jh}\hskip 12.0pt(1\leq j\leq T),\hskip 24.0ptP=Q_{1}+\cdots+Q_{T},\hskip 24.0ptA=\bigcup_{j=1}^{T}D^{(j)}.
+(23)
+Since the first vertices of the prefix chains are independent and identically
+distributed, any k of them have all k! orders equally likely, so \delta_{k}(P)=1/k! whenever T\geq k .
+Every branch has size 2M and width w , so A is a maximum antichain. Its groups have coordinate mean spacing h/(2M+1) , while all their
+variances are O_{\theta}(1/M) :
+\mu_{j}=\frac{jh+(M+1)\mu}{2M+1},\qquad\text{Var}(F_{x})\leq C_{1}/M\quad(x\in D^{(j)}).
+(24)
+Indeed the embedding is F^{\prime}_{x}=U+VF_{x} , with
+(U,V,1-U-V)\sim\operatorname{Dirichlet}(jh,M+1,M-jh) ;
+its added variance is at most 1/[4(2M+2)] .
+For i<j , independence across branches and Chebyshev give
+\mathbb{P}(F_{y}<F_{x})\leq 18C_{1}/L^{2}\leq 1/4\qquad(x\in D^{(i)},\ y\in D^{(j)}),
+once L is large enough. Any triple meeting different branches
+has three orders containing such a reversed pair, so one has
+probability at most 1/12 . A triple within a branch retains its
+ordering law in H . Therefore
+\delta_{3}(A;P)\leq 1/6-\eta^{\prime},\qquad\eta^{\prime}=\min\{\eta_{\theta},1/12\}>0.
+(25)
+Since T=\Theta(\sqrt{M}) , we have
+n=2MT=\Theta(M^{3/2}),\hskip 24.0pt|A|=Tw=\Theta\left(n^{(1+2\beta_{\theta})/3}\right).
+Each branch has M end-chain elements, each contributing
+1/(2M+1) , while the old c_{x} values are multiplied by
+(M+1)/(2M+1) . Thus
+S_{P}=T\frac{(M+1)S_{H}+M}{2M+1}=\Theta\bigl(n^{2\beta_{\theta}-1/3}\bigr).
+(26)
+Choose \theta so that \beta_{\theta}>1/2-\varepsilon/2 . Then both
+|A| and S_{P} are \omega(n^{2/3-\varepsilon}) , as required.
+∎
+6 Reduction to small gaps
+For every nonempty B\subseteq P , define its height span and its diameter in d by
+H(B):=\max_{x,y\in B}\Delta(x,y),\qquad D(B):=\max_{x,y\in B}d(x,y).
+We write H_{P}(B) and D_{P}(B) when the underlying poset is unclear.
+Lemma 11 .
+Fix k\geq 2 and \varepsilon>0 . There are constants C>0 and \eta>0 such that, if \delta_{k}(P)<1/k!-\varepsilon , every nonempty antichain B\subseteq P satisfies
+|B|\leq C\left(1+H(B)+D(B)\right)^{1-\eta}.
+(27)
+Proof.
+Put m=|B| , T=H(B)+D(B) , and
+A=\{x\in B:(n+1)c_{x}\geq m/4\}.
+We have |A|\geq m/2 : otherwise q=|B\backslash A|>m/2 , and ( 6 ) gives
+q^{2}/2\leq\sum_{x\in B\setminus A}(n+1)c_{x}<qm/4,
+a contradiction. By ( 5 ), distinct x,y\in A satisfy
+\ell(x,y)\geq d(x,y)\geq m/(4\sqrt{3}) , while the \ell -diameter of A
+is at most T . The doubling bound in Lemma  9
+therefore gives constants C_{0},p>0 , depending only on k,\varepsilon , such that
+m\leq C_{0}(1+T/m)^{p}.
+If T\leq m , this bounds m by a constant. If T>m , it gives
+m^{p+1}\leq C_{0}2^{p}T^{p} . Thus in both cases
+m\leq C(1+T)^{p/(p+1)} , proving the claim with \eta=1/(p+1) .
+∎
+If the elements of P are indexed so that h(x_{1})\leq h(x_{2})\leq\dots\leq h(x_{n}) , then let the gap of P be
+G(P)=\max(h(x_{1}),h(x_{2})-h(x_{1}),\dots,h(x_{n})-h(x_{n-1}),n+1-h(x_{n})).
+Also, put
+R(P)=\max\bigl(\{1\}\cup\{d(x,y):\Delta(x,y)\leq d(x,y)\}\bigr).
+(28)
+We write R=R(P) and G=G(P) when the poset P is clear.
+Lemma 12 .
+Put M=\max(R,G) . For all vertices x,y ,
+d(x,y)^{2}\leq 4M\bigl(\Delta(x,y)+M\bigr),
+(29)
+and for every interval I of length M , |\{z\in P:h(z)\in I\}|\leq 8M+1 .
+Proof.
+First, the definition of R gives, for any vertices u,v ,
+d(u,v)\leq\max\{R,\Delta(u,v)\}.
+Indeed, if d(u,v)\geq\Delta(u,v) , this pair enters the maximum
+defining R , so d(u,v)\leq R . Otherwise d(u,v)<\Delta(u,v) .
+The case x=y is immediate. For distinct x,y , interchange them
+if necessary so that h(x)\leq h(y) , and list the vertices between
+them in nondecreasing height order, breaking ties arbitrarily.
+Starting at x_{0}=x , choose the next anchor to be the first vertex
+whose height is at least M larger than the current anchor’s height.
+If no such vertex occurs before or at y , finish with y as the
+last anchor. Stop as soon as y has been selected, and write the
+resulting anchors as x_{0},\ldots,x_{q}=y . Every step except possibly the last advances the height by at least M . Since the advances sum to \Delta(x,y) , we have
+(q-1)M\leq\Delta(x,y),\qquad q\leq 1+\frac{\Delta(x,y)}{M}.
+A step chosen by the threshold rule advances the height by at most
+M+G\leq 2M : just before the first vertex crossing the threshold,
+the advance is less than M , and the next gap is at most G .
+A final step that does not reach the threshold has advance less
+than M . Thus every anchor step satisfies
+d(x_{i-1},x_{i})\leq\max\{R,\Delta(x_{i-1},x_{i})\}\leq 2M.
+Equation ( 9 ) now gives
+d(x,y)^{2}\leq\sum_{i=1}^{q}d(x_{i-1},x_{i})^{2}\leq q(2M)^{2}\leq 4M^{2}\left(1+\frac{\Delta(x,y)}{M}\right)=4M\bigl(\Delta(x,y)+M\bigr).
+This proves ( 29 ). For the vertex count, choose an anchor b in a nonempty interval of length M . For each other vertex z there,
+d(z,b)\leq\max\{R,\Delta(z,b)\}\leq M , hence
+\EE(Z_{z}-Z_{b})^{2}\leq 2M^{2} and \mathbb{P}(|Z_{z}-Z_{b}|\leq 2M)\geq 1/2 .
+Condition on the linear extension and write f(b)=j . The positive differences
+from Z_{b} have distributions (n+1)\operatorname{Beta}(k,n+1-k) ,
+1\leq k\leq n-j . Their summed density is bounded by the sum over
+1\leq k\leq n , which before scaling is
+\sum_{k=1}^{n}\frac{n!}{(k-1)!(n-k)!}t^{k-1}(1-t)^{n-k}=n.
+Thus the summed density is at most n/(n+1) on the positive half-line;
+the negative half-line is identical. Averaging over the extension gives,
+for every interval I\subset\mathbb{R} ,
+\sum_{z\neq b}\mathbb{P}(Z_{z}-Z_{b}\in I)\leq\frac{n}{n+1}|I|.
+Apply this to I=[-2M,2M] . Each vertex in the chosen interval other
+than b contributes at least 1/2 , so there are at most 8M such vertices.
+Including b gives the asserted bound 8M+1 .
+∎
+Lemma 13 .
+Fix k\geq 2 and \varepsilon,\theta>0 . For all sufficiently large
+M=\max\{R(P),G(P)\} , if P has an internal height gap of size at least
+\theta M , then \delta_{k}(P)\geq 1/k!-\varepsilon.
+Proof.
+Suppose instead that \delta_{k}(P)<1/k!-\varepsilon . Let g\geq\theta M be the
+size of an internal height gap, with endpoints u,v , so
+h_{P}(v)-h_{P}(u)=g , and put
+I=\{z:h_{P}(z)\leq h_{P}(u)\},\qquad J=P\setminus I,\qquad L=AM\log^{2}M,
+where A is a sufficiently large absolute constant.
+Use the original coordinates Z_{z}=(n+1)F(z) throughout.
+By Lemma  12 and ( 4 ), applied to
+Z_{y}-Z_{x}-H , for
+H=h_{P}(y)-h_{P}(x)\geq CM ,
+\mathbb{P}_{P}(Z_{y}<Z_{x})\leq\exp\left(1-\frac{H}{d_{P}(x,y)}\right)\leq C\exp(-c\sqrt{H/M}).
+Form Q^{\prime} by adjoining, all at once, the comparisons
+z<u\quad\text{if }h_{P}(z)\leq h_{P}(u)-L,\qquad v<z\quad\text{if }h_{P}(z)\geq h_{P}(v)+L.
+These comparisons stay within I and J . Let E be the event that all comparisons are satisfied for F .
+Partition the values below h_{P}(u)-L and above h_{P}(v)+L into intervals of length M . Each interval contains at most 8M+1 vertices by
+Lemma  12 . The union bound therefore gives
+\mathbb{P}_{P}(E^{c})\leq CM\sum_{j\geq\lfloor L/M\rfloor}e^{-c\sqrt{j}}\leq M^{-4},
+provided A and then M are sufficiently large.
+Thus E has positive probability, the added comparisons are consistent,
+and conditioning gives the uniform order-polytope law of Q^{\prime} . Since the
+ground set and rank scale are unchanged, h_{Q^{\prime}}(z)=\EE_{P}[Z_{z}\mid E] .
+No comparison is added from J to I , so I remains an ideal.
+For s\in I,t\in J , write H=h_{P}(t)-h_{P}(s)\geq g\geq\theta M .
+Equation ( 29 ) gives
+d_{P}(s,t)/H\leq C_{\theta} .
+Putting q=\mathbb{P}_{P}(E^{c})\leq M^{-4} in ( 10 ), we obtain
+\left|\frac{h_{Q^{\prime}}(t)-h_{Q^{\prime}}(s)}{h_{P}(t)-h_{P}(s)}-1\right|\leq C_{\theta}\sqrt{\frac{q}{1-q}}\leq\frac{1}{2}
+for sufficiently large M in terms of \theta . Hence
+\min_{t\in J}h_{Q^{\prime}}(t)-\max_{s\in I}h_{Q^{\prime}}(s)\geq g/2.
+Every vertex of I whose original height is at most h_{P}(u)-L now lies
+below u , and every vertex of J whose original height is at least
+h_{P}(v)+L now lies above v . Thus the original heights from
+\max_{Q^{\prime}}I lie in (h_{P}(u)-L,h_{P}(u)] , and those from
+\min_{Q^{\prime}}J lie in [h_{P}(v),h_{P}(v)+L) . By applying ( 12 ) in Q^{\prime} , we have
+g/2\leq|\max_{Q^{\prime}}I|+|\min_{Q^{\prime}}J|-1.
+Choosing the larger of these antichains gives B\subseteq P with
+|B|\geq g/4\geq\theta M/4,\qquad H_{P}(B)\leq L=AM\log^{2}M.
+(30)
+Equation ( 29 ) then gives D_{P}(B)=O(M\log M) .
+Lemma  11 , for a fixed \eta=\eta(k,\varepsilon)>0 ,
+instead gives
+|B|=O_{\theta,k,\varepsilon}\bigl((M\log^{2}M)^{1-\eta}\bigr)=o(M),
+contradicting ( 30 ) for sufficiently large M .
+∎
+Theorem 14 .
+For every fixed k\geq 2 , t\geq 1 , and \varepsilon>0 , there exists
+R_{*}=R_{*}(k,t,\varepsilon)>0 such that every finite poset P with
+G(P)<R(P) and R(P)\geq R_{*} contains either an \varepsilon -pseudo antichain of
+size k or an \varepsilon -pseudo insertor of size t+1 .
+Theorem  2 follows as a corollary.
+Proof of Theorem  2 .
+Fix k\geq 2 , t\geq 1 , and \varepsilon>0 , and put
+\gamma=\min\{\varepsilon/2,1/(2(t+1))\} and \beta=\gamma/(2k!) .
+Suppose P_{0} contains no \varepsilon -pseudo antichain of size k .
+Adjoin a unique minimum and maximum to obtain P ; its width and the
+relative-order laws on old vertices are unchanged. Any tuple containing
+a new vertex has a deterministic pair order, and hence TV distance at
+least 1/2 from \mathcal{U}_{k} . Thus P contains no \gamma -pseudo antichain
+of size k , and \delta_{k}(P)<1/k!-\beta .
+Let R_{*}=R_{*}(k,t,\gamma) be the threshold in Theorem  14 , and let M_{0} be the threshold in Lemma  13 for k,\beta,\theta=1 .
+Put M=\max(R,G) . For every vertex x and a neighbor y in height order, (n+1)c_{x}\leq\sqrt{3}\,d(x,y)\leq\sqrt{3}M .
+The antichain window bound gives w(P_{0})=w(P)\leq 2\sqrt{3}M .
+If
+w(P_{0})>2\sqrt{3}\max\{M_{0},R_{*},1\},
+then M>M_{0} , M>R_{*} , and M>1 . If G=M , the largest height gap
+is internal, since the endpoint gaps are one. Lemma  13
+with \theta=1 would then give \delta_{k}(P)\geq 1/k!-\beta , a contradiction.
+Thus G<M , so M=R , G<R , and R>R_{*} .
+Theorem  14 now gives a \gamma -pseudo insertor
+Z=\{x,y_{1},\ldots,y_{t}\} in P , with its defining labelling.
+In the target law \mathcal{I}_{t} , the comparison probabilities are
+i/(t+1) , 1\leq i\leq t . Since the TV error is at most \gamma<\varepsilon , the selected vertices all belong to P_{0} , so
+d_{\mathrm{TV}}\bigl(\mathcal{L}_{P_{0};Z},\mathcal{I}_{t}\bigr)\leq\gamma<\varepsilon.
+∎
+The same reduction gives a short proof of the 1/e bound.
+Proof that w(P)\to\infty implies \delta(P)\geq 1/e-o(1) .
+Suppose instead that w(P)\to\infty and \delta(P)\leq 1/e-\varepsilon for some
+fixed \varepsilon>0 . As in the preceding proof, adjoin one universal minimum
+and maximum. Lemma  13 and the window bounds then
+give G=o(R) and R\to\infty , while \delta(P) is unchanged.
+Choose x,y with d(x,y)=R and \Delta(x,y)\leq R , and list the
+vertices from x to y in nondecreasing height order as
+u_{0}=x,\ldots,u_{m}=y , interchanging x,y if necessary.
+Put \Delta_{i}=\Delta(u_{i-1},u_{i}) and d_{i}=d(u_{i-1},u_{i}) .
+Equation ( 9 ) gives
+R^{2}\leq\sum_{i=1}^{m}d_{i}^{2},\qquad\sum_{i=1}^{m}\Delta_{i}^{2}\leq G\sum_{i=1}^{m}\Delta_{i}=G\Delta(x,y)\leq GR.
+Consequently some consecutive pair u,v satisfies
+\Delta(u,v)/d(u,v)\leq\sqrt{G/R}=o(1) .
+For the log-concave variable V=Z_{u}-Z_{v} , both sides of its mean have
+probability at least 1/e . Indeed, its survival function S is
+log-concave, so Jensen gives
+\log S(\EE V)\geq\EE\log S(V)=-1 ; apply the same argument to -V .
+Moving the threshold from \EE V to zero and using the density bound
+in ( 3 ), we obtain
+\delta(P)\geq\min\{\mathbb{P}(V<0),\mathbb{P}(V>0)\}\geq\frac{1}{e}-\sqrt{2}\,\frac{\Delta(u,v)}{d(u,v)}=\frac{1}{e}-o(1),
+a contradiction.
+∎
+7 Proof of Theorem  14
+Proof.
+It suffices to treat 0<\varepsilon<\frac{1}{2(t+1)} . Fix k\geq 2 and t\geq 1 .
+We prove that there is R_{*}=R_{*}(k,t,\varepsilon) such that the second
+alternative holds for P_{0} with G(P_{0})<R(P_{0}) , R(P_{0})\geq R_{*} , and
+no \varepsilon -pseudo antichain of size k .
+Stage 1: Normalize coordinates and count them locally.
+Writing m=|P_{0}| , form P=C_{m^{2}}\oplus P_{0}\oplus C_{m^{2}} and put
+n=|P|=2m^{2}+m . Clearly w(P)=w(P_{0}) , G(P)=G(P_{0}) , and P has no \varepsilon -pseudo antichain.
+For distinct u,v\in P , put D=f(v)-f(u) . Conditional on the extension,
+the rank-unit difference Z_{v}-Z_{u} has mean D and variance
+|D|(n+1-|D|)/(n+2) . Thus
+d(u,v)^{2}=\text{Var}(D)+\EE\frac{|D|(n+1-|D|)}{n+2}\leq\text{Var}(D)+\EE|D|.
+(31)
+For u,v\in P_{0} , the law of D and its mean are unchanged by padding,
+while the conditional variance of Z_{u}-Z_{v} at s=|D| is s-s(s+1)/(n+2) , which increases with n . Thus d_{P}(u,v)\geq d_{P_{0}}(u,v) and \Delta_{P}(u,v)=\Delta_{P_{0}}(u,v) , so R:=R(P)\geq R(P_{0}) . Hence it suffices to find an \varepsilon -pseudo insertor in P .
+For u,v\notin P_{0} , D is a fixed nonzero integer, so d(u,v)^{2}<|D|\leq D^{2}=\Delta^{2}(u,v) and the pair cannot enter the maximum defining R . For u,v\in P_{0} , |D|\leq m gives d(u,v)^{2}\leq m^{2}+m . For u\in P_{0},v\notin P_{0} , D has constant sign and ranges over an interval of at most m values, so if this pair enters the maximum, then \EE|D|=|\EE D|\leq d(u,v) , so d(u,v)^{2}\leq m^{2}+d(u,v) and d(u,v)\leq m+1 . Consequently R\leq m+1 , and a pair attaining R>1 has a vertex in P_{0} .
+Choose a pair x,y attaining R , with x\in P_{0} ; then \Delta(x,y)\leq d(x,y)=R . For each vertex z\in P , put
+A_{z}=\frac{Z_{z}-Z_{x}}{R}=b_{z}+W_{z},\qquad b_{z}=\frac{h(z)-h(x)}{R},\qquad\EE W_{z}=0.
+(32)
+We think of b_{z} as the mean height of z relative to the anchor x , and W_{z} as its “centered fluctuation,” both in units of R . Write
+d_{0}(s,t)=\|W_{s}-W_{t}\|_{2}=\frac{d(s,t)}{R},\qquad\ell_{0}(s,t)=|b_{s}-b_{t}|+d_{0}(s,t).
+In particular b_{x}=W_{x}=0 , |b_{y}|\leq 1 , and d_{0}(x,y)=1 . The joint law of (W_{z})_{z\in P} is log-concave, since log-concavity is preserved by the affine maps.
+Since G(P)<R , Lemma  12 with M=R gives
+\EE W_{z}^{2}=\frac{d(z,x)^{2}}{R^{2}}\leq 4\left(1+\frac{\Delta(z,x)}{R}\right)=4(1+|b_{z}|).
+(33)
+Similarly,
+d_{0}(s,t)=\frac{d(s,t)}{R}\leq\max\left\{1,\frac{\Delta(s,t)}{R}\right\}=\max\{1,|b_{s}-b_{t}|\}.
+(34)
+The metric \ell_{0} has a uniform doubling constant N_{k,\varepsilon} by Lemma  9 .
+For an interval I (with each endpoint either included or excluded), write |I| for its length and put
+N(w;I)=\frac{1}{R}\#\{z:b_{z}+w_{z}\in I\}.
+By Lemma  12 , every interval I of length 1 contains at most 9R of the mean heights b_{z} . We show that, for every fixed T,\zeta,q>0 , for sufficiently large R ,
+\mathbb{P}\left(\sup_{I\subseteq[-T,T]}|N(W;I)-|I||>\zeta\right)<q.
+(35)
+Proof.
+Proof of ( 35 ) Conditional on the linear extension f , let f(x)=r . Exchangeability of the n+1 uniform spacings gives, for fixed u>0 and sufficiently large R ,
+\#\{z:0<A_{z}\leq u\}\ \stackrel{{\scriptstyle\mathrm{law}}}{{=}}\ \min\{\operatorname{Bin}(n,uR/(n+1)),\,n-r\}.
+Indeed, consecutive spacings to the right of U_{(r)} have the law
+of an initial segment of the spacings starting at zero; their partial
+sums count uniform sample points, stopped after n-r points.
+Since x\in P_{0} and R\leq m+1 ,
+\min\{r-1,n-r\}\geq m^{2},\qquad m\geq R-1\geq R/2\quad(R\geq 2).
+The probability of truncation is at most uR/m^{2}\leq 4u/R by
+Markov’s inequality. The binomial mean differs from uR by
+uR/(n+1) , and its variance is at most uR . Once u/(n+1)\leq\zeta/2 ,
+Chebyshev’s inequality therefore gives
+\mathbb{P}\left(\left|\frac{1}{R}\#\{z:0<A_{z}\leq u\}-u\right|>\zeta\right)\leq\frac{4u}{R}+\frac{4u}{\zeta^{2}R}.
+The left side of the anchor is identical, with truncation at r-1 ;
+the anchor contributes only 1/R . Subtraction gives the assertion
+for each fixed interval. For uniformity, choose a finite grid in
+[-T,T] of mesh at most \zeta/16 , including both endpoints.
+The union bound makes every grid-interval error at most \zeta/2
+outside an event of probability q . Any interval is sandwiched
+between grid intervals whose lengths differ from its length by at
+most four mesh widths; the inner interval may be empty. Monotonicity
+of counts now gives an error at most \zeta/2+\zeta/4<\zeta .
+Open and closed endpoint conventions are covered by the same
+sandwich, including the anchor. This proves ( 35 ).∎
+Stage 2: Choose the reference vertex.
+Fix H>0 and 0<\eta<1 , and put s=\eta/2 and
+I_{h}=(h-s,h+s] . We choose a vertex p near height zero and finitely
+many measurements that distinguish vertices far from p . Stage 3
+will find a vertex close to p in each I_{h} , |h|\leq H .
+For g\in\mathcal{G}:=\{0\leq g\leq 2,\ \EE g=1\} , put
+u_{g}(z)=\EE[gW_{z}] . Since \EE W_{z}=0 and \|g-1\|_{2}\leq 1 ,
+Cauchy–Schwarz and ( 33 ) give
+|u_{g}(z)|=|\EE[(g-1)W_{z}]|\leq\|g-1\|_{2}\|W_{z}\|_{2}\leq 2\sqrt{1+|b_{z}|}.
+(36)
+Likewise,
+|u_{g}(v)-u_{g}(w)|=|\EE[(g-1)(W_{v}-W_{w})]|\leq\|g-1\|_{2}\|W_{v}-W_{w}\|_{2}\leq d_{0}(v,w).
+(37)
+For centered log-concave V , Hölder’s inequality and
+( 4 ) give
+\EE|V|^{2}\leq(\EE|V|)^{2/3}(\EE|V|^{4})^{1/3}\leq(24e)^{1/3}(\EE|V|)^{2/3}(\EE|V|^{2})^{2/3}.
+Thus \EE|V|\geq c_{0}\|V\|_{2} , where c_{0}=(24e)^{-1/2} ;
+the zero-variance case is immediate. Put r_{0}=c_{0}\eta/4 .
+Choose an \ell_{0} -net v_{1},\ldots,v_{q} at resolution r_{0} for
+|b_{z}|\leq H+1 . By ( 34 ), this window lies within
+\ell_{0} -distance 2(H+1) of x . Doubling therefore gives
+q\leq Q=Q(k,\varepsilon,H,\eta) , with Q a fixed positive integer.
+Let \mu_{0} be uniform on \{z:b_{z}\in I_{0}\} , which contains x .
+Doubling covers this set by at most K_{0}=K_{0}(k,\varepsilon,\eta) \ell_{0} -balls of radius
+r_{0}/2 . Assign each vertex to one containing ball. The resulting
+clusters have d_{0} -diameter at most r_{0} , and a largest cluster
+\mathcal{C}_{*} has \mu_{0} -mass at least \alpha_{0}:=1/K_{0} .
+Choose p\in\mathcal{C}_{*} . In particular, |b_{p}|\leq s<\eta .
+For each representative v_{i} , set
+g_{i}=1+\tfrac{1}{2}(\operatorname{sgn}(W_{v_{i}}-W_{p})-\EE\operatorname{sgn}(W_{v_{i}}-W_{p})),\hskip 24.0ptt_{i}(z)=u_{g_{i}}(z)-u_{g_{i}}(p),
+where \operatorname{sgn}(0)=0 . Since the sign lies in [-1,1] ,
+0\leq g_{i}\leq 2 and \EE g_{i}=1 . Centering W_{z}-W_{p} gives
+t_{i}(z)=\tfrac{1}{2}\EE[\operatorname{sgn}(W_{v_{i}}-W_{p})(W_{z}-W_{p})],\qquad|t_{i}(z)|\leq\tfrac{1}{2}d_{0}(z,p).
+At v_{i} , t_{i}(v_{i})=\frac{1}{2}\EE|W_{v_{i}}-W_{p}|\geq\frac{c_{0}}{2}d_{0}(v_{i},p) ;
+moving to z changes this value by at most d_{0}(z,v_{i})/2 .
+If |b_{z}|\leq H+1 and d_{0}(z,p)\geq\eta , choose v_{i} with
+d_{0}(z,v_{i})\leq\ell_{0}(z,v_{i})\leq r_{0} . Then
+t_{i}(z)\geq\tfrac{1}{2}\bigl(c_{0}d_{0}(v_{i},p)-d_{0}(z,v_{i})\bigr)\geq\tfrac{1}{2}\bigl(c_{0}(\eta-r_{0})-r_{0}\bigr)\geq r_{0},
+because c_{0}\eta=4r_{0} and c_{0}\leq 1 . Consequently
+\begin{gathered}z\in\mathcal{C}_{*}\ \Longrightarrow\ \max_{i}|t_{i}(z)|\leq r_{0}/2,\qquad\mu_{0}(\mathcal{C}_{*})\geq\alpha_{0},\\
+d_{0}(z,p)\geq\eta\ \Longrightarrow\ \max_{i}t_{i}(z)\geq r_{0}\qquad(|b_{z}|\leq H+1).\end{gathered}
+(38)
+Thus a vertex with b_{z}\in I_{h} and all |t_{i}(z)|<r_{0} is close enough to p .
+We prove its existence by counting crossings and then coloring vertices.
+Stage 3: Weak uniformity of interval counts. We prove that for every fixed T,\zeta>0 , for sufficiently large R , each g\in\mathcal{G} and I\subseteq[-T,T] satisfies
+\left|N(u_{g};I)-|I|\right|\leq\zeta.
+(39)
+This includes N(0;I) , since the constant weight g=1 has u_{1}=0 .
+The first step is to find a configuration close to u_{g} where the
+random interval counts hold.
+Rescale coordinate z by 1+|b_{z}| and use the norm
+\left\lVert w\right\rVert_{*}^{4}=\frac{1}{R}\sum_{z}\frac{|w_{z}|^{4}}{(1+|b_{z}|)^{4}}.
+The fourth-moment bound following ( 4 ), together
+with ( 33 ), gives
+\EE|W_{z}|^{4}\leq 24e(\EE W_{z}^{2})^{2}\leq 384e(1+|b_{z}|)^{2}.
+For each integer j\geq 0 , at most 18R vertices satisfy
+j\leq|b_{z}|<j+1 , counting multiplicities of equal mean heights.
+Summing over these bands gives the two bounds needed below:
+\displaystyle\frac{1}{R}\sum_{z}(1+|b_{z}|)^{-2}
+\displaystyle\leq 18\sum_{j\geq 0}(j+1)^{-2}\leq 18\left(1+\int_{1}^{\infty}t^{-2}\,dt\right)=36,
+\displaystyle\frac{1}{R}\sum_{z}(1+|b_{z}|)^{-4}
+\displaystyle\leq 18\sum_{j\geq 0}(j+1)^{-4}\leq 18\left(1+\int_{1}^{\infty}t^{-4}\,dt\right)=24.
+Thus linearity of expectation gives
+\EE\left\lVert W\right\rVert_{*}^{4}\leq\frac{384e}{R}\sum_{z}(1+|b_{z}|)^{-2}\leq 384e\cdot 36=13824e.
+(40)
+For T\geq 1 , the same band count gives
+\frac{1}{R}\sum_{|b_{z}|>T}\frac{\EE|W_{z}|^{4}}{(1+|b_{z}|)^{4}}\leq 6912e\sum_{j\geq\lfloor T\rfloor}(j+1)^{-2}\leq\frac{6912e}{\lfloor T\rfloor}\leq\frac{13824e}{T}.
+(41)
+Here the tail sum is at most \int_{\lfloor T\rfloor}^{\infty}t^{-2}\,dt
+and \lfloor T\rfloor\geq T/2 .
+For each r>0 and 0<\alpha<1 , we claim that uniformly boundedly many
+\left\lVert\cdot\right\rVert_{*} -balls of radius r cover probability at least
+1-\alpha ; only their centers depend on the poset.
+For T\geq 1 , ( 34 ) places the vertices with |b_{z}|\leq T
+within \ell_{0} -distance 2T of x . Doubling gives an
+\ell_{0} -net at resolution \xi with at most
+K_{1}=K_{1}(T,\xi,k,\varepsilon) representatives in this height window. Choose \rho(z) with
+\ell_{0}(z,\rho(z))\leq\xi .
+Define V_{z}=W_{\rho(z)} on this height window and V_{z}=0 outside it.
+Since W_{z}-W_{\rho(z)} is centered and log-concave,
+\EE|W_{z}-W_{\rho(z)}|^{4}\leq 24e\,d_{0}(z,\rho(z))^{4}\leq 24e\,\xi^{4}.
+The second band sum bounds the contribution inside the window;
+( 41 ) bounds the contribution outside. Thus
+\EE\left\lVert W-V\right\rVert_{*}^{4}\leq 576e\,\xi^{4}+\frac{13824e}{T}.
+Set
+\theta=\frac{\alpha r^{4}}{324},\qquad T=1+\frac{27648e}{\theta},\qquad\xi=\left(\frac{\theta}{1152e}\right)^{1/4}.
+The last expectation is less than \theta , so Markov’s inequality
+gives \mathbb{P}(\left\lVert W-V\right\rVert_{*}\geq r/3)<81\theta/r^{4}=\alpha/4 .
+Each representative has variance at most 4(1+T) by
+( 33 ). Take
+M=\sqrt{8K_{1}(1+T)/\alpha} and \delta=r/8 .
+Chebyshev’s inequality and the union bound give probability at most
+4K_{1}(1+T)/M^{2}=\alpha/2 that any representative lies outside [-M,M] .
+When all representative values lie in [-M,M] , round each to a
+multiple of \delta with error at most \delta , and assign its
+rounded value to the same vertices as before, producing \widetilde{V} .
+Keep \widetilde{V}_{z}=0 outside the window. Then
+\left\lVert V-\widetilde{V}\right\rVert_{*}^{4}\leq\delta^{4}\,\frac{1}{R}\sum_{z}(1+|b_{z}|)^{-4}\leq 24(r/8)^{4}<(r/3)^{4}.
+There are at most (2\lceil M/\delta\rceil+3)^{K_{1}} rounded vectors.
+Except on an event of probability less than \alpha/4+\alpha/2<\alpha ,
+one is within 2r/3 of W , proving the cover claim.
+We next show that
+\text{for each }r>0\text{ there is }\tau>0\text{ such that }\mathbb{P}(\left\lVert W-u_{g}\right\rVert_{*}<r)\geq\tau\text{ for all }g\in\mathcal{G}.
+(42)
+Proof of ( 42 ).
+Put B_{*}=(13824e)^{1/4} and
+\alpha=\min\{1/16,r^{2}/(6400B_{*}^{2})\} .
+The cover gives at most K=K(r,\alpha,k,\varepsilon) closed balls of
+radius r/4 covering probability at least 1-\alpha .
+Discard balls of probability below \alpha/K . Their union
+has probability at most \alpha , so the retained balls cover
+probability at least 1-2\alpha .
+Define
+B=\{w:\left\lVert w\right\rVert_{*}\leq r/2\},\qquad\Phi(c)=\mathbb{P}(W\in c+B),\qquad A=\{c:\Phi(c)\geq\alpha/K\}.
+If w belongs to a retained ball, that entire ball lies in w+B .
+Thus w\in A and \mathbb{P}(W\in A)\geq 1-2\alpha .
+Let f_{W} be the density of W on its affine support S . Then
+\Phi(c)=\int_{S}f_{W}(w)\mathbf{1}_{B}(w-c)\,dw.
+The integrand is log-concave jointly in (w,c) , because f_{W} is
+log-concave and \{(w,c):w-c\in B\} is convex. Integrating out w
+preserves log-concavity by [ 20 , Theorem 5.1] . Thus \log\Phi
+is concave wherever \Phi>0 .
+Fix g\in\mathcal{G} . Put D=\{W\notin A\} ,
+\delta=\EE[g\mathbf{1}_{D}]\leq 2\mathbb{P}(D)\leq 4\alpha , and
+m=1-\delta\geq 1/2 , and define
+v=\frac{\EE[gW\mathbf{1}_{D^{c}}]}{m}.
+Jensen’s inequality for \log\Phi , under the probability measure
+with density g\mathbf{1}_{D^{c}}/m , gives
+\log\Phi(v)\geq\frac{1}{m}\EE[g\mathbf{1}_{D^{c}}\log\Phi(W)]\geq\log(\alpha/K).
+Thus \Phi(v)\geq\alpha/K .
+The fourth-moment bound ( 40 ) gives
+\EE\left\lVert W\right\rVert_{*}^{2}\leq B_{*}^{2} and \EE\left\lVert W\right\rVert_{*}\leq B_{*} .
+Consequently \left\lVert v\right\rVert_{*}\leq 2B_{*}/m\leq 4B_{*} .
+Since u_{g}=mv+\EE[gW\mathbf{1}_{D}] , Cauchy–Schwarz gives
+\displaystyle\left\lVert u_{g}-v\right\rVert_{*}
+\displaystyle\leq\delta\left\lVert v\right\rVert_{*}+\EE[g\left\lVert W\right\rVert_{*}\mathbf{1}_{D}]
+\displaystyle\leq 16B_{*}\alpha+2(\EE\left\lVert W\right\rVert_{*}^{2})^{1/2}\mathbb{P}(D)^{1/2}
+\displaystyle\leq 16B_{*}\alpha+2B_{*}\sqrt{2\alpha}\leq 20B_{*}\sqrt{\alpha}\leq r/4<r/2.
+Here we used \alpha<1 and \alpha\leq r^{2}/(6400B_{*}^{2}) .
+Hence \left\lVert W-v\right\rVert_{*}\leq r/2 implies \left\lVert W-u_{g}\right\rVert_{*}<r ,
+and
+\mathbb{P}(\left\lVert W-u_{g}\right\rVert_{*}<r)\geq\Phi(v)\geq\alpha/K.
+This proves ( 42 ) with \tau=\alpha/K .∎
+Proof of ( 39 ).
+Fix T,\zeta>0 and put B=64+4(T+1) . For u>B ,
+2\sqrt{1+u}\leq u/3 and T+1\leq u/4 , so
+u-2\sqrt{1+u}-(T+1)\geq 5u/12\geq(1+u)/4.
+By ( 36 ), a vertex with |b_{z}|>B cannot
+have b_{z}+u_{g}(z)\in[-T-1,T+1] .
+If b_{z}+w_{z} lies there, e_{z}:=w_{z}-u_{g}(z) must satisfy
+|e_{z}|\geq(1+|b_{z}|)/4 . For 0<\delta<1 , the normalized number of
+these far vertices, together with those having |b_{z}|\leq B and
+|e_{z}|>\delta , is at most
+\left(256+\frac{(1+B)^{4}}{\delta^{4}}\right)\left\lVert e\right\rVert_{*}^{4}.
+Indeed, each far vertex contributes at least 1/(256R) to the
+fourth power of the norm, and each of the other exceptional vertices
+contributes more than \delta^{4}/[R(1+B)^{4}] .
+Set
+\delta=\min\{1/2,\zeta/16\},\qquad r=\left(\frac{\zeta}{4(256+(1+B)^{4}/\delta^{4})}\right)^{1/4}.
+The exceptional count is then at most \zeta/4 whenever \left\lVert e\right\rVert_{*}<r .
+Obtain \tau>0 from ( 42 ). By ( 35 ),
+the event that every interval in [-T-1,T+1] has counting error at
+most \zeta/4 has probability greater than 1-\tau/2 for large R .
+For each g , it therefore meets \{\left\lVert W-u_{g}\right\rVert_{*}<r\} , whose
+probability is at least \tau . Choose w in the intersection.
+For I\subseteq[-T,T] , enlarge each endpoint by \delta to obtain
+I^{+} , and shrink by \delta to obtain I^{-} ; use closed outer and
+open inner intervals, with I^{-}=\varnothing if necessary.
+Every nonexceptional vertex contributing to these counts has
+|b_{z}|\leq B and displacement at most \delta . Hence
+N(w;I^{-})-\zeta/4\leq N(u_{g};I)\leq N(w;I^{+})+\zeta/4.
+The interval-length error is at most 2\delta on either side
+(if I^{-} is empty, |I|\leq 2\delta ). Hence
+|N(u_{g};I)-|I||\leq 2\delta+\zeta/2\leq 5\zeta/8<\zeta , proving ( 39 )
+∎
+Stage 4: Uniform boundedness of the weighted means.
+Assign each z\in P a (deterministic) “starting position” x_{z} and
+“velocity” v_{z} , so that its position at time t is x_{z}+tv_{z} .
+Assume |v_{z}|\leq M with M>0 , fix weights 0\leq w_{z}\leq 1 ,
+and let \tau>0 . Suppose, for some c\geq 0 , that the normalized
+weighted counts satisfy
+\left|\frac{1}{R}\sum_{z}w_{z}\mathbf{1}_{\{x_{z}+tv_{z}\in I\}}-c|I|\right|\leq\varepsilon\qquad(t\in\{0,\tau\})
+(43)
+for every interval I in some fixed window. Put E=M(4c\tau M+2\varepsilon) . We show that, for intervals I , J whose \tau M -neighborhoods lie within that window,
+\left|\frac{1}{R}\sum_{x_{z}\in I}w_{z}v_{z}-\frac{|I|}{|J|}\frac{1}{R}\sum_{x_{z}\in J}w_{z}v_{z}\right|\leq E\left(1+\frac{|I|}{|J|}\right)+\frac{2\varepsilon|I|}{\tau}.
+(44)
+Proof of ( 44 ).
+For each point, count movements during [0,\tau] from at or below
+it to above it with weight w_{z}/R , and movements in the reverse
+direction with weight -w_{z}/R .
+For a<b in the window, the signed crossing count at b minus
+that at a is
+\frac{1}{R}\sum_{z}w_{z}\bigl(\mathbf{1}_{\{x_{z}\in(a,b]\}}-\mathbf{1}_{\{x_{z}+\tau v_{z}\in(a,b]\}}\bigr).
+Each of these two interval counts differs from c(b-a) by at most
+\varepsilon . Thus signed crossing counts at any two points
+differ by at most 2\varepsilon .
+For a positive-length interval I , partition it at all trajectory
+endpoints x_{z},x_{z}+\tau v_{z} lying inside it. The signed crossing
+count is constant on each open piece. Average these counts with
+weights equal to the piece lengths divided by |I| .
+Exchanging the finite sums over pieces and vertices shows that this
+average equals the normalized weighted sum of signed trajectory
+lengths inside I , divided by |I| .
+To that sum, a trajectory wholly inside contributes exactly
+\tau w_{z}v_{z}/R . Discrepancies from counting the full trajectory of
+each vertex initially in I can arise only within \tau M of the
+endpoints of I . The two endpoint strips have total normalized weight at
+most 4c\tau M+2\varepsilon , and each trajectory has length at most
+\tau M .
+The average crossing count of I therefore differs from
+\frac{\tau}{R|I|}\sum_{x_{z}\in I}w_{z}v_{z} by at most \tau E/|I| .
+Vertices at endpoints are included in these strips, so either
+endpoint convention is allowed. The averages for any two intervals
+differ by at most 2\varepsilon , since all the signed crossing counts do.
+For positive-length intervals I,J whose \tau M -neighborhoods lie
+in that window, the triangle inequality gives a total error
+\tau E/|I|+2\varepsilon+\tau E/|J| between the corresponding
+velocity sums scaled by \tau/(R|I|) and \tau/(R|J|) .
+Multiplying by |I|/\tau gives ( 44 ).∎
+Now for every fixed T>0 , we claim that, for sufficiently large R ,
+g\in\mathcal{G},\ |b_{z}|\leq T\hskip 12.0pt\implies\hskip 12.0pt|u_{g}(z)|\leq 3.
+(45)
+Proof of ( 45 ).
+Put T_{1}=T+3 . We shall apply ( 44 ) to \{z\in P:|b_{z}|\leq 68+4T_{1}\} .
+By ( 36 ), discarded vertices cannot
+enter [-T_{1},T_{1}] under b_{z}+\lambda u_{g}(z) , 0\leq\lambda\leq 1 .
+On the retained set take
+x_{z}=b_{z},\hskip 24.0ptv_{z}=u_{g}(z),\hskip 24.0ptw_{z}=1,\hskip 24.0ptM=2\sqrt{69+4T_{1}}.
+The weight 1+\lambda(g-1) belongs to
+\mathcal{G} , so ( 39 ) supplies ( 43 ) with c=1 and any prescribed \varepsilon>0 .
+Write J_{h}=(h-1/4,h+1/4] .
+Set \tau=1/(128M^{2}) and \varepsilon=\tau/32 .
+Since M\geq 1 , we have \tau\leq 1 , \tau M\leq 1 ,
+4M\leq 1/\tau , and \varepsilon\leq 1/8 .
+For |h|\leq T , the \tau M -neighborhoods of J_{h} and J_{0} lie
+in [-T_{1},T_{1}] . Apply ( 44 ) with
+I=J_{h} and J=J_{0} , both of length 1/2 , to obtain
+\left|\frac{1}{R}\sum_{b_{z}\in J_{h}}u_{g}(z)-\frac{1}{R}\sum_{b_{z}\in J_{0}}u_{g}(z)\right|\leq 8M^{2}\tau+(4M+1/\tau)\varepsilon\leq\frac{1}{16}+\frac{2\varepsilon}{\tau}=\frac{1}{8}.
+Since u_{g}(x)=0 , ( 34 ) and
+( 37 ) give |u_{g}(z)|\leq 1 on J_{0} .
+Thus the normalized sum over J_{0} has absolute value at most
+N(0;J_{0})\leq 1/2+\varepsilon , and the sum over J_{h} has absolute
+value at most 1/2+\varepsilon+1/8 .
+For a vertex z with |b_{z}|\leq T ,
+every vertex in J_{b_{z}} has measurement within 1 of u_{g}(z) ,
+again by these two inequalities. Since
+N(0;J_{b_{z}})\geq 1/2-\varepsilon>0 , it follows that
+|u_{g}(z)|\leq 1+\frac{\left|\tfrac{1}{R}\sum_{b_{y}\in J_{b_{z}}}u_{g}(y)\right|}{N(0;J_{b_{z}})}\leq 1+\frac{1/2+\varepsilon+1/8}{1/2-\varepsilon}\leq 1+\frac{3/4}{3/8}=3.
+This proves ( 45 ).∎
+Stage 5: Use finite coin flips to detect copies.
+Fix B>0 (to be defined below, and put, for z\in P with |b_{z}|\leq B and 1\leq i\leq q ,
+p_{i}(z):=\frac{u_{g_{i}}(z)+3}{6}
+For fixed weights 0\leq w_{z}\leq 1 and a\in\mathbb{R}^{q} , put
+x_{z}(a)=b_{z}+\sum_{i=1}^{q}a_{i}p_{i}(z),\qquad N_{w}(a;I)=\frac{1}{R}\sum_{z}w_{z}\mathbf{1}_{\{x_{z}(a)\in I\}}.
+where the second sum runs only over z for which x_{z}(a) is defined.
+Suppose, for 0<A\leq 1 , 0\leq c\leq 2 , 0<\varepsilon\leq 1 , and
+L\geq H_{1}\geq 1 , that
+|N_{w}(a;I)-c|I||\leq\varepsilon\quad(\|a\|_{1}\leq A,\ I\subseteq[-L-3,L+3]).
+Assume also that N_{1}(0;I)\leq|I|+1 in this window; this will follow
+from the initial unweighted counting estimate.
+Take 0<\tau<A , and for fixed i replace w_{z} by either
+w^{\prime}_{z}=w_{z}p_{i}(z) or w^{\prime}_{z}=w_{z}(1-p_{i}(z)) . By ( 45 ), for sufficiently large R , p_{i}(z)\in[0,1] .
+For \|a\|_{1}\leq A-\tau , if e_{i} is the indicator vector for the i th coordinate, moving with velocity p_{i} changes a to
+a+\tau e_{i} ; moving with velocity 1-p_{i} changes it to
+a-\tau e_{i} and translates all positions by \tau .
+Both movements satisfy the assumed count bound. The extra margin
+of 3 covers these translations and the endpoint strips.
+Apply ( 44 ) with M=1 , J=(-L,L] , and
+I\subseteq[-H_{1},H_{1}] . Here E\leq 8\tau+2\varepsilon .
+Set c^{\prime}=N_{w^{\prime}}(0;J)/(2L) . Because w^{\prime}\leq 1 and L\geq 1 ,
+0\leq c^{\prime}\leq(2L+1)/(2L)\leq 2 .
+Also |x_{z}(a)-b_{z}|\leq\|a\|_{1}\leq 1 ; changing a to zero can
+alter membership in J only in its two endpoint strips of length
+2 . Since w^{\prime}\leq w , their total normalized weight is at most
+4c+2\varepsilon . Hence
+|N_{w^{\prime}}(a;I)-c^{\prime}|I||\leq(8\tau+2\varepsilon)\left(1+\frac{H_{1}}{L}\right)+\frac{4H_{1}\varepsilon}{\tau}+\frac{H_{1}}{L}(4c+2\varepsilon)\leq 16\tau+4\varepsilon+\frac{4H_{1}\varepsilon}{\tau}+\frac{10H_{1}}{L}.
+The last inequality uses H_{1}/L\leq 1 , c\leq 2 , and \varepsilon\leq 1 .
+Thus the new counts are uniform, with a density c^{\prime} independent of
+the movement parameter a .
+For any fixed number D\geq 1 of rounds, target window [-H_{D},H_{D}]
+with H_{D}\geq 1 , and error 0<\varepsilon_{D}\leq 1 , the preceding estimate can
+be iterated uniformly over every sequence of color choices.
+Working backwards for j=D,D-1,\ldots,1 , define
+\tau_{j}=\frac{\varepsilon_{j}}{64D},\qquad L_{j}=\frac{40H_{j}}{\varepsilon_{j}},\qquad H_{j-1}=L_{j}+3,\qquad\varepsilon_{j-1}=\frac{\varepsilon_{j}\tau_{j}}{16H_{j}}.
+These definitions preserve H_{j}\geq 1 and 0<\varepsilon_{j}\leq 1 ,
+so \tau_{j}\leq 1/(64D)\leq H_{j} . The one-coloring error is at most
+\varepsilon_{j} , because
+\begin{gathered}16\tau_{j}=\frac{\varepsilon_{j}}{4D}\leq\frac{\varepsilon_{j}}{4},\qquad\frac{10H_{j}}{L_{j}}=\frac{\varepsilon_{j}}{4},\\
+\left(4+\frac{4H_{j}}{\tau_{j}}\right)\varepsilon_{j-1}=\frac{\varepsilon_{j}}{4}\left(1+\frac{\tau_{j}}{H_{j}}\right)\leq\frac{\varepsilon_{j}}{2}.\end{gathered}
+Start with w=1 , density c=1 , and counting
+error \varepsilon_{0} on [-H_{0},H_{0}] for \|a\|_{1}\leq 1 .
+After round j , the allowed parameter radius is
+1-\sum_{r=1}^{j}\tau_{r}\geq 1-D/(64D)=63/64 ; in particular, every
+step has \tau_{j}<A . Each new density lies in [0,2] ,
+as just proved; the required unweighted upper bound holds throughout
+because all reference windows lie in the initial window and
+\varepsilon_{0}\leq 1 . Induction therefore gives, for every resulting
+weight w and some c_{w}\in[0,2] ,
+|N_{w}(0;I)-c_{w}|I||\leq\varepsilon_{D}\qquad(I\subseteq[-H_{D},H_{D}]).
+(46)
+Let \alpha=s\alpha_{0} , set
+\gamma=\frac{\alpha}{8(2s+1)},\qquad n_{*}=\left\lceil\frac{144Q}{\gamma r_{0}^{2}}\right\rceil,
+and take D=n_{*}q , H_{D}=H+1 , and
+\varepsilon_{D}=\alpha/(8\cdot 2^{n_{*}Q}) in the finite construction
+above.
+Let H_{0} and \varepsilon_{0} be the resulting initial parameters, and let B=64+4(H_{0}+2) .
+For \|a\|_{1}\leq 1 , the weight
+g_{a}=1+\frac{1}{6}\sum_{i}a_{i}(g_{i}-1) lies in \mathcal{G} , because
+|g_{a}-1|\leq 1/6 and \EE g_{a}=1 . Moreover,
+b_{z}+\sum_{i}a_{i}p_{i}(z)=b_{z}+u_{g_{a}}(z)+\tfrac{1}{2}\sum_{i}a_{i}.
+The last translation has magnitude at most 1/2 . The cutoff
+calculation in the proof of ( 39 ), with
+T=H_{0}+1 , excludes discarded vertices even after this translation.
+Thus
+( 39 ), applied on [-H_{0}-1,H_{0}+1] with error
+\varepsilon_{0} , supplies all the initial counting hypotheses for
+( 46 ).
+For each vertex, flip n_{*} coins of success probability p_{i}(z) for
+each i , all n_{*}q coins independent. Let \widehat{p}_{i}(z) be the success frequency
+and put \widehat{u}_{i}(z)=6\widehat{p}_{i}(z)-3 . The expectation of
+\widehat{u}_{i}(z) is u_{g_{i}}(z) , and
+\text{Var}(\widehat{u}_{i}(z))=36p_{i}(z)(1-p_{i}(z))/n_{*}\leq 9/n_{*}.
+Chebyshev’s inequality and the union bound give
+\mathbb{P}\left(\max_{i}|\widehat{u}_{i}(z)-u_{g_{i}}(z)|\geq r_{0}/4\right)\leq\frac{144q}{n_{*}r_{0}^{2}}\leq\gamma.
+Accept the outcomes if
+\max_{i}|\widehat{u}_{i}(z)-u_{g_{i}}(p)|<3r_{0}/4 .
+By ( 38 ), a vertex in \mathcal{C}_{*} is accepted
+with probability at least 1-\gamma . A vertex in |b_{z}|\leq H+1
+with d_{0}(z,p)\geq\eta is accepted with probability at most \gamma :
+on the complementary event in the last display, some measured
+difference is greater than r_{0}-r_{0}/4=3r_{0}/4 .
+Write F(h) for the expected number of accepted vertices with
+b_{z}\in I_{h} , divided by R . The acceptance rule specifies a fixed
+subset of the 2^{n_{*}q} outcome sequences, the same for every vertex.
+For each sequence, ( 46 ) compares its expected
+counts in I_{h} and I_{0} with error at most 2\varepsilon_{D} , since
+both intervals have length 2s . Summing gives
+|F(h)-F(0)|\leq 2^{n_{*}q}\cdot 2\varepsilon_{D}\leq\alpha/4\qquad(|h|\leq H).
+Increase R so that ( 39 ) also has error at
+most s<1 on these intervals. Then
+N(0;I_{0})\geq s , so |\mathcal{C}_{*}|/R\geq\alpha_{0}s=\alpha ,
+and N(0;I_{h})\leq 2s+1 . Since \gamma\leq 1/8<1/4 ,
+F(h)\geq F(0)-\alpha/4\geq(1-\gamma)\alpha-\alpha/4\geq\alpha/2.
+If every vertex in I_{h} had d_{0}(z,p)\geq\eta , the acceptance
+bound would instead give
+F(h)\leq\gamma N(0;I_{h})\leq\gamma(2s+1)=\alpha/8 ,
+a contradiction. We have proved
+\text{for every }h\in[-H,H]\text{ there is }z\in P\text{ with }|b_{z}-h|<\eta,\quad\|W_{z}-W_{p}\|_{2}<\eta.
+(47)
+Indeed b_{z}\in I_{h} gives |b_{z}-h|\leq s<\eta .
+Stage 6: Construct the pseudo insertor.
+Put H=1+2\sqrt{t+1} . Choose \eta>0 sufficiently small (in terms of t,\varepsilon ) as specified below. Apply stages 2–5 with these parameters to obtain a vertex p and the copies guaranteed by ( 47 ). Since d_{0}(x,y)=1 , one v\in\{x,y\} satisfies d_{0}(v,p)\geq 1/2 . Put V=A_{v}-W_{p} . Then ( 34 ) gives
+\EE V=b_{v},\qquad|b_{v}|\leq 1,\qquad 1/2\leq\operatorname{sd}(V)=d_{0}(v,p)\leq\max\{1,|b_{v}-b_{p}|\}\leq 1+\eta.
+Its nondegenerate log-concave law has a continuous distribution function.
+By ( 3 ), its density is bounded by
+\sqrt{2}/\operatorname{sd}(V)\leq 2\sqrt{2} ; put K=2\sqrt{2} .
+Now for 1\leq i\leq t , choose the quantile q_{i} with
+\mathbb{P}(V<q_{i})=i/(t+1) . Chebyshev’s inequality and ( 3 ) give
+|q_{i}|\leq 1+(1+\eta)\sqrt{t+1}<H,\qquad q_{i+1}-q_{i}\geq\frac{1}{K(t+1)}\quad(1\leq i<t).
+Choose z_{i} from ( 47 ) at height q_{i} . Thus
+A_{v}=W_{p}+V,\qquad A_{z_{i}}=W_{p}+q_{i}+e_{i},\qquad e_{i}=b_{z_{i}}-q_{i}+W_{z_{i}}-W_{p}.
+\EE e_{i}^{2}=(b_{z_{i}}-q_{i})^{2}+\|W_{z_{i}}-W_{p}\|_{2}^{2}\leq 2\eta^{2}
+The z_{i} ’s are distinct if 2\eta<\frac{1}{K(t+1)} , since
+|b_{z_{i}}-q_{i}|<\eta . Also z_{i}\neq v , since
+d_{0}(z_{i},p)<\eta<1/2\leq d_{0}(v,p) .
+Put Z=\{v,z_{1},\ldots,z_{t}\} . Couple its actual order to the ideal
+order obtained by inserting V
+among q_{1}<\cdots<q_{t} ; the latter has law \mathcal{I}_{t} .
+If h=\sqrt{\eta}<\frac{1}{2K(t+1)} , the two orders agree whenever
+\max_{i}|e_{i}|\leq h\qquad\text{and}\qquad\min_{i}|V-q_{i}|>h.
+Indeed, the leaves remain in threshold order and each comparison with v keeps its sign. The union bound, Chebyshev’s inequality, and ( 3 ) therefore give
+d_{\mathrm{TV}}\bigl(\mathcal{L}_{P;Z},\mathcal{I}_{t}\bigr)\leq\sum_{i=1}^{t}\mathbb{P}(|e_{i}|>h)+\sum_{i=1}^{t}\mathbb{P}(|V-q_{i}|\leq h)\leq\frac{2t\eta^{2}}{h^{2}}+2Kth=2t\eta+2Kt\sqrt{\eta}.
+(48)
+Note that this does not require independence between V and the errors. Hence, for sufficiently small \eta>0 , we have
+d_{\mathrm{TV}}\left(\mathcal{L}_{P_{0};Z},\mathcal{I}_{t}\right)<\varepsilon.
+This proves the second alternative and completes the proof.
+∎
+Remark. By calculating the dependence on w(P) in the proof of Theorem  1 , it can be shown that
+\delta(P)\geq 1/2-O((\log\log\log\log\log w(P))^{-1/4})
+(49)
+No attempt has been made at optimizing this.
+AI Usage
+ChatGPT 6 Astra was used primarily to aid in the discovery of the results here, and also lightly in the preparation of this manuscript. As usual, the author takes full responsibility for the contents of the paper.
+Acknowledgements
+I would especially like to thank Swee Hong Chan, Greta Panova, and Igor Pak for discussions and invaluable input.
+References
+[1]
+R. Ahlswede and D. E. Daykin, An inequality for the weights of two families of sets, their unions and intersections, Z. Wahrsch. Verw. Gebiete 43 (1978), 183–185.
+[2]
+M. Aires, S. H. Chan, G. Panova, I. Pak, Breaking the infinite barrier in the 1/3-2/3 conjecture, In Preparation .
+[3]
+M. Aires and J. Kahn, Balancing extensions in posets of large width, arXiv:2509.11549 (2025).
+[4]
+M. Aires and J. Kahn,
+Variance vs. range for linear extensions, and balancing extensions in
+posets of bounded width, arXiv:2510.26134 (2025).
+[5]
+B. Bollobás and G. R. Brightwell, Convex bodies, graphs and partial orders, Proc. London Math. Soc. 80 (2000), 415–450.
+[6]
+G. Brightwell, S. Felsner and W. T. Trotter, Balancing pairs and the cross-product conjecture, Order 12 (1995),
+327–349.
+[7]
+G. R. Brightwell and W. T. Trotter, A combinatorial approach to correlation inequalities, Discrete Math. 257 (2002),
+311–327.
+[8]
+S. H. Chan and I. Pak, Linear extensions of finite posets, EMS Surv. Math. Sci. (2025), 56 pp.
+[9]
+S. H. Chan and I. Pak, Multivariate correlation inequalities for P -partitions, Pacific J. Math. 323 (2023), 223–252.
+[10]
+S. H. Chan, I. Pak and G. Panova, Sorting probability for large Young diagrams, Discrete Anal. (2021), Paper No. 24, 57 pp.
+[11]
+P. Edelman, T. Hibi and R. P. Stanley, A recurrence for linear extensions, Order   6 (1989), 15–18.
+[12]
+M. L. Fredman, How good is the information theory bound in sorting? Theoret. Comput. Sci. 1 (1975), 355–361.
+[13]
+A. Haqi, On the Gap of Finite Posets,
+arXiv:2608.12678 (2026).
+[14]
+J. Kahn and M. Saks, Balancing poset extensions,
+Order 1 (1984), 113–126.
+[15]
+S. S. Kislitsyn, A finite partially ordered set and its corresponding set of permutations, Math. Notes 4 (1968), 798–801.
+[16]
+D. J. Kleitman and B. L. Rothschild, Asymptotic enumeration of partial orders on a finite set, Trans. AMS 205 (1975),
+205–220.
+[17]
+J. Komlós, A strange pigeon-hole principle, Order 7 (1990), 107–113.
+[18]
+A. D. Korshunov, On linear extensions of partially ordered sets (in Russian), Trudy Inst. Mat. (Novosibirsk) 27 (1994), 34-42.
+[19]
+N. Linial, The information theoretic bound is good for merging, SIAM J. Computing 13 (1984), 795–801.
+[20]
+L. Lovász and S. Vempala, The geometry of logconcave functions and sampling algorithms, Random Structures Algorithms 30 (2007), 307–358.
+[21]
+L. Shepp, The XYZ conjecture and the FKG inequality, Ann. Probab. 10 (1982), 824–827.
+[22]
+G. Stachowiak, A relation between the comparability graph and the number of linear extensions, Order   6 (1989), 241–244.
+[23]
+R. P. Stanley. Two poset polytopes. Discrete & Comp. Geom. 1 (1986), 9–23.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/zJbfdnoo/KinmttFnLWS4GA9HtY</id>
+  <title>arXiv Query: search_query=all:"sorting probability" AND all:poset&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:24:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22sorting+probability%22+AND+all:poset&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2005.13686v1</id>
+    <title>Sorting probability of Catalan posets</title>
+    <updated>2020-05-27T22:26:13Z</updated>
+    <link href="https://arxiv.org/abs/2005.13686v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.13686v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that the sorting probability of the Catalan poset} $P_n$ satisfies $δ(P_n)= O \bigl(n^{-5/4}\bigr)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-27T22:26:13Z</published>
+    <arxiv:comment>10 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Adv. in Appl. Math. 129 (2021), Paper No. 102221, 13 pp</arxiv:journal_ref>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+    <arxiv:doi>10.1016/j.aam.2021.102221</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.aam.2021.102221" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.08390v2</id>
+    <title>Sorting probability for large Young diagrams</title>
+    <updated>2021-11-28T18:40:20Z</updated>
+    <link href="https://arxiv.org/abs/2005.08390v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.08390v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a finite poset $P=(X,\prec)$, let $\mathcal{L}_P$ denote the set of linear extensions of $P$. The sorting probability $δ(P)$ is defined as
+  \[δ(P) \, := \, \min_{x,y\in X} \, \bigl| \mathbf{P} \, [L(x)\leq L(y) ] \ - \ \mathbf{P} \, [L(y)\leq L(x) ] \bigr|\,, \] where $L \in \mathcal{L}_P$ is a uniform linear extension of $P$. We give asymptotic upper bounds on sorting probabilities for posets associated with large Young diagrams and large skew Young diagrams, with bounded number of rows.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-17T22:52:54Z</published>
+    <arxiv:comment>57 pages, 5 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Analysis, 2021:24, 57 pp</arxiv:journal_ref>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+    <arxiv:doi>10.19086/da.30071</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.19086/da.30071" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.26134v1</id>
+    <title>Variance vs. range for linear extensions, and balancing extensions in posets of bounded width</title>
+    <updated>2025-10-30T04:43:26Z</updated>
+    <link href="https://arxiv.org/abs/2510.26134v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.26134v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An old conjecture of Kahn and Saks says, roughly, that any poset $P$ of large enough width contains elements $x,y$ which are "balanced" in the sense that the probability that $x$ precedes $y$ in a uniformly random linear extension of $P$ is close to $1/2$. We show this implies the seemingly stronger statement that the same conclusion holds if, instead of large width, we assume only that, for some $x$, the number, $π(x)$, of elements of $P$ incomparable to $x$ is large. The implication follows from our two main results: first, that if $π(P):=\max π(x)$ is large then $P$ has large variance, i.e. there is a $y$ whose position in a uniform extension of $P$ has large variance; and second, that the conclusion of the Kahn-Saks Conjecture holds for $P$ with large variance and bounded width. These two assertions also yield an easy proof of a (not easy) result of Chan, Pak and Panova on "sorting probabilities" for Young diagrams, together with its natural generalization to higher dimensions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-30T04:43:26Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Max Aires</name>
+    </author>
+    <author>
+      <name>Jeff Kahn</name>
+    </author>
+  </entry>
+</feed>

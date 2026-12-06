@@ -1,0 +1,6 @@
+compared 2447 posets (orders 3..7: {3: 5, 4: 16, 5: 63, 6: 318, 7: 2045}); chains with null balance on his side: 5
+  e(P): 0 mismatches
+  balance: 0 mismatches
+  width>=3: 0 mismatches
+  indecomposable: 0 mismatches
+RESULT: ALL FOUR QUANTITIES IDENTICAL FOR EVERY POSET

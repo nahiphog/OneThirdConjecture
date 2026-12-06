@@ -1,0 +1,1355 @@
+﻿
+On the Gap of Finite Posets
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract
+1 Introduction
+1.1 Main results and proof ideas
+1.2 Proof organization
+2 Related work
+3 Preliminaries and notation
+4 Gap–width bound
+4.1 Last-color monotonicity
+4.2 A pointwise inequality on the ideal lattice
+4.3 Averaging over ideals
+5 Chain-gap counterexample
+5.1 The counterexample construction
+5.2 Encoding linear extensions
+5.3 Elementary estimates
+5.4 Proof of the maximal-chain spacing bounds
+6 The gap-entropy counterexample
+6.1 Counterexample construction
+6.2 The exact gap recurrence
+6.3 Separation in parallel merge
+6.4 The one-step entropy recursion
+6.5 Uniform hereditary entropy
+References
+A The middle-regime bound
+A.1 Midpoint height under a nonnegativity condition
+A.2 Monotonicity of constrained sequences
+A.3 Proof of the proposition
+License: arXiv.org perpetual non-exclusive license
+arXiv:2608.12678v2 [math.CO] 02 Sep 2026
+On the Gap of Finite Posets
+Alireza Haqi
+Affiliation:  Stanford University,
+ahaqi@stanford.edu
+Abstract
+Let P be a finite nonempty poset with n elements, let
+f:P\to\{1,\ldots,n\} be a uniformly random order-preserving bijection,
+and put h_{P}(x)=\mathbb{E}[f(x)] . [ AK25 ] introduced \operatorname{gap}(P) as
+the largest difference
+between consecutive values in the ordered list consisting of 0 , n+1 ,
+and all the expected ranks h_{P}(x) .
+Write 0pt(P) for the largest size of a pairwise incomparable subset.
+We prove three results. First, we prove a weighted strengthening of an
+ideal inequality conjectured by Kahn and obtain the explicit gap–width
+bound
+\operatorname{gap}(P)\leq 20pt(P)-1.
+Second, for every L>0 we construct a width-two poset such that the
+expected-rank list of every maximal chain has a gap of at least L , with
+0 and |P|+1 added as endpoints. Finally, for every
+r\in\mathbb{N} , we
+construct a poset P_{r} for which the relative order induced on every nonempty selected set
+X has base-two entropy below 3|X| , while
+\operatorname{gap}(P_{r})\geq(3/2)^{r} . Thus the gap can be arbitrarily large while the
+induced order on every selected set has relatively small entropy. The key ideas behind all
+three results were found by ChatGPT 5.6 Sol.
+1 Introduction
+Let P be a finite nonempty poset with n elements. A linear extension
+is an order-preserving bijection
+f:P\to\{1,\ldots,n\} . Choose f uniformly and write
+h_{P}(x)=\mathbb{E}[f(x)]
+for the expected rank of x . If these expected ranks, with repetition,
+are s_{1}\leq\cdots\leq s_{n} , then, using the definition introduced by
+[ AK25 ] , put
+\operatorname{gap}(P)=\max\{s_{1},s_{2}-s_{1},\ldots,s_{n}-s_{n-1},n+1-s_{n}\}.
+Thus \operatorname{gap}(P) is the largest interval missed by the expected ranks,
+including the intervals next to 0 and n+1 . The width 0pt(P) is
+the largest size of a pairwise incomparable subset.
+An ideal is a downward-closed subset. The following conjecture is
+due to Kahn and gives strong control of the expected ranks carried by any
+ideal.
+Conjecture 1.1 (Kahn’s ideal conjecture) .
+Let D be a nonempty ideal of P , and let A be the set of maximal
+elements of D . Then
+\max_{a\in A}h_{P}(a)\geq|D|-|A|+1.
+The case in which D has at most two maximal elements first appeared in
+[ BT02 , Conjecture 6.5] , where it was attributed to
+Kahn; the following paragraph also notes, without formally stating, Kahn’s
+general conjecture.
+[ BT11 , Conjecture 2.2] restated this case.
+Kahn’s conjecture partly motivated both of these works.
+[ AK25 , Conjecture 2.11] later stated the
+arbitrary-ideal form explicitly.
+As [ AK25 ] observed after their Conjecture 2.11,
+Conjecture   1.1 would imply the stronger bound
+\operatorname{gap}(P)\leq 20pt(P)-1.
+We prove a weighted strengthening of Conjecture   1.1 in
+Theorem   4.1 , and hence establish this bound.
+There is a second, more local way to ask whether width controls gaps.
+Definition 1.2 (Chain gap) .
+Let P be a finite nonempty poset and let
+C=\{y_{1}<\cdots<y_{m}\} be a nonempty chain in P . The chain gap
+of C in P , denoted \operatorname{gap}_{P}(C) , is the largest difference between
+consecutive terms in the increasing list
+0,\ h_{P}(y_{1}),\ldots,h_{P}(y_{m}),\ |P|+1.
+[ AK25 , Question 12.2] ask the following.
+Question 1.3 (Chain-gap question) .
+Is there a universal constant K such that every finite nonempty poset P
+contains a nonempty chain C satisfying
+\operatorname{gap}_{P}(C)\leq K0pt(P)?
+We answer this question negatively: width two does not prevent
+the gap of every chain from becoming arbitrarily large.
+The third problem concerns the entropy retained after selecting only
+some elements.
+Definition 1.4 (Hereditary entropy per point) .
+For a finite nonempty poset P , let \boldsymbol{\sigma}_{P} be a uniformly
+random linear extension, viewed as an ordering. For
+\varnothing\neq X\subseteq P , let \boldsymbol{\sigma}_{P}|_{X} be the relative
+order induced on X . With H denoting Shannon entropy in bits, define
+\tau(P)=\max_{\varnothing\neq X\subseteq P}\frac{H(\boldsymbol{\sigma}_{P}|_{X})}{|X|}.
+The quantity \tau(P) is the hereditary entropy per point of P .
+[ AK25 , Conjecture 2.5] conjectured that the following question
+has a positive answer.
+Question 1.5 (Gap–entropy question) .
+Must every sequence (P_{j}) of finite nonempty posets satisfying
+\operatorname{gap}(P_{j})\to\infty also satisfy \tau(P_{j})\to\infty ?
+We answer this question negatively in Theorem   6.1 : we construct
+posets P_{r} such that \operatorname{gap}(P_{r})\to\infty while \tau(P_{r})<3 for every
+r .
+1.1 Main results and proof ideas
+For any poset Q , let e(Q) be its number of linear extensions. Our first
+result, Theorem   4.1 ,
+says that if D is a nonempty ideal of P and A is its set of maximal
+elements, then
+\sum_{a\in A}\frac{e(D-a)}{e(D)}h_{P}(a)\geq|D|-|A|+1.
+Here D-a means that a is removed from D . The coefficients form a
+probability distribution, so this weighted statement implies the
+unweighted Conjecture   1.1 . Applying it below and above a threshold
+in the expected-rank list gives
+\operatorname{gap}(P)\leq 20pt(P)-1
+as stated in Corollary   4.2 .
+Our second result, Theorem   5.1 , shows that even a width-two poset
+can have arbitrarily large expected-rank gaps along every chain. We use two
+N -element chains A_{1}<\cdots<A_{N} and B_{1}<\cdots<B_{N} , and impose the
+cross-relations B_{j}<A_{i} exactly when j\leq\ell_{i} , where
+\ell_{i}=\left\lfloor N\left(\frac{i}{N+1}\right)^{1/r}\right\rfloor.
+When we represent A -elements by horizontal steps and B -elements by vertical
+steps, the linear extensions are precisely the monotone lattice paths from
+(0,0) to (N,N) whose i th horizontal step has height at least
+\ell_{i} . Every
+maximal chain is either the full B -chain or a chain that starts with
+B and switches once to A .
+For the full B -chain, the gap following B_{N} is determined by the
+expected number of horizontal steps after the final vertical step, and
+simple counting shows that this number is large. For a
+chain that switches from B to A at i , the gap between B_{\ell_{i}} and A_{i}
+is determined by how far the path lies above the required height there
+and by how many earlier horizontal steps have already reached that height.
+We show that this gap is large for every i as well.
+The gaps of chains
+that switch from B to A are treated according to how quickly the required heights increase.
+A rapid increase forces the path far above the required height, while a
+slow increase creates a long stretch at the same height and therefore many
+earlier horizontal steps at the switch height. In the intermediate case,
+the required heights remain close to a straight line on a long interval,
+and a midpoint estimate shows that the path typically rises above that
+line. Choosing the parameters appropriately makes every chain gap exceed
+any prescribed value.
+Our third result, Theorem   6.1 , shows that the global gap can grow
+arbitrarily large while hereditary entropy remains bounded. Set P_{0}=C_{2} .
+At stage r , place a chain of length L_{r} below and another above
+P_{r-1} , obtaining
+R_{r}=C_{L_{r}}\oplus P_{r-1}\oplus C_{L_{r}},\qquad P_{r}=R_{r}\sqcup R_{r},
+where the two copies in the parallel sum are incomparable. The two added
+chains preserve the gap. If m_{r}=|R_{r}| , taking two parallel
+copies multiplies every expected-rank spacing, including the endpoint
+spacings, by (2m_{r}+1)/(m_{r}+1) . Consequently
+\operatorname{gap}(P_{r})=\prod_{s=1}^{r}\frac{2m_{s}+1}{m_{s}+1}\geq(3/2)^{r}.
+The choice of the added chain lengths is used for the entropy bound. Fix a
+selected set X\subseteq P_{r} , and let A_{0},A_{1} be its parts inside the
+two copies of P_{r-1} and let t count its selected elements from the
+added chains.
+When L_{r} is large, the two copies of P_{r-1} occupy disjoint blocks in
+the random merge, except on an event of probability tending to zero
+uniformly over X . On the complementary event, each nonempty block can
+be contracted to one marker after its internal restricted order is fixed.
+The remaining entropy is at most 2t+c , where c=1 if both A_{0} and
+A_{1} are nonempty and c=0 otherwise. The exceptional events contribute
+errors, and we choose the added chain lengths so that the sum of these
+errors is small. Iterating the resulting one-step inequality gives, for
+every nonempty X\subseteq P_{r} ,
+H(\boldsymbol{\sigma}_{P_{r}}|_{X})<3|X|,
+and hence \tau(P_{r})<3 .
+Together, the results distinguish three notions. Width controls gaps in
+the full expected-rank list. Nevertheless, no individual chain need meet
+that list densely, and bounded entropy on every restriction does not
+prevent arbitrarily large global gaps.
+1.2 Proof organization
+Section   4 proves the weighted ideal inequality and the
+gap–width bound. Section   5 constructs the
+width-two example and analyzes its maximal chains in three slope ranges.
+Section   6 gives the recursive entropy example and
+proves its gap and entropy bounds.
+2 Related work
+The questions in this paper belong to the broader study of balance in
+uniformly random linear extensions, surveyed by
+[ Bri99 ] . For distinct elements x,y\in P , set
+p_{P}(x\prec y)=\mathbb{P}\bigl(f(x)<f(y)\bigr),\qquad\delta(P)=\max_{x\neq y}\min\{p_{P}(x\prec y),p_{P}(y\prec x)\}.
+The classical 1/3 – 2/3 conjecture, first posed by
+[ Kis68 ] and later independently by [ Fre76 ] and
+[ Lin84 ] , asserts that \delta(P)\geq 1/3 whenever P is not a
+chain. The general theorem of [ KS84 ] gives
+\delta(P)\geq 3/11 , and [ BFT95 ] improved this to
+\delta(P)\geq\frac{5-\sqrt{5}}{10}.
+Further positive cases of the 1/3 – 2/3 conjecture, including several
+families of lattices and posets arising from Young diagrams, were proved by
+[ OS18 ] .
+[ KS84 ] proposed the asymptotic conjecture that
+\delta(P)\to 1/2 uniformly as 0pt(P)\to\infty . Thus the conjecture
+predicts the existence of some pair whose two possible orders are nearly
+equally likely; it does not concern every pair.
+[ AK25 , Theorems 1.4(c) and 1.7(a)] proved this conclusion when
+0pt(P)=\Omega(|P|) , and proved \delta(P)\geq 1/e-o(1) when
+0pt(P)=\omega(\sqrt{|P|}) .
+Expected ranks give a complementary one-element statistic: they are the
+first moments of the rank distributions of individual elements. For a fixed
+element, [ Sta81 ] proved that the numbers of linear
+extensions placing it at successive ranks form a log-concave sequence.
+Correlation inequalities for these distributions were studied by
+[ Fis84 ] and [ BT02 ] . The case of Kahn’s
+ideal conjecture in which the ideal has at most two maximal elements first
+appeared in
+[ BT02 , Conjecture 6.5] , where it was attributed to
+Kahn; the following paragraph notes that Kahn also proposed the general
+conjecture, without formally stating it.
+[ BT11 , Conjecture 2.2] later restated this case.
+[ AK25 , Conjecture 2.11] stated
+Kahn’s arbitrary-ideal conjecture explicitly and, separately, introduced
+\operatorname{gap}(P) and formulated the global gap–width conjecture as their
+Conjecture 12.1. The weighted ideal inequality in
+Section   4 proves Kahn’s conjecture and, through the
+deduction of Aires and Kahn, yields the explicit bound
+\operatorname{gap}(P)\leq 20pt(P)-1 .
+Width-two posets have a particularly concrete description. After the poset
+is partitioned into two chains, a linear extension is encoded by a monotone
+lattice path, with the cross-comparabilities determining the region in which
+the path may lie; [ Sta23 ] gives an equivalent formulation
+through order ideals of an associated skew Young diagram. [ Lin84 ]
+proved the 1/3 – 2/3 conjecture for width two, [ Aig85 ]
+characterized the width-two equality cases, and [ Sah21 ] later refined
+the width-two balance theory using path counting. The cross-product
+conjecture was formulated by [ BFT95 ] .
+[ CPP22 , CPP23 ] used lattice-path injections to
+prove its width-two form and extensions of the Kahn–Saks log-concavity
+inequality; [ CPP25 ] obtained further estimates for
+arbitrary posets. Our width-two construction uses the same encoding for a
+different purpose: the relevant quantity is the expected clearance between a
+random path and a curved lower boundary, which becomes a spacing between
+expected ranks. Its middle-range estimate uses positive-walk estimates of
+[ OV25 ] .
+The chain-gap question posed by [ AK25 , Question 12.2] asks
+whether every poset contains a chain whose expected ranks have maximum spacing
+O(0pt(P)) . This is genuinely different from the global
+gap–width bound: the examples in
+Section   5 show that even at width two, the global
+gap–width bound need not have a width-controlled chain witness.
+Entropy also appears in sorting under partial information:
+[ KK95 ] used graph entropy to identify an unknown linear extension
+with O(\bigl(\log e(P)\bigr)) comparisons, where e(P) is the number of
+linear extensions. The hereditary entropy considered here is a different
+statistic. [ AK25 , Conjecture 2.5] conjectured that an unbounded
+gap forces unbounded hereditary entropy per point. This statistic measures
+multi-element randomness, rather than the ordering of one pair or the
+expected position of one element. The construction in
+Section   6 shows that bounded hereditary entropy does
+not force a bounded global gap.
+3 Preliminaries and notation
+All ambient posets to which h_{P} , \operatorname{gap}(P) , or \tau(P) is applied are
+finite and nonempty; auxiliary induced subposets may be empty. For any
+finite poset Q , write \mathcal{E}(Q) for its set of linear extensions and
+e(Q)=|\mathcal{E}(Q)| . The empty poset has one linear extension, the empty
+ordering, so e(\varnothing)=1 .
+We use the expected-rank, global-gap, and width notation introduced in
+Section   1 . The chain gap and hereditary entropy per point are
+defined in Definitions   1.2 and  1.4 , respectively. We
+extend the restriction notation to X=\varnothing by taking
+\boldsymbol{\sigma}_{P}|_{X} to be the deterministic empty ordering.
+For a finite poset Q , let \operatorname{Max}Q and \operatorname{Min}Q denote its sets of
+maximal and minimal elements, respectively. For an induced subposet Q
+and x\in Q , the notation Q-x means the induced subposet on
+Q\setminus\{x\} . We write J(P) for the distributive lattice of ideals
+of P , ordered by inclusion.
+4 Gap–width bound
+We begin by proving a weighted strengthening of Kahn’s ideal conjecture.
+The maximal elements of every ideal carry enough expected rank, in a
+weighted sense, to control every gap in the expected-rank list and thereby
+prove the gap–width bound.
+Theorem 4.1 (Weighted ideal inequality) .
+Let P be a finite nonempty poset, let D be a nonempty ideal of P ,
+and put A=\operatorname{Max}D . Then
+\sum_{a\in A}\frac{e(D-a)}{e(D)}h_{P}(a)\geq|D|-|A|+1.
+(1)
+In particular,
+\max_{a\in\operatorname{Max}D}h_{P}(a)\geq|D|-|\operatorname{Max}D|+1.
+(2)
+The unweighted conclusion ( 2 ) is equivalent to Kahn’s ideal
+conjecture, stated explicitly by [ AK25 , Conjecture 2.11] and
+attributed there to Kahn. As they observe immediately afterward, Kahn’s
+conjecture implies the following corollary.
+Corollary 4.2 .
+Every finite nonempty poset P satisfies
+\operatorname{gap}(P)\leq 20pt(P)-1.
+(3)
+In particular, this proves the gap–width conjecture
+[ AK25 , Conjecture 12.1] .
+4.1 Last-color monotonicity
+We use the ideal form of Fishburn’s inequality. Its usual formulation is
+for filters; the following equivalent version follows by reversing the
+order.
+Theorem 4.3 ( [ Fis84 ] ) .
+If K and L are ideals of a finite poset, then
+\frac{e(K\cup L)e(K\cap L)}{e(K)e(L)}\geq\frac{|K\cup L|!\,|K\cap L|!}{|K|!\,|L|!}.
+(4)
+Give the elements of a poset arbitrary colors. For a nonempty poset Q
+and a set of colors \mathcal{S} , let p_{Q}(\mathcal{S}) denote the
+probability that the final element of a uniform linear extension of Q
+has a color in \mathcal{S} .
+Lemma 4.4 (Last-color monotonicity) .
+Let c\in\operatorname{Max}Q , put R=Q-c , and suppose |R|=m\geq 1 . Then
+\displaystyle p_{Q}(\mathcal{S})
+\displaystyle\geq p_{R}(\mathcal{S})
+\displaystyle\text{if the color of $c$ belongs to $\mathcal{S}$},
+(5)
+\displaystyle p_{R}(\mathcal{S})
+\displaystyle\geq p_{Q}(\mathcal{S})
+\displaystyle\text{if the color of $c$ lies outside $\mathcal{S}$}.
+Proof.
+Fix b\in\operatorname{Max}R . If b<c , then its last-place probability in Q is
+zero. Otherwise Fishburn’s inequality, applied to the ideals Q-b and
+Q-c=R , gives
+e(Q)e(R-b)\geq\frac{m+1}{m}e(Q-b)e(R).
+Consequently,
+\frac{e(Q-b)}{e(Q)}\leq\frac{m}{m+1}\frac{e(R-b)}{e(R)}\leq\frac{e(R-b)}{e(R)}.
+No nonmaximal element of R becomes maximal when c is added. If the
+color of c belongs to \mathcal{S} , summing the displayed comparison
+over maximal b whose colors lie outside \mathcal{S} proves the first
+inequality in ( 5 ). Applying it to the complementary
+set of colors proves the second.
+∎
+4.2 A pointwise inequality on the ideal lattice
+Fix a finite nonempty poset P and a nonempty ideal D of P , and set
+A=\operatorname{Max}D,\qquad U=P\setminus D,\qquad\lambda_{a}=e(D-a),\qquad\Lambda=e(D)=\sum_{a\in A}\lambda_{a}.
+(6)
+For B\subseteq A , write
+\lambda(B)=\sum_{a\in B}\lambda_{a}.
+(7)
+Proposition 4.5 .
+For every ideal I of P ,
+e(I)\sum_{a\in A\cap I}e(D-a)\leq e(D)\sum_{x\in\operatorname{Max}I\cap(A\cup U)}e(I-x).
+(8)
+Proof.
+Fix I . If D\cap I=\varnothing , then A\cap I=\varnothing and
+( 8 ) is immediate. Hence assume D\cap I\neq\varnothing .
+Color the elements of
+\mathcal{G}_{I}=(A\cap I)\cup(U\cap I)
+(9)
+good; color every other element bad. The final element of an extension
+of D lies in A , and thus
+p_{D}(\{\mathrm{good}\})=\frac{\sum_{a\in A\cap I}e(D-a)}{e(D)}.
+(10)
+There is a downward path in the ideal lattice from D to D\cap I
+which deletes elements of D\setminus I , all of which are bad. There is
+then an upward ideal-lattice path from D\cap I to I which adds elements
+of
+I\setminus D=U\cap I;
+all of them are good. At each step, the changed element is maximal in
+the larger ideal, since otherwise deleting it would not leave an ideal.
+Lemma  4.4 , in its deletion and addition forms, therefore
+gives the intermediate inequalities
+p_{I}(\{\mathrm{good}\})\geq p_{D\cap I}(\{\mathrm{good}\})\geq p_{D}(\{\mathrm{good}\}).
+(11)
+On the other hand,
+p_{I}(\{\mathrm{good}\})=\frac{\sum_{x\in\operatorname{Max}I\cap(A\cup U)}e(I-x)}{e(I)}.
+(12)
+Combining ( 10 )–( 12 ) proves
+( 8 ).
+∎
+4.3 Averaging over ideals
+Write n=|P| . Let J(P) be the set of ideals of P . For
+I\in J(P) , let G(I) be the number of ways to continue an ordered
+prefix whose underlying set is I to a full extension of P . To conclude
+the proof of Theorem   4.1 , we need the following two identities.
+Lemma 4.6 .
+For every x\in P ,
+\frac{1}{e(P)}\sum_{I\in J(P)}G(I)e(I)\mathbf{1}_{\{x\in I\}}=n+1-h_{P}(x).
+(13)
+Proof.
+The product e(I)G(I) is the number of full extensions whose first
+|I| elements have underlying set I . Thus the numerator on the
+left of ( 13 ) counts pairs (f,k) with
+f\in\mathcal{E}(P) and f(x)\leq k\leq n . For fixed f there are
+n+1-f(x) such values of k . Dividing by e(P) gives
+\mathbb{E}[n+1-f(x)]=n+1-h_{P}(x) .
+∎
+Lemma 4.7 .
+For every x\in P ,
+\frac{1}{e(P)}\sum_{\begin{subarray}{c}I\in J(P)\\
+x\in\operatorname{Max}I\end{subarray}}G(I)e(I-x)=1.
+(14)
+Proof.
+For x\in\operatorname{Max}I , the product e(I-x)G(I) counts the full extensions
+whose ideal-lattice path traverses the edge I-x\to I , placing x at
+that step. Every full extension traverses exactly one edge which places
+x . The sum in ( 14 ) is therefore e(P) .
+∎
+Proof of Theorem  4.1 .
+Put
+d=|D|,\qquad r=|A|.
+Since \sum_{a\in A}\lambda_{a}=\Lambda and
+|A\cup U|=n-d+r , define
+\displaystyle W
+\displaystyle:=\sum_{a\in A}\lambda_{a}\bigl(d-h_{P}(a)\bigr)-(r-1)\Lambda
+\displaystyle=\sum_{a\in A}\lambda_{a}\bigl(n+1-h_{P}(a)\bigr)-\Lambda|A\cup U|.
+Using
+\lambda(A\cap I)=\sum_{a\in A}\lambda_{a}\mathbf{1}_{\{a\in I\}}
+and applying Lemma  4.6 rewrites the first term in the
+last line. Summing Lemma  4.7 over
+x\in A\cup U and interchanging the sums rewrites the second term.
+Therefore,
+W=\frac{1}{e(P)}\sum_{I\in J(P)}G(I)\left[e(I)\lambda(A\cap I)-\Lambda\sum_{x\in\operatorname{Max}I\cap(A\cup U)}e(I-x)\right].
+(15)
+Every bracket in ( 15 ) is nonpositive by
+Proposition  4.5 , so W\leq 0 . Therefore,
+\sum_{a\in A}\lambda_{a}\bigl(d-h_{P}(a)\bigr)\leq(r-1)\Lambda.
+Dividing by \Lambda=e(D) and rearranging gives
+( 1 ). The numbers \lambda_{a}/\Lambda are positive and
+sum to one, so ( 2 ) follows.
+∎
+Corollary 4.8 .
+Let P be a finite poset with n=|P| . For distinct u,v\in P , write
+\delta_{P}(u,v)=\min\{p_{P}(u\prec v),p_{P}(v\prec u)\}.
+As observed by [ AK25 , Equation (63)] , if P contains an
+element incomparable with every other element, then, as 0pt(P)\to\infty ,
+there are distinct u,v\in P such that
+\delta_{P}(u,v)=\frac{1}{2}-o_{n}(1),\qquad o_{n}(1)\longrightarrow 0.
+Proof.
+Write n=|P| and w=0pt(P) , and let x be incomparable with every
+other element. If the conclusion failed, then
+[ AK25 , Theorem 1.4(c)] would force w=o(n) along a
+counterexample subsequence. Since h_{P}(x)=(n+1)/2 , Corollary   4.2
+gives some y\neq x such that
+\left|h_{P}(y)-\frac{n+1}{2}\right|\leq\operatorname{gap}(P)\leq 2w-1=o(n).
+Inserting x uniformly into an extension of P-x gives
+p_{P}(x\prec y)=h_{P}(y)/(n+1)=1/2+o(1) . Hence
+\delta_{P}(x,y)=1/2-o_{n}(1) for some nonnegative o_{n}(1)\to 0 , a
+contradiction.
+∎
+5 Chain-gap counterexample
+In this section we address Question   1.3 by constructing a counterexample where every maximal chain has a large gap while the poset itself has width two.
+Theorem 5.1 .
+For every L>0 there is a finite poset P of width two such that
+\operatorname{gap}_{P}(C)\geq L
+for every nonempty chain C\subseteq P .
+5.1 The counterexample construction
+Definition 5.2 .
+Fix an integer r\geq 2 , and choose N sufficiently large depending on
+r . Set
+\varphi(x)=N\left(\frac{x}{N+1}\right)^{1/r},\qquad\ell_{i}=\lfloor\varphi(i)\rfloor\quad(1\leq i\leq N+1).
+(16)
+We take N large enough that \ell_{1}\geq 1 ; also,
+\ell_{N+1}=N . We call (\ell_{i})_{i=1}^{N} the lower wall and
+\varphi its smooth profile.
+The poset P_{N,r} has two chains
+A_{1}<\cdots<A_{N},\qquad B_{1}<\cdots<B_{N},
+and the cross-relations
+B_{j}<A_{i}\quad\Longleftrightarrow\quad j\leq\ell_{i}.
+(17)
+There are no other cross-relations.
+Since (\ell_{i}) is nondecreasing, these relations define a poset of
+width two. For the remainder of this section, unless otherwise specified,
+write P=P_{N,r} .
+5.2 Encoding linear extensions
+Definition 5.3 (Height sequence) .
+Choose a linear extension f of P uniformly at random, and write
+h=h_{P} . For each i , let
+K_{i}=\#\{j:B_{j}\text{ occurs before }A_{i}\text{ in }f\}.
+The sequence (K_{i})_{i=1}^{N} is the height sequence of f .
+The relations inside the two chains and the cross-relations
+( 17 ) imply
+\ell_{i}\leq K_{i}\leq N,\qquad K_{1}\leq\cdots\leq K_{N}.
+(18)
+Thus saying that the height sequence lies above the lower wall means
+exactly
+K_{i}\geq\ell_{i}\qquad(1\leq i\leq N).
+Conversely, every integer sequence satisfying ( 18 )
+determines exactly one linear extension: insert A_{i} immediately after
+the first K_{i} elements of the B -chain. Hence a uniformly random
+linear extension is equivalent to a uniformly random height sequence
+satisfying ( 18 ).
+Definition 5.4 .
+For 0\leq j\leq N , set
+X_{j}=\#\{i:K_{i}=j\},\qquad M_{j}=\sum_{t=0}^{j}X_{t},\qquad c_{j}=\#\{i:1\leq i\leq N,\ \ell_{i}\leq j\}.
+(19)
+Set c_{j}=0 for j<0 . Thus X_{j} counts the A -elements at height
+j , M_{j} counts those at height at most j , and c_{j} counts the wall
+heights at most j . In particular, X_{N} counts the A -elements
+occurring after B_{N} .
+For 1\leq i\leq N , set
+G_{i}=h(A_{i})-h(B_{\ell_{i}}),
+(20)
+and, whenever i=1 or \ell_{i-1}<\ell_{i} , set
+C_{i}=\{B_{1},\ldots,B_{\ell_{i}},A_{i},\ldots,A_{N}\}.
+We call G_{i} the switch spacing and C_{i} a mixed chain .
+The two maximal-chain types and their relevant expected-rank spacings are
+summarized in Fig.   1 ; the following lemma
+makes the reduction precise.
+B B_{1} B_{q} B_{N} A_{1} A_{i} A_{N} \vdots \vdots \vdots \vdots C_{i} C_{i}:\ B_{1},\ldots,B_{q},A_{i},\ldots,A_{N} q=\ell_{i} C_{i} 0 h(B_{1}) \cdots h(B_{q}) h(A_{i}) \cdots h(A_{N}) 2N+1 G_{i}=h(A_{i})-h(B_{\ell_{i}}) B 0 h(B_{1}) \cdots h(B_{N}) 2N 2N+1 \mathbb{E}[X_{N}] 1 2N+1-h(B_{N})=1+\mathbb{E}[X_{N}]
+Figure 1: The two types of maximal chains and their relevant
+spacings: G_{i}=h(A_{i})-h(B_{\ell_{i}}) for C_{i} , and
+1+\mathbb{E}[X_{N}]=2N+1-h(B_{N}) for the full B -chain.
+Lemma 5.5 .
+\min_{\varnothing\neq C\text{ a maximal chain}}\operatorname{gap}_{P}(C)\geq\min\left\{1+\mathbb{E}[X_{N}],\ \min_{\begin{subarray}{c}1\leq i\leq N\\
+i=1\text{ or }\ell_{i-1}<\ell_{i}\end{subarray}}G_{i}\right\}.
+(21)
+Proof.
+As shown in Fig.   1 , the maximal chains are
+the full B -chain and the mixed chains C_{i} from
+Definition   5.4 , where i=1 or
+\ell_{i-1}<\ell_{i} .
+The terminal spacing of the full B -chain is
+2N+1-h(B_{N})=1+\mathbb{E}[X_{N}] , while B_{\ell_{i}} and A_{i} are consecutive in
+C_{i} and leave the spacing G_{i} .
+∎
+We now state the constraints on the coordinates from
+Definition   5.4 and the rank identities used to estimate the
+two quantities in ( 21 ).
+Because (K_{i}) is nondecreasing, it is determined by the numbers
+(X_{j}) . The wall inequalities K_{i}\geq\ell_{i} are equivalent to
+X_{j}\in\mathbb{Z}_{\geq 0},\qquad\sum_{j=0}^{N}X_{j}=N,\qquad M_{j}\leq c_{j}\quad(0\leq j\leq N).
+(22)
+A B A_{i} B_{j+1} K_{i} \ell_{i} j M_{j} c_{j} i 0 N N =A =B K_{i}=\#\{B\text{-steps before }A_{i}\} M_{j}=\#\{A\text{-steps before }B_{j+1}\} \displaystyle K_{i}\leq j\ \Longleftrightarrow\ i\leq M_{j},\hskip 18.49988ptM_{j}=\#\{i:K_{i}\leq j\} \displaystyle K_{i}\geq\ell_{i}\ \ (1\leq i\leq N)\hskip 9.24994pt\Longleftrightarrow\hskip 9.24994ptM_{j}\leq c_{j}\ \ (0\leq j\leq N)
+Figure 2: The dual coordinate descriptions of one linear extension.
+In the left panel, the green curve schematically represents the wall, and the black
+lattice path is a feasible extension path lying weakly northwest of it.
+The two wall coordinates are read at different points: \ell_{i} is the
+wall height at i , whereas c_{j} is its horizontal coordinate at height
+j . The marked steps illustrate \ell_{i}\leq K_{i} and M_{j}\leq c_{j} .
+The correspondence between height sequences satisfying ( 18 )
+and vectors satisfying ( 22 ) is bijective. Therefore
+the feasible vectors (X_{0},\ldots,X_{N}) are also uniform.
+For every linear extension,
+f(A_{i})=i+K_{i},\qquad f(B_{j})=j+M_{j-1}.
+(23)
+Indeed, the elements preceding A_{i} are A_{1},\ldots,A_{i-1} and
+K_{i} elements of the B -chain. Likewise, exactly M_{j-1} elements
+of the A -chain precede B_{j} . Taking expectations gives
+h(A_{i})=i+\mathbb{E}[K_{i}],\qquad h(B_{j})=j+\mathbb{E}[M_{j-1}].
+(24)
+Lemma 5.6 .
+For 1\leq i\leq N and q=\ell_{i} ,
+G_{i}=i+\mathbb{E}[K_{i}]-q-\mathbb{E}[M_{q-1}]=1+\mathbb{E}\left[(K_{i}-q)+\#\{t<i:K_{t}\geq q\}\right].
+(25)
+Proof.
+The first equality follows from ( 24 ) and
+G_{i}=h(A_{i})-h(B_{q}) . Since K_{t}\geq\ell_{t}\geq q for every t\geq i ,
+M_{q-1}=\#\{t<i:K_{t}<q\}.
+Among the indices t<i , the remaining
+i-1-M_{q-1} satisfy K_{t}\geq q . Substitution gives the second
+equality. The two terms inside the expectation count, respectively,
+the additional B -elements and the earlier A -elements lying strictly
+between B_{q} and A_{i} .
+∎
+Proposition 5.7 .
+For every sufficiently large integer r , there is N_{0}(r) such that
+for every N\geq N_{0}(r) ,
+\min\left\{1+\mathbb{E}[X_{N}],\ \min_{1\leq i\leq N}G_{i}\right\}\geq\frac{r}{5}.
+Proof of Theorem   5.1 assuming
+Proposition   5.7 .
+Choose an integer r>5L for which Proposition   5.7 holds, and
+then choose N\geq N_{0}(r) . By construction, 0pt(P)=2 . Every
+nonempty chain C\subseteq P extends to a maximal chain, and adding
+elements only subdivides expected-rank spacings. Hence
+Lemmas   5.5 and  5.7 give
+\operatorname{gap}_{P}(C)\geq r/5>L.
+∎
+5.3 Elementary estimates
+The following lemmas concern the uniform feasible vectors in
+( 22 ). The first two control the final spacing
+1+\mathbb{E}[X_{N}] of the full B -chain; the third controls the two terms in
+( 25 ).
+Recall from Definition   5.4 that the wall-count function is
+c_{s}=\#\{t:1\leq t\leq N,\ \ell_{t}\leq s\}\quad(0\leq s\leq N),\qquad c_{s}=0\quad(s<0).
+Lemma 5.8 (Terminal-spacing estimates) .
+For the uniform model ( 22 ),
+\displaystyle\mathbb{E}[X_{0}]
+\displaystyle\leq\mathbb{E}[X_{1}]\leq\cdots\leq\mathbb{E}[X_{N}],
+(26)
+\displaystyle(N-q)\mathbb{E}[X_{N}]
+\displaystyle\geq N-c_{q}\qquad(0\leq q<N).
+(27)
+Proof.
+Interchanging coordinates X_{j} and X_{j+1} defines an injection from
+the feasible vectors with X_{j}>X_{j+1} into those with
+X_{j}<X_{j+1} . Indeed, only M_{j} changes, and it decreases; moreover,
+the injection preserves |X_{j+1}-X_{j}| . Therefore the sum of
+X_{j+1}-X_{j} over all feasible vectors is nonnegative, proving
+( 26 ). Consequently,
+(N-q)\mathbb{E}[X_{N}]\geq\sum_{j=q+1}^{N}\mathbb{E}[X_{j}]=N-\mathbb{E}[M_{q}]\geq N-c_{q},
+where the final inequality follows because M_{q}\leq c_{q} for every
+feasible vector. This proves ( 27 ).
+∎
+Lemma 5.9 .
+For 0\leq q\leq N ,
+c_{q}=\min\left\{N,\left\lceil(N+1)\left(\frac{q+1}{N}\right)^{r}\right\rceil-1\right\}.
+(28)
+Moreover, for fixed r ,
+\liminf_{N\to\infty}\frac{\mathbb{E}[X_{N}]}{r}\geq 1-\left(1-\frac{1}{r}\right)^{r}>1-e^{-1}.
+(29)
+Proof.
+Equation ( 28 ) follows by inverting
+( 16 ). Taking q=N-\lfloor N/r\rfloor in
+( 27 ) and using ( 28 ) gives
+( 29 ).
+∎
+Lemma 5.10 (Switch-spacing estimates) .
+For the uniform model ( 22 ),
+\mathbb{E}[K_{i}-\ell_{i}]\geq\frac{\ell_{i+1}-\ell_{i}}{2}\qquad(1\leq i\leq N).
+(30)
+For every value q taken by (\ell_{t})_{t=1}^{N} , let i be the first
+index for which \ell_{i}=q , and let
+\Delta_{q}=c_{q-1}-c_{q-2}=\#\{t:\ell_{t}=q-1\} . Then
+\mathbb{E}\left[\#\{t<i:K_{t}\geq q\}\right]\geq\frac{\Delta_{q}}{2}.
+(31)
+Proof.
+A state (a,b) represents a prefix of the extension word that has used
+exactly a letters A and b letters B . Let F(a,b) be the number
+of feasible word prefixes from (0,0) to (a,b) , and let T(a,b) be
+the number of feasible suffixes from (a,b) to (N,N) . The number of
+extensions satisfying K_{i}=k is
+F(i-1,k)T(i,k) . On
+\ell_{i}\leq k\leq\ell_{i+1} the suffix count T(i,k) is constant:
+before B_{\ell_{i+1}} appears, the only possible intervening moves are
+B -moves. The prefix count F(i-1,k) is nondecreasing, because
+appending a B -move gives an injection from prefixes ending at height
+k to prefixes ending at height k+1 . Thus the numbers of extensions
+at the offsets
+0,1,\ldots,\ell_{i+1}-\ell_{i}
+are nondecreasing. Their mean offset is at least half the length of this
+interval, and extensions with larger offsets only increase the mean.
+This proves ( 30 ).
+Finally, consider extensions in which B_{q} is inserted after exactly
+m letters A . Their number is F(m,q-1)T(m,q) . For
+c_{q-2}\leq m\leq c_{q-1} the first factor is constant and the second is
+nonincreasing. For the first assertion, appending A_{m+1} gives a
+bijection between prefixes ending at (m,q-1) and at (m+1,q-1) :
+the inverse deletion is valid because, once more than c_{q-2} letters
+A have appeared, B_{q-1} must already have appeared. The second
+assertion follows because prepending the
+available letter A_{m+1} injects suffixes from (m+1,q) into suffixes
+from (m,q) . Hence the numbers of extensions at the values
+c_{q-1}-m=0,1,\ldots,\Delta_{q}
+are nondecreasing. The expected value of c_{q-1}-m is therefore at
+least \Delta_{q}/2 ; values m<c_{q-2} only increase this difference.
+Since i=c_{q-1}+1 , this difference is exactly
+\#\{t<i:K_{t}\geq q\} , proving ( 31 ).
+∎
+Lemma 5.11 .
+If 1\leq i\leq N and either i=1 or \ell_{i-1}<\ell_{i} , then
+G_{i}\geq 1+\frac{\ell_{i+1}-\ell_{i}}{2}+\frac{c_{\ell_{i}-1}-c_{\ell_{i}-2}}{2}.
+(32)
+Proof.
+Put q=\ell_{i} . Since (\ell_{t}) is nondecreasing, the hypothesis on
+i makes i the first index for which \ell_{i}=q . Substituting
+( 30 ) and ( 31 ) into
+( 25 ) proves ( 32 ).
+∎
+5.4 Proof of the maximal-chain spacing bounds
+Before providing the rigorous proof of Proposition   5.7 , we
+briefly explain the roadmap and intuition behind the proof. To prove
+Proposition   5.7 , we need lower bounds for two quantities:
+•
+1+\mathbb{E}[X_{N}] : the lower bound is proved in
+Lemma   5.9 .
+•
+G_{i} for every mixed maximal chain, which is a more complicated
+case.
+To prove a lower bound for G_{i} , we split the analysis into three parts.
+Recall that feasible linear extensions correspond to paths constrained to
+remain above the lower wall. We divide the relevant indices according to
+the slope of the wall near A_{i} :
+•
+The wall is steep near A_{i} : \varphi^{\prime}(i)\geq 8r .
+(Steep regime)
+•
+The wall has intermediate slope near A_{i} :
+2/r<\varphi^{\prime}(i)<8r . (Middle regime)
+•
+The wall is nearly flat near A_{i} : \varphi^{\prime}(i)\leq 2/r .
+(Flat regime)
+The steep and flat cases are captured by two quantities:
+•
+\mathbb{E}[K_{i}-\ell_{i}] is large when the wall is steep.
+•
+(c_{\ell_{i}-1}-c_{\ell_{i}-2})/2 is large when the wall is flat.
+In the middle case, the wall is close to a straight line on a window of
+length m around A_{i} . After conditioning on the endpoint heights, a
+midpoint estimate shows that a path constrained above this line has
+expected clearance at least a positive constant, depending on r , times
+\sqrt{m} . This tends to infinity with N and eventually gives the
+required lower bound for \mathbb{E}[K_{i}-\ell_{i}] .
+Proof of Proposition   5.7 .
+Fix a sufficiently large integer r . Lemma   5.9
+already shows, once N is sufficiently large
+depending on r , that
+1+\mathbb{E}[X_{N}]\geq\frac{r}{5}.
+(33)
+It remains to prove G_{i}\geq r/5 for every 1\leq i\leq N . Let j be
+the first index with \ell_{j}=\ell_{i} . Since A_{j}<\cdots<A_{i} ,
+G_{i}-G_{j}=h(A_{i})-h(A_{j})\geq i-j.
+Thus it suffices to consider j=1 or \ell_{j-1}<\ell_{j} . We divide
+these indices into the following three cases.
+0 1 1 i/(N+1) \varphi(i)/N
+\varphi^{\prime}(i)\geq 8r
+\ell_{i+1}-\ell_{i}
+2/r<\varphi^{\prime}(i)<8r
+\mathbb{E}[K_{i}-\ell_{i}]
+\varphi^{\prime}(i)\leq 2/r
+c_{\ell_{i}-1}-c_{\ell_{i}-2}
+Figure 3: The normalized profile in [0,1]^{2} (schematic). Since
+\varphi^{\prime} decreases, the regimes run from left to right; each box names
+the quantity used in that case.
+Steep regime: \varphi^{\prime}(i)\geq 8r .
+Since
+\frac{\varphi^{\prime}(i+1)}{\varphi^{\prime}(i)}=\left(\frac{i}{i+1}\right)^{(r-1)/r}\geq\frac{1}{2},
+concavity and the inequalities
+\varphi(t)-1<\ell_{t}\leq\varphi(t) give
+\ell_{i+1}-\ell_{i}\geq 4r-1.
+Equations   30 and  25 therefore give
+G_{i}\geq 2r-\tfrac{1}{2}.
+(34)
+Flat regime: \varphi^{\prime}(i)\leq 2/r .
+Put q=\ell_{i} and
+g(y)=(N+1)(y/N)^{r}.
+The derivative condition implies, uniformly over all flat indices as
+N\to\infty with r fixed,
+(q/N)^{r-1}\geq\frac{1}{2}-o(1).
+(35)
+The minimum with N in ( 28 ) is attained by its second
+entry at q-1 and q-2 once N is sufficiently large. Indeed,
+q\leq N-1 and
+g(N-1)=N+1-r+O_{r}(N^{-1})<N . Hence the mean-value theorem and
+\lceil x\rceil-\lceil y\rceil\geq x-y-1 give
+\displaystyle c_{q-1}-c_{q-2}
+\displaystyle=\lceil g(q)\rceil-\lceil g(q-1)\rceil
+(36)
+\displaystyle\geq\frac{r}{2}-2.
+(37)
+By Lemma   5.11 , for all sufficiently large r and then
+all sufficiently large N ,
+G_{i}\geq\frac{r}{5}.
+(38)
+Middle regime: 2/r<\varphi^{\prime}(i)<8r .
+Proposition   5.12 below gives
+G_{i}\geq r.
+(39)
+Combining the preceding observation with ( 34 ),
+( 38 ), and ( 39 ), for every
+sufficiently large fixed r and then all sufficiently large N
+(depending on r ), we obtain
+\min_{1\leq i\leq N}G_{i}\geq\frac{r}{5}.
+(40)
+The bounds ( 40 ) and ( 33 ) are exactly
+the assertion of Proposition   5.7 .
+∎
+Proposition 5.12 (Middle-regime bound) .
+Fix r\geq 2 . For all sufficiently large N , depending on r , every
+integer i with 1\leq i\leq N satisfying
+\frac{2}{r}<\varphi^{\prime}(i)<8r
+also satisfies G_{i}\geq r .
+The proof, together with the two probabilistic lemmas it uses, is given
+in Appendix  A .
+Remark 5.13 .
+The particular power function in ( 16 ) is not essential.
+The same proof scheme applies to any increasing concave family of
+profiles that is sufficiently steep near 0 , sufficiently flat near
+1 , and locally approximable by a straight line on growing windows in
+the intermediate-slope region, provided that the terminal spacing of
+the full B -chain also grows. The steep and flat arguments then change
+only by constants, while the middle-regime argument applies on each such
+window.
+6 The gap-entropy counterexample
+[ AK25 , Conjecture 2.5] conjectured that
+\operatorname{gap}(P_{j})\to\infty implies
+\tau(P_{j})\to\infty for every sequence of finite
+posets. In this section, we answer Question   1.5
+negatively by constructing a sequence for which \operatorname{gap}(P_{j})\to\infty
+while \tau(P_{j})<3 .
+6.1 Counterexample construction
+We construct our counterexamples using two operations.
+•
+Ordinal sum Q\oplus R : Every element of Q is less than every element of R , and the internal relations within Q and R are retained.
+•
+Parallel sum Q\sqcup R : Relations inside Q and R are retained, and no further relations are imposed.
+Let C_{k}
+denote the chain with k elements.
+Begin with
+P_{0}=C_{2}.
+For each r\geq 1 , choose a positive integer
+L_{r} and define
+R_{r}=C_{L_{r}}\oplus P_{r-1}\oplus C_{L_{r}},\qquad P_{r}=R_{r}\sqcup R_{r}.
+(41)
+Here and below, in an ordinal sum C_{L}\oplus Q\oplus C_{L} , we call the
+two copies of C_{L} the lower and upper padding chains.
+Put
+q_{r}=|P_{r-1}|,\qquad m_{r}=|R_{r}|=2L_{r}+q_{r}.
+The second and third stages are shown schematically in
+Fig.   4 .
+R_{2} P_{1} R_{2} P_{1} \sqcup C_{L_{2}} C_{L_{2}} P_{2}=R_{2}\sqcup R_{2} R_{3} P_{2} R_{2} R_{2} R_{3} P_{2} R_{2} R_{2} \sqcup C_{L_{3}} C_{L_{3}} P_{3}=R_{3}\sqcup R_{3}
+Figure 4: The recursive construction of P_{2} and P_{3} , with order
+increasing upward. Lengths are not to scale.
+We answer Question   1.5 negatively by choosing an infinite
+sequence of integers (L_{r})_{r\geq 1} such that the gaps of the resulting
+posets P_{r} tend to infinity while \tau(P_{r}) remains bounded by a constant.
+Theorem 6.1 .
+There exists a sequence of positive integers (L_{r})_{r\geq 1} such that,
+for every r\geq 0 ,
+\tau(P_{r})<3,\qquad\operatorname{gap}(P_{r})=\prod_{s=1}^{r}\frac{2m_{s}+1}{m_{s}+1}\geq(3/2)^{r}.
+(42)
+The exponential growth of the poset gap follows easily from
+Proposition   6.3 . The more challenging part is proving that the hereditary
+entropy is bounded by three. To prove this, we show that the entropy of an
+arbitrary set X in the two copies R_{r}\sqcup R_{r} behaves additively and
+that we can almost recurse using this property; see Lemma   6.5 .
+Recursing all the way to the initial instances, we obtain the upper bound
+3|X| for the entropy of the linear extension induced on X ; see
+Proposition   6.6 .
+6.2 The exact gap recurrence
+Lemma 6.2 (Duplicate parallel sum) .
+Let S_{0},S_{1} be disjoint copies of a nonempty m -element poset
+S , and put P=S_{0}\sqcup S_{1} . For y\in S and
+i\in\{0,1\} , let y_{i} denote the copy of y in S_{i} . Then
+\frac{h_{P}(y_{i})}{2m+1}=\frac{h_{S}(y)}{m+1}\qquad(i\in\{0,1\}).
+(43)
+Consequently,
+\operatorname{gap}(S_{0}\sqcup S_{1})=\frac{2m+1}{m+1}\operatorname{gap}(S).
+(44)
+Proof.
+Conditional on y_{i} having rank k in S_{i} , its rank in P
+is the k th order statistic of a uniform m -element subset of
+\{1,\ldots,2m\} , whose mean is
+k(2m+1)/(m+1)   [ ONe25 , Theorem 2] . Averaging gives
+( 43 ). Together with the endpoints, this scales
+every spacing by (2m+1)/(m+1) ; the second copy only repeats values.
+This proves ( 44 ).
+∎
+Proposition 6.3 .
+For every r\geq 1 and every choice of the positive integers
+L_{1},\ldots,L_{r} ,
+\operatorname{gap}(P_{r})=\frac{2m_{r}+1}{m_{r}+1}\,\operatorname{gap}(P_{r-1}).
+(45)
+In particular, \operatorname{gap}(P_{r})\geq(3/2)^{r} .
+Proof.
+For every nonempty finite poset Q and L\geq 1 , padding translates its
+expected ranks by L and adds only unit spacings. Since \operatorname{gap}(Q)\geq 1 ,
+this gives
+\operatorname{gap}(C_{L}\oplus Q\oplus C_{L})=\operatorname{gap}(Q).
+(46)
+By ( 41 ), ( 46 ), and
+Lemma   6.2 ,
+\operatorname{gap}(P_{r})=\frac{2m_{r}+1}{m_{r}+1}\operatorname{gap}(R_{r})=\frac{2m_{r}+1}{m_{r}+1}\operatorname{gap}(P_{r-1}).
+Finally, \operatorname{gap}(P_{0})=1 and each multiplier is at least 3/2 ; iteration
+proves the product in ( 42 ) and the stated lower bound.
+∎
+6.3 Separation in parallel merge
+A uniform extension of two
+parallel M -element components is obtained by choosing their internal
+extensions independently and merging them according to an independent
+uniform word containing M zeros and M ones.
+The symbol i means that the next element is taken from component i .
+For M=2L+q , i\in\{0,1\} , and 1\leq k\leq M , let \pi_{i}(k) be
+the position in the word of the k th occurrence of symbol i , and define
+the integer interval
+\mathcal{B}_{i}=[\pi_{i}(L+1),\pi_{i}(L+q)].
+(47)
+Thus \mathcal{B}_{i} is the span of the q non-padding occurrences from
+component i .
+Lemma 6.4 (Separation of the non-padded elements) .
+Fix q\geq 1 . There are constants \eta_{q}>0 and L_{0}(q) such that the
+following holds for L\geq L_{0}(q) .
+Mark at most 2q pairs (i,k) with i\in\{0,1\} ,
+1\leq k\leq M , and k\notin\{L+1,\ldots,L+q\} ;
+then, uniformly over the choice of marks, a uniform merge satisfies
+\mathbb{P}\bigl(\mathcal{B}_{0}\cap\mathcal{B}_{1}\neq\varnothing\ \text{or some marked $i$-occurrence lies in $\mathcal{B}_{1-i}$}\bigr)\leq\eta_{q}\,M^{-1/2}.
+(48)
+Proof.
+Assign independent uniform [0,1] keys to the occurrences of each
+symbol and merge the two sorted lists. This produces a uniform word
+containing M zeros and M ones. Conditional on the key x of a fixed
+occurrence, the number of opposite symbols preceding it has law
+\operatorname{Bin}(M,x) . Since M=2L+q , the integers from L to
+L+q lie in [M/3,2M/3] for all sufficiently large L . The mass at
+j is maximized over x at x=j/M . The uniform Bernoulli-sum bound
+of [ BCV16 , Theorem 2.1, p. 353]
+therefore gives an absolute constant C such that
+\sup_{0\leq x\leq 1}\ \max_{L\leq j\leq L+q}\mathbb{P}(\operatorname{Bin}(M,x)=j)\leq CM^{-1/2}.
+Either event in ( 48 ) therefore forces one of the
+marked occurrences, or the later of \pi_{0}(L+1) and \pi_{1}(L+1) , to
+have an opposite-symbol count in [L,L+q] . A union bound over at most
+2q+2 occurrences and q+1 counts proves the result with
+\eta_{q}=C(2q+2)(q+1) .
+∎
+6.4 The one-step entropy recursion
+For a finite poset Q , set
+\mathcal{T}_{L}(Q)=(C_{L}\oplus Q\oplus C_{L})\sqcup(C_{L}\oplus Q\oplus C_{L}).
+(49)
+Label the two copies of C_{L}\oplus Q\oplus C_{L} by i=0,1 , and call
+them the two components. Let Q_{i} be the copy of Q in component i ;
+identify each Q_{i} with Q when comparing their distributions. The
+two copies of C_{L} in that component are its lower and upper padding
+chains. Given X\subseteq\mathcal{T}_{L}(Q) , set A_{i}=X\cap Q_{i} , and let
+Z_{i} be the subset of X lying in the two padding chains of component
+i .
+Put
+a=|A_{0}|+|A_{1}|,\qquad t=|Z_{0}|+|Z_{1}|,\qquad c=\begin{cases}1,&A_{0}\neq\varnothing\text{ and }A_{1}\neq\varnothing,\\
+0,&\text{otherwise}.\end{cases}
+(50)
+When A_{i} is empty, interpret
+\boldsymbol{\sigma}_{Q_{i}}|_{A_{i}} as the deterministic empty order, whose
+entropy is zero.
+Lemma 6.5 (One-step entropy recursion) .
+For every finite Q and every \varepsilon>0 , all sufficiently large L satisfy,
+simultaneously for every nonempty X\subseteq\mathcal{T}_{L}(Q) ,
+H(\boldsymbol{\sigma}_{\mathcal{T}_{L}(Q)}|_{X})\leq H(\boldsymbol{\sigma}_{Q_{0}}|_{A_{0}})+H(\boldsymbol{\sigma}_{Q_{1}}|_{A_{1}})+2t+c+\varepsilon.
+(51)
+Proof.
+Put q=|Q| and
+Y=\boldsymbol{\sigma}_{\mathcal{T}_{L}(Q)}|_{X},\qquad O_{i}=Y|_{A_{i}},\qquad O=(O_{0},O_{1}).
+The internal extensions supplied by the two component extensions are
+independent. Thus O_{0} and O_{1} are independent, and O_{i} has the same
+law as \boldsymbol{\sigma}_{Q_{i}}|_{A_{i}} , so
+H(O_{i})=H(\boldsymbol{\sigma}_{Q_{i}}|_{A_{i}}) . Moreover,
+O is a function of Y . The chain rule, followed by the independence
+of O_{0} and O_{1} , gives
+\displaystyle H(Y)
+\displaystyle=H(O)+H(Y\mid O)
+(52)
+\displaystyle=H(\boldsymbol{\sigma}_{Q_{0}}|_{A_{0}})+H(\boldsymbol{\sigma}_{Q_{1}}|_{A_{1}})+H(Y\mid O).
+It remains to prove, uniformly over X , that
+H(Y\mid O)\leq 2t+c+\varepsilon.
+(53)
+Conditional on O , the selected elements in component i have the
+fixed order
+\text{selected lower padding},\quad O_{i},\quad\text{selected upper padding}.
+The order Y is a binary merge of these two fixed ordered sequences.
+If
+t\geq a , there are at most 2^{a+t} binary merges, so
+H(Y\mid O)\leq a+t\leq 2t.
+This proves ( 53 ) in the first case.
+Suppose now that t<a , and mark the t occurrences corresponding to
+Z_{0}\cup Z_{1} . Here \mathcal{B}_{i} is the span of the occurrences from
+Q_{i} , so it is the block corresponding to the selected set A_{i} .
+Let I_{X}=1 when \mathcal{B}_{0} and \mathcal{B}_{1} are disjoint and no
+marked i -occurrence lies in \mathcal{B}_{1-i} , and let I_{X}=0
+otherwise.
+On I_{X}=1 , each nonempty A_{i} is a block of Y . Contract these blocks
+to labeled markers. Conditional on O , the contracted order is a
+fixed-count binary merge of t+c+1\leq t+2 terms, so it has at most
+2^{t+c} possible orders and, together with O , determines Y . Hence
+H(Y\mid O,I_{X}=1)\leq t+c.
+On I_{X}=0 , the uncontracted merge gives
+H(Y\mid O,I_{X}=0)\leq a+t .
+Put p_{X}=\mathbb{P}(I_{X}=0) and
+p_{L}(q)=\eta_{q}(2L+q)^{-1/2} . Since t<a\leq 2q ,
+Lemma   6.4 gives p_{X}\leq p_{L}(q)\to 0 . The merge word, and
+therefore I_{X} , is independent of O . If we write
+h_{2}(p)=-p\log_{2}p-(1-p)\log_{2}(1-p) for binary entropy and take L
+large enough that p_{L}(q)\leq 1/2 , the chain rule gives
+H(Y\mid O)\leq h_{2}(p_{X})+(1-p_{X})(t+c)+p_{X}(a+t)\leq 2t+c+h_{2}(p_{L}(q))+2q\,p_{L}(q).
+For all sufficiently large L , the last two terms are at most \varepsilon .
+This proves ( 53 ); together with
+( 52 ), it proves ( 51 ).
+∎
+6.5 Uniform hereditary entropy
+Lemma  6.5 bounds the entropy at stage r by the entropies
+of the two copies from stage r-1 , together with the padding contribution
+and an error \varepsilon_{r} . These errors accumulate when the recurrence is
+iterated, so we choose the summable geometric sequence
+\varepsilon_{r}=2^{-r},\qquad\sum_{r\geq 1}\varepsilon_{r}=1.
+(54)
+Its total is 1 , which keeps the final
+entropy coefficient below 3 .
+At stage r\geq 1 , after P_{r-1} is fixed, choose L_{r} large enough for
+Lemma  6.5 with Q=P_{r-1} and \varepsilon=\varepsilon_{r} .
+Proposition 6.6 .
+For every r\geq 0 and every nonempty X\subseteq P_{r} ,
+H(\boldsymbol{\sigma}_{P_{r}}|_{X})\leq(3-2^{-r})|X|-1<3|X|.
+(55)
+Thus \tau(P_{r})<3 .
+Proof.
+Put, for r\geq 0 ,
+\delta_{r}=\sum_{s=1}^{r}\varepsilon_{s}=1-2^{-r},
+where the sum is empty when r=0 and hence has value  0 .
+It is enough to prove the following statement by induction on r : for
+every nonempty X\subseteq P_{r} ,
+H(\boldsymbol{\sigma}_{P_{r}}|_{X})\leq(2+\delta_{r})|X|-1.
+(56)
+Since 2+\delta_{r}=3-2^{-r} , this is exactly ( 55 ). For r=0 , every
+restriction of P_{0}=C_{2} has deterministic order, so
+( 56 ) holds.
+For the induction step, view
+P_{r}=\mathcal{T}_{L_{r}}(P_{r-1}) and use the notation
+( 50 ). If a=0 , then t=|X|\geq 1 , and the restricted order is
+a binary merge of two fixed padding sequences. There are at most 2^{t}
+such merges, so
+H(\boldsymbol{\sigma}_{P_{r}}|_{X})\leq t\leq(2+\delta_{r})t-1.
+Suppose a>0 , and let k\in\{1,2\} count the nonempty A_{i} . The
+induction hypothesis applied separately to those k sets contributes
+(2+\delta_{r-1})a-k . Together with Lemma   6.5 , this gives
+\displaystyle H(\boldsymbol{\sigma}_{P_{r}}|_{X})
+\displaystyle\leq(2+\delta_{r-1})a-k+2t+c+\varepsilon_{r}
+\displaystyle\leq(2+\delta_{r})a+2t-k+c
+\displaystyle=(2+\delta_{r})a+2t-1
+\displaystyle\leq(2+\delta_{r})(a+t)-1.
+Here the second line uses
+\delta_{r}=\delta_{r-1}+\varepsilon_{r} and \varepsilon_{r}\leq\varepsilon_{r}a , the third uses
+c=k-1 , and the last uses \delta_{r}\geq 0 . Since a+t=|X| , the induction is
+complete.
+∎
+Acknowledgements
+The key ideas and theorem were found by ChatGPT 5.6 Sol. The manuscript
+is written by the author with assistance from Codex.
+We thank Jeff Kahn and Max Aires for pointing out the application in
+Corollary   4.8 .
+The author was supported by NSF MAI-2501597.
+References
+[Aig85]
+Martin Aigner
+“A Note on Merging”
+In Order 2.3 , 1985, pp. 257–264
+DOI: 10.1007/BF00333131
+[AK25]
+Max Aires and Jeff Kahn
+“Balancing Extensions in Posets of Large Width”, 2025
+DOI: 10.48550/arXiv.2509.11549
+[BCV16]
+Jean-Bernard Baillon, Roberto Cominetti and José Vaisman
+“A Sharp Uniform Bound for the Distribution of Sums of Bernoulli Trials”
+In Combinatorics, Probability and Computing 25.3 , 2016, pp. 352–361
+DOI: 10.1017/S0963548315000127
+[BFT95]
+Graham. Brightwell, Stefan Felsner and William. Trotter
+“Balancing Pairs and the Cross Product Conjecture”
+In Order 12.4 , 1995, pp. 327–349
+DOI: 10.1007/BF01110378
+[Bri99]
+Graham. Brightwell
+“Balanced Pairs in Partial Orders”
+In Discrete Mathematics 201.1–3 , 1999, pp. 25–52
+DOI: 10.1016/S0012-365X(98)00311-2
+[BT02]
+Graham. Brightwell and William. Trotter
+“A Combinatorial Approach to Correlation Inequalities”
+In Discrete Mathematics 257.2–3 , 2002, pp. 311–327
+DOI: 10.1016/S0012-365X(02)00432-6
+[BT11]
+Csaba Biró and William. Trotter
+“A Combinatorial Approach to Height Sequences in Finite Partially Ordered Sets”
+In Discrete Mathematics 311.7 , 2011, pp. 563–569
+DOI: 10.1016/j.disc.2010.12.020
+[CPP22]
+Swee Chan, Igor Pak and Greta Panova
+“The Cross-Product Conjecture for Width Two Posets”
+In Transactions of the American Mathematical Society 375.8 , 2022, pp. 5923–5961
+DOI: 10.1090/tran/8679
+[CPP23]
+Swee Chan, Igor Pak and Greta Panova
+“Extensions of the Kahn–Saks Inequality for Posets of Width Two”
+In Combinatorial Theory 3.1 , 2023
+DOI: 10.5070/C63160421
+[CPP25]
+Swee Chan, Igor Pak and Greta Panova
+“On the Cross-Product Conjecture for the Number of Linear Extensions”
+In Canadian Journal of Mathematics 77.2 , 2025, pp. 535–562
+DOI: 10.4153/S0008414X24000087
+[Fis84]
+Peter. Fishburn
+“A Correlational Inequality for Linear Extensions of a Poset”
+In Order 1 , 1984, pp. 127–137
+DOI: 10.1007/BF00565648
+[FKG71]
+Cees. Fortuin, Pieter. Kasteleyn and Jean Ginibre
+“Correlation Inequalities on Some Partially Ordered Sets”
+In Communications in Mathematical Physics 22 , 1971, pp. 89–103
+DOI: 10.1007/BF01651330
+[Fre76]
+Michael. Fredman
+“How Good Is the Information Theory Bound in Sorting?”
+In Theoretical Computer Science 1.4 , 1976, pp. 355–361
+DOI: 10.1016/0304-3975(76)90078-5
+[Kis68]
+S.. Kislitsyn
+“A Finite Partially Ordered Set and Its Corresponding Set of Permutations”
+In Mathematical Notes of the Academy of Sciences of the USSR 4.5 , 1968, pp. 798–801
+DOI: 10.1007/BF01111312
+[KK95]
+Jeff Kahn and Jeong Kim
+“Entropy and Sorting”
+In Journal of Computer and System Sciences 51.3 , 1995, pp. 390–399
+DOI: 10.1006/jcss.1995.1077
+[KS84]
+Jeff Kahn and Michael Saks
+“Balancing Poset Extensions”
+In Order 1.2 , 1984, pp. 113–126
+DOI: 10.1007/BF00565647
+[Lin84]
+Nathan Linial
+“The Information-Theoretic Bound Is Good for Merging”
+In SIAM Journal on Computing 13.4 , 1984, pp. 795–801
+DOI: 10.1137/0213049
+[ONe25]
+Ben O’Neill
+“The Distribution of Order Statistics Under Sampling Without Replacement”
+In Journal of Statistical Theory and Applications 24 , 2025, pp. 663–698
+DOI: 10.1007/s44199-025-00125-y
+[OS18]
+Emily. Olson and Bruce. Sagan
+“On the 1/3 – 2/3 Conjecture”
+In Order 35.3 , 2018, pp. 581–596
+DOI: 10.1007/s11083-017-9450-3
+[OV25]
+Sébastien Ott and Yvan Velenik
+“Finite-Time Trajectorial Estimates for Inhomogeneous Random Walks”, 2025
+DOI: 10.48550/arXiv.2511.09274
+[Sah21]
+Ashwin Sah
+“Improving the \frac{1}{3} – \frac{2}{3} Conjecture for Width Two Posets”
+In Combinatorica 41.1 , 2021, pp. 99–126
+DOI: 10.1007/s00493-020-4091-3
+[Sta23]
+Richard. Stanley
+“Posets of Width Two and Skew Young Diagrams” Unpublished manuscript, 2023
+URL: https://math.mit.edu/~rstan/papers/widthtwo.pdf
+[Sta81]
+Richard. Stanley
+“Two Combinatorial Applications of the Aleksandrov–Fenchel Inequalities”
+In Journal of Combinatorial Theory, Series A 31.1 , 1981, pp. 56–65
+DOI: 10.1016/0097-3165(81)90053-4
+Appendix A The middle-regime bound
+This appendix proves Proposition   5.12 . We begin with the two
+probabilistic estimates used in its proof.
+A.1 Midpoint height under a nonnegativity condition
+Lemma A.1 (Midpoint height under a nonnegativity condition) .
+Fix 0<a<b<\infty and an integer \kappa\geq 0 . There are constants
+\gamma>0 and m_{0} with the following property. Let m\geq m_{0} be
+even, let V be a nonnegative integer satisfying V/m\in[a,b] , and
+choose (D_{1},\ldots,D_{m}) uniformly from
+\left\{(d_{1},\ldots,d_{m})\in\mathbb{Z}_{\geq 0}^{m}:d_{1}+\cdots+d_{m}=V\right\}.
+Set
+S_{t}:=\kappa+\sum_{j=1}^{t}\left(D_{j}-\frac{V}{m}\right).
+(57)
+Then, under the displayed uniform law,
+\mathbb{E}\left[S_{m/2}\,\middle|\,S_{t}\geq 0\text{ for every }1\leq t\leq m\right]\geq\gamma\sqrt{m}.
+(58)
+The constants depend only on a , b , and \kappa .
+Proof.
+Set s=V/m . Let \mathbb{P}_{s} be the joint law of independent random
+variables Y_{1}^{(s)},\ldots,Y_{m}^{(s)} with
+\mathbb{P}_{s}(Y_{j}^{(s)}=d)=\frac{1}{1+s}\left(\frac{s}{1+s}\right)^{d},\qquad d\in\mathbb{Z}_{\geq 0}.
+Write \mathbb{E}_{s} for expectation under \mathbb{P}_{s} . Each variable has mean s ,
+and, conditional on \sum_{j}Y_{j}^{(s)}=V , their joint law is uniform on
+the set of integer tuples displayed in the lemma.
+Define
+\widetilde{S}_{t}=\kappa+\sum_{j=1}^{t}(Y_{j}^{(s)}-s),\qquad 0\leq t\leq m.
+Because ms=V , the law in the statement is the law of
+(\widetilde{S}_{t})_{t=0}^{m} conditioned on
+\mathcal{A}_{m}=\{\widetilde{S}_{t}\geq 0\ (1\leq t\leq m),\ \widetilde{S}_{m}=\kappa\}.
+This event is nonempty: the choice
+d_{j}=\lceil js\rceil-\lceil(j-1)s\rceil has total V and keeps every
+partial sum \sum_{j=1}^{t}(d_{j}-s)=\lceil ts\rceil-ts nonnegative.
+As s ranges over [a,b] , the shifted geometric laws
+Y_{j}^{(s)}-1 have exponential moments uniformly bounded near the origin,
+and their probabilities at -1,0,1 are uniformly bounded below by a
+positive constant. These are the uniform hypotheses required in
+[ OV25 , Section 2.2] . Moreover,
+(Y_{j}^{(s)}-1)-\mathbb{E}_{s}[Y_{j}^{(s)}-1]=Y_{j}^{(s)}-s,
+so their centered walk is exactly (\widetilde{S}_{t}) . After we increase
+m_{0} if necessary, [ OV25 , Lemma 7.4] , applied at time m/2
+with fixed endpoints \kappa,\kappa , gives constants \theta,c_{1}>0 such
+that
+\mathbb{P}_{s}\bigl(\mathcal{A}_{m},\ \widetilde{S}_{m/2}\geq\theta\sqrt{m}\bigr)\geq c_{1}\,m^{-3/2}.
+The upper bound [ OV25 , Lemma 6.2] gives a constant C_{0}>0
+such that, uniformly over the same family,
+\mathbb{P}_{s}(\mathcal{A}_{m})\leq C_{0}\,m^{-3/2}.
+Dividing the two bounds and using nonnegativity on \mathcal{A}_{m} gives
+\mathbb{E}_{s}[\widetilde{S}_{m/2}\mid\mathcal{A}_{m}]\geq\theta\frac{c_{1}}{C_{0}}\sqrt{m}.
+Taking \gamma=\theta c_{1}/C_{0} proves
+( 58 ).
+∎
+A.2 Monotonicity of constrained sequences
+Definition A.2 (Constrained sequence space) .
+For integers p<q , endpoint heights u\leq v , and real lower bounds
+w=(w_{p},\ldots,w_{q}) , let
+\Omega(u,v;w)=\bigl\{(k_{p},\ldots,k_{q})\in\mathbb{Z}^{q-p+1}:k_{p}=u,\ k_{q}=v,\ k_{p}\leq\cdots\leq k_{q},\ k_{t}\geq w_{t}\bigr\}.
+Whenever this set is nonempty, give it the uniform probability law.
+The next lemma describes how this uniform law changes when an endpoint or
+a lower bound is raised.
+Lemma A.3 (Endpoint and lower-bound monotonicity) .
+For every function of the interior coordinates that is nondecreasing in
+each coordinate, its expectation cannot decrease when the left endpoint
+is raised, when the right endpoint is raised, or when any of the lower
+bounds w_{t} is raised, provided the two sequence sets being compared are
+nonempty.
+Proof.
+If q=p+1 , there are no interior coordinates and the claim is immediate.
+Assume q-p\geq 2 , discard the two fixed endpoint coordinates, and regard
+each law as a uniform law on its interior vector
+(k_{p+1},\ldots,k_{q-1}) . These interior vectors form a finite
+distributive lattice under coordinatewise minimum and maximum. Its uniform
+law is therefore positively associated by the FKG inequality
+[ FKG71 , Proposition 1] .
+If u\leq u^{\prime} , then, after this identification of the interior coordinates,
+the vectors allowed with left endpoint u^{\prime} are exactly those allowed with
+left endpoint u that satisfy k_{p+1}\geq u^{\prime} . Similarly, raising one or
+more lower bounds restricts the original interior vectors by an increasing
+event. Positive association shows that conditioning on either event cannot
+decrease the expectation of an increasing function.
+Finally, if v\leq v^{\prime} , the vectors allowed with right endpoint v are
+exactly those allowed with right endpoint v^{\prime} that satisfy
+k_{q-1}\leq v . This event is decreasing. Its complement is increasing,
+so FKG implies that conditioning on it cannot increase the expectation of
+an increasing function. Therefore raising the right endpoint from v to
+v^{\prime} cannot decrease that expectation.
+∎
+A.3 Proof of the proposition
+Proof of Proposition   5.12 .
+We first note that
+\varphi^{\prime}(x)=\frac{1}{r}\frac{\varphi(x)}{x},\qquad|\varphi^{\prime\prime}(x)|=\left(1-\frac{1}{r}\right)\frac{\varphi^{\prime}(x)}{x}.
+(59)
+Fix an integer i with 1\leq i\leq N and
+2/r<\varphi^{\prime}(i)<8r . By
+( 25 ),
+G_{i}\geq 1+\mathbb{E}[K_{i}-\ell_{i}],
+because the other term in that identity is nonnegative. We prove the
+uniform estimate
+\mathbb{E}[K_{i}-\ell_{i}]\geq\gamma_{r}\sqrt{2R}-4,\qquad R=\lfloor N^{1/3}\rfloor,
+(60)
+where \gamma_{r}>0 depends only on r .
+The middle-regime inequalities place i away from both endpoints. More
+precisely, for fixed r and all sufficiently large N ,
+a_{r}N\leq i\leq b_{r}N,\qquad 0<a_{r}<b_{r}<1,
+(61)
+for constants a_{r},b_{r} depending only on r . Set
+i_{-}=i-R,\qquad i_{+}=i+R,\qquad m=i_{+}-i_{-}=2R,\qquad V=\ell_{i_{+}}-\ell_{i_{-}}.
+In particular, 1\leq i_{-}<i<i_{+}\leq N for all sufficiently large N .
+Define the affine function joining the two wall points by
+\bar{\ell}_{t}=\ell_{i_{-}}+\frac{t-i_{-}}{m}(\ell_{i_{+}}-\ell_{i_{-}}),\qquad i_{-}\leq t\leq i_{+}.
+Equation ( 59 ) and
+( 61 ) give
+\sup_{i_{-}\leq t\leq i_{+}}|\varphi^{\prime\prime}(t)|=O_{r}(N^{-1}).
+(62)
+For a twice differentiable function on an interval of length m , the
+deviation from its affine interpolation is at most
+m^{2}\sup|\varphi^{\prime\prime}|/8 . Hence that deviation for \varphi on
+[i_{-},i_{+}] is O_{r}(R^{2}/N)=o(1) . Allowing for the floor in
+\ell_{t}=\lfloor\varphi(t)\rfloor , we obtain, for every integer t in
+this interval,
+\bar{\ell}_{t}-2\leq\ell_{t}\leq\bar{\ell}_{t}+2\qquad(i_{-}\leq t\leq i_{+},\ t\in\mathbb{Z}).
+(63)
+The derivative varies by o(1) on this interval as N\to\infty with
+r fixed. The middle-regime bounds and the inequalities
+|\ell_{t}-\varphi(t)|<1 at t=i_{-},i_{+} therefore imply, uniformly over
+all middle indices,
+\frac{V}{m}\in\left[\frac{1}{2r},10r\right]\subset(0,\infty).
+(64)
+Condition on K_{i_{-}}=u and K_{i_{+}}=v . Given these endpoint values,
+the coordinates (K_{t})_{i_{-}<t<i_{+}} are uniform among all nondecreasing
+integer sequences satisfying
+K_{i_{-}}=u,\qquad K_{i_{+}}=v,\qquad K_{t}\geq\ell_{t}\quad(i_{-}<t<i_{+}).
+Indeed, once u and v are fixed, the numbers of possible height
+sequences before i_{-} and after i_{+} do not depend on the coordinates
+strictly between them.
+Admissibility gives u\geq\ell_{i_{-}} , v\geq\ell_{i_{+}} , and u\leq v .
+Apply Lemma   A.3 first to raise the right endpoint from
+\ell_{i_{+}} to v and then to raise the left endpoint from
+\ell_{i_{-}} to u . Neither operation can decrease the expected
+midpoint. Therefore
+\mathbb{E}[K_{i}\mid K_{i_{-}}=u,K_{i_{+}}=v]\geq\mathbb{E}_{\ell}[K_{i}],
+where \mathbb{E}_{\ell} is expectation for the uniform sequence with endpoints
+K_{i_{-}}=\ell_{i_{-}} , K_{i_{+}}=\ell_{i_{+}} and lower bounds
+(\ell_{t})_{t=i_{-}}^{i_{+}} . By ( 63 ), these lower bounds
+lie above the affine lower bounds \bar{\ell}_{t}-2 . Raising lower bounds
+cannot decrease the expected midpoint, again by
+Lemma   A.3 . Consequently,
+\mathbb{E}_{\ell}[K_{i}]\geq\mathbb{E}_{\mathrm{aff}}[K_{i}],
+where \mathbb{E}_{\mathrm{aff}} denotes expectation for the uniform sequence
+with the same endpoints and only the conditions
+K_{t}\geq\bar{\ell}_{t}-2 .
+Under this last law, define the increments
+D_{j}=K_{i_{-}+j}-K_{i_{-}+j-1},\qquad 1\leq j\leq m.
+They are nonnegative integers with sum V , and every such m -tuple
+satisfying the lower-bound condition has equal probability. Moreover,
+K_{i_{-}+t}=\ell_{i_{-}}+\sum_{j=1}^{t}D_{j},\qquad\bar{\ell}_{i_{-}+t}=\ell_{i_{-}}+\frac{tV}{m}.
+Thus the affine lower-bound condition is exactly
+S_{t}:=2+\sum_{j=1}^{t}\left(D_{j}-\frac{V}{m}\right)\geq 0\qquad(1\leq t\leq m).
+Apply Lemma   A.1 with
+\kappa=2 , a=1/(2r) , and b=10r . Equation
+( 64 ) verifies its hypothesis and gives
+\mathbb{E}_{\mathrm{aff}}[S_{R}]\geq\gamma_{r}\sqrt{m}=\gamma_{r}\sqrt{2R}.
+At the midpoint i_{-}+R=i ,
+S_{R}=2+K_{i}-\bar{\ell}_{i}.
+Using \bar{\ell}_{i}-\ell_{i}\geq-2 from ( 63 ), we conclude,
+for every possible pair (u,v) , that
+\mathbb{E}[K_{i}-\ell_{i}\mid K_{i_{-}}=u,K_{i_{+}}=v]\geq\gamma_{r}\sqrt{2R}-4.
+Averaging over (u,v) proves ( 60 ). Since
+R\to\infty , the right-hand side is at least r for all sufficiently
+large N , depending on r . Returning to
+( 25 ) proves G_{i}\geq r .
+∎
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

@@ -1,0 +1,11 @@
+n 8
+shard 6/8
+posets 2674
+chains 0
+triples_tested 18902
+case_A_tested 847
+case_B_tested 565
+case_C_tested 13574
+case_D_tested 3916
+case_D_min_slack_2.5 0.006524758425 &GG@?EA?W??O?
+seconds 5.299531

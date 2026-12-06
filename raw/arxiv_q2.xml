@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/8HX1cLUjQzBGr6Ba/YVTNrd6gxw</id>
+  <title>arXiv Query: search_query=all:"balanced pair" AND all:poset&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:24:35Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22balanced+pair%22+AND+all:poset&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1706.04985v2</id>
+    <title>On the $1/3-2/3$ Conjecture</title>
+    <updated>2018-01-31T20:15:22Z</updated>
+    <link href="https://arxiv.org/abs/1706.04985v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.04985v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(P,\leq)$ be a finite poset (partially ordered set), where $P$ has cardinality $n$. Consider linear extensions of $P$ as permutations $x_1x_2\cdots x_n$ in one-line notation. For distinct elements $x,y\in P$, we define $\mathbb{P}(x\prec y)$ to be the proportion of linear extensions of $P$ in which $x$ comes before $y$. For $0\leq α\leq \frac{1}{2}$, we say $(x,y)$ is an $α$-balanced pair if $α\leq \mathbb{P}(x\prec y) \leq 1-α.$ The $1/3-2/3$ Conjecture states that every finite partially ordered set which is not a chain has a $1/3$-balanced pair. We make progress on this conjecture by showing that it holds for certain families of posets. These include lattices such as the Boolean, set partition, and subspace lattices; partial orders that arise from a Young diagram; and some partial orders of dimension $2$. We also consider various posets which satisfy the stronger condition of having a $1/2$-balanced pair. For example, this happens when the poset has an automorphism with a cycle of length $2$. Various questions for future research are posed.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-15T17:38:48Z</published>
+    <arxiv:comment>V2 is revised to reflect referee's comments, notation change in Prop 3.4, other typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Emily J. Olson</name>
+    </author>
+    <author>
+      <name>Bruce E. Sagan</name>
+    </author>
+  </entry>
+</feed>

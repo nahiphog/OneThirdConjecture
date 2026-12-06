@@ -1,0 +1,13 @@
+n 15
+shard 6/8
+parametrisations_total 17678834
+evaluated 2209853
+chains 2040
+below_one_third 0
+at_one_third 16821
+at_one_third_not_S_T_sum 0
+nonsum_evaluated 167670
+min_delta 1/3 16821 p=1 q=14 l=7 u=10
+least_above_one_third 37/106 38 p=5 q=10 l=1,1,1,3,3 u=3,4,5,6,7
+min_nonsum 497/1403 1 p=7 q=8 l=0,1,2,2,4,5,5 u=4,4,5,7,7,8,9
+seconds 33.480967

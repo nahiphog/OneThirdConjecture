@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/sDuD1Uf6xfR9YQLwaxofLvwyOGM</id>
+  <title>arXiv Query: search_query=all:"antimatroid" AND all:"balanced"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:25:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22antimatroid%22+AND+all:%22balanced%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1302.5967v1</id>
+    <title>Antimatroids and Balanced Pairs</title>
+    <updated>2013-02-24T23:18:23Z</updated>
+    <link href="https://arxiv.org/abs/1302.5967v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1302.5967v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize the 1/3-2/3 conjecture from partially ordered sets to antimatroids: we conjecture that any antimatroid has a pair of elements x,y such that x has probability between 1/3 and 2/3 of appearing earlier than y in a uniformly random basic word of the antimatroid. We prove the conjecture for antimatroids of convex dimension two (the antimatroid-theoretic analogue of partial orders of width two), for antimatroids of height two, for antimatroids with an independent element, and for the perfect elimination antimatroids and node search antimatroids of several classes of graphs. A computer search shows that the conjecture is true for all antimatroids with at most six elements.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-02-24T23:18:23Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Order 31(1):81-99, 2014</arxiv:journal_ref>
+    <author>
+      <name>David Eppstein</name>
+    </author>
+    <arxiv:doi>10.1007/s11083-013-9289-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11083-013-9289-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.05617v1</id>
+    <title>Prime factorisation of stable-matching instances: uniqueness, simultaneous products, and an exact census</title>
+    <updated>2026-10-04T23:27:59Z</updated>
+    <link href="https://arxiv.org/abs/2610.05617v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.05617v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Every balanced instance of the stable marriage problem with strict complete preferences has a unique finest partition into prime blocks, and that single partition simultaneously factors three different structures: the reachable execution digraph as a Cartesian product, the proposal-prefix antimatroid as a direct sum, and the stable-matching lattice as a direct product. The converse fails, and fails at every size from two on: two explicit families share the identical Boolean-cube execution while one is maximally decomposable with a single stable matching and the other is prime with n. Uniqueness yields an exact census, a recursion counting the prime instances at every size, under which exactly 88,478,208 of the 110,075,314,176 profiles with four agents on each side are decomposable and the decomposable fraction is asymptotically n! / n^(2n). The blocks are characterised as the square components of the mutual-rank filtration, so the partition is computable in polynomial time and the factorisation is a tool rather than only a fact.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-04T23:27:59Z</published>
+    <arxiv:comment>29 pages, 1 figure. Ancillary files: an independent verification script that reproduces every exhaustive and exact count in the paper, and a cross-check of the two implementations</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Yoshiteru Ishida</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,14 @@
+n 16
+width_cap 3
+mode cpc1
+seed 5
+steps 20000
+restarts 10
+evaluations 120
+restarts_with_violation 10
+violation width=3 triple=(15,10,11) covers: 0<3 1<4 2<5 2<6 3<6 4<7 5<8 1<9 6<9 7<10 3<11 8<11 9<12 9<13 10<13 11<14 12<15 | CPC1 a=1 b=3 c=3 d=4
+best_ln_ratio 1000000000.000000000
+best_ratio inf
+best_poset width=3 triple=(5,7,6) covers: 0<3 1<4 3<4 2<5 3<6 2<7 4<7 1<8 5<8 6<9 7<10 8<11 9<12 10<13 11<14 12<15
+restart_bests VIOLATION VIOLATION VIOLATION VIOLATION VIOLATION VIOLATION VIOLATION VIOLATION VIOLATION VIOLATION
+seconds 0.2

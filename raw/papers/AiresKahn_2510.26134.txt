@@ -1,0 +1,826 @@
+﻿
+Variance vs. range for linear extensions, and balancing extensions in posets of bounded width.
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract.
+1 Introduction
+2 Variance and Balance
+3 Incomparable Pairs and Average Variance
+4 Variance in Width-2 Posets
+5 Proof of Theorem
+References
+License: CC BY 4.0
+arXiv:2510.26134v1 [math.CO] 30 Oct 2025
+Variance vs. range for linear extensions, and
+balancing extensions in posets of bounded width.
+Max Aires, Jeff Kahn
+Abstract.
+An old conjecture of Kahn and Saks says, roughly, that any poset P of
+large enough width contains elements x,y which are “balanced” in the sense that
+the probability that x precedes y in a uniformly random linear extension of P
+is close to 1/2 .
+We show this implies the seemingly stronger statement that the same conclusion
+holds if, instead of large width, we assume only that, for some x , the number, \pi(x) , of
+elements of P incomparable to x is large.
+The implication follows from our two main results:
+first, that if \pi(P):=\max\pi(x) is large then P has large variance, i.e. there is a y whose position in a uniform extension of P has large variance;
+and second, that the conclusion of the Kahn-Saks Conjecture holds for P
+with large variance and bounded width.
+These two assertions also yield an easy proof of a (not easy) result of Chan, Pak and Panova
+on “sorting probabilities” for Young diagrams, together with its natural generalization to higher dimensions.
+1. Introduction
+Our main results are Theorems  1.3 and 1.5 , and their
+consequences, Theorems  1.6 and 1.7 .
+Before turning to these we fill in some of what led to them,
+referring to the companion paper [ 2 ]
+for a more thorough account of this background.
+Some basics are recalled at the end of this section.
+Following a standard abuse we identify a partially ordered set (poset) P with its ground set.
+A linear extension of an n -element P
+may then be viewed as either
+a linear ordering of the elements of P
+respecting the poset relations, or as
+an order-preserving bijection from P to [n]:=\{1,\ldots,n\} .
+We use E(P) for the set of linear extensions of P ,
+and \prec or f
+for a uniform member of E(P) ,
+according to whether we are thinking of an ordering or a bijection.
+Of central interest here are the “balancing constants,”
+\delta_{xy}:=\min\{\mathbb{P}(x\prec y),\mathbb{P}(y\prec x)\} ,
+\delta_{x}:=\max_{y\neq x}\delta_{xy} ,
+and
+\delta(P):=\max\delta_{xy} (the max over distinct x,y\in P ).
+The primary motivation for [ 2 ] was a pair of old
+“balancing” problems for linear extensions,
+beginning with the following “1/3-2/3 Conjecture."
+Conjecture 1.1 .
+If the finite poset P is not a chain then
+\delta(P)\geq 1/3.
+This was proposed by Kislitsyn [ 15 ]
+and again by Fredman (circa 1975) and Linial [ 18 ] ,
+all motivated by questions about sorting.
+From the algorithmic standpoint what’s wanted is existence of
+some universal \delta>0
+such that \delta(P)\geq\delta whenever P is not a chain.
+The first such bound, with \delta=3/11 , was given in
+[ 13 ] ,
+and the current best value
+is (5-\sqrt{5})/10 , due to
+Brightwell, Felsner and Trotter [ 3 ] .
+(See also [ 18 ] , [ 14 ] and [ 12 ] .)
+While Conjecture  1.1 is tight,
+it seems likely that one can usually do better, as, for example,
+in the following natural guess from [ 13 ] ,
+now usually called the Kahn-Saks Conjecture .
+Recall that the width , w(P) , is the size of a largest antichain in P .
+Conjecture 1.2 .
+If w(P)\rightarrow\infty , then
+(1)
+\delta(P)\rightarrow 1/2.
+Here and throughout, assertions like the one in Conjecture  1.2 have
+the natural meanings, e.g. in the present case, that for any positive \varepsilon ,
+there is a w_{\varepsilon} such that \delta(P)>1/2-\varepsilon if w(P)>w_{\varepsilon} .
+Prior to [ 2 ]
+(which we will not review here),
+the best general result on Conjecture  1.2
+was that of Komlós [ 16 ] , who showed that ( 1 ) holds if
+\min(P)=\Omega(n) .
+This was based on a lovely probabilistic result that is again crucial for the parts of
+[ 2 ] involving Conjecture  1.2 .
+See also e.g. [ 17 ] , [ 6 ]
+for special cases;
+Friedman [ 9 ] (another antecedent of [ 2 ] ) for conditions implying
+\delta(P)>1/e-o(1) ; and
+[ 5 ] for a good recent account of this area.
+Much of [ 2 ] is concerned with understanding relations between a few
+parameters associated with a poset P , of which, in addition to the width, we here need only:
+the standard deviation,
+\sigma(P)=\max_{x\in P}\sigma(x),
+where \sigma(x) is the standard deviation of f(x) (recall f
+is uniform from E(P) if we think of bijections),
+and the range ,
+\pi(P)=\max_{x\in P}\pi(x),
+where \pi(x)=|\Pi(x)| , with \Pi(x)=\{y:y\not\sim x\} .
+As in [ 2 ] , we use \gamma\leadsto\vartheta , for poset parameters \gamma , \vartheta ,
+to mean that \vartheta tends to infinity if \gamma does.
+For the parameters above, w\leadsto\pi and \sigma\leadsto\pi are trivial, as are the more
+concrete w(P)\leq\pi(P)+1 and
+(2)
+\pi(x)=\Omega(\sigma(x)).
+On the other hand, w\leadsto\sigma , in the stronger form
+(3)
+\sigma(P)=\Omega(w(P)),
+follows from a key result of [ 2 ] .
+(What’s shown in [ 2 ] is that for another parameter, “win,”
+any antichain A satisfies \sum_{x\in A}{\rm win}(x)=\Omega(|A|^{2}) ;
+which, since \sigma(x)=\Omega({\rm win}(x)) is easy, implies a quantified and
+“ local ” version of ( 3 ):
+any antichain A contains x with \sigma(x)=\Omega(|A|) .)
+Neither w\leadsto\sigma nor ( 2 ) is reversible;
+e.g. we can
+have w(P)=2 and \sigma(P)=\Omega(n)
+(let P be a chain plus an isolated point), or \pi(x)=\Omega(n) while both
+w and \sigma(x) are O(1)
+(as for the disjoint union of two chains of equal size with x minimal in one of them).
+The main result of the present work says that
+a (qualitative) global converse of ( 2 ) does hold:
+Theorem 1.3 .
+\,\,\pi\leadsto\sigma .
+One motivating idea for [ 2 ] was that each of the
+the parameters discussed there could
+replace width in Conjecture  1.2 , in
+the sense that ( 1 ) should hold if any one of them tends to infinity.
+The strongest of these possibilities
+is an old conjecture of the second author:
+Conjecture 1.4 .
+If ~\pi(P)\rightarrow\infty then ( 1 ) holds.
+Since w\leadsto\sigma\leadsto\pi ,
+Conjecture  1.4 implies the same statement with \sigma in place of \pi , which in turn implies
+Conjecture  1.2 ; similarly Conjecture  1.4 implies the other
+possibilities from [ 2 ] alluded to above.
+Theorem  1.3 and
+Conjecture  1.4 were shown
+in [ 1 ]
+for P of width 2, and we will show the former here for any fixed width
+(see Theorem  1.6 ).
+The present argument is different from, and considerably
+easier than, that of [ 1 ] , though still not very easy.
+The main points are Theorem  1.3 (this is the hard part) and
+the next statement, which is our second main result.
+Theorem 1.5 .
+For fixed w , P of width at most w , and x\in P ,
+\delta_{x}\rightarrow 1/2 as \sigma(x)\rightarrow\infty .
+In particular, ( 1 ) holds if \sigma(P)\rightarrow\infty .
+In view of Theorem  1.3 this gives the above-mentioned
+bounded width version of Conjecture  1.4 .
+Theorem 1.6 .
+For fixed w and P of width at most w ,
+if \pi(P)\rightarrow\infty then ( 1 ) holds.
+Theorems  1.3 and 1.5 also yield
+the surprising fact
+that Conjecture  1.2 is equivalent to the
+seemingly less plausible (since its hypothesis is so weak) Conjecture  1.4 :
+Theorem 1.7 .
+Conjecture  1.2 implies Conjecture  1.4 .
+To see this, just note that Conjecture  1.2 implies its “ \sigma version”
+(which according to Theorem  1.3 implies Conjecture  1.4 ),
+since Theorem  1.5 reduces proving the \sigma version to
+proving it for large width.
+(Precisely: for any \varepsilon>0 , Conjecture  1.2 gives \delta(P)>1/2-\varepsilon if
+w(P)>w_{\varepsilon} , and Theorem  1.5 gives the same conclusion for P with w(P)\leq w_{\varepsilon}
+and \sigma(P) sufficiently large.)
+Finally, we have the following consequence of Theorem  1.6 ,
+which greatly extends the motivating result of [ 6 ] .
+(We use \mathbb{N} for the set of positive integers, endowed with the product order.
+An ideal
+of P is I\subseteq P satisfying x<y\in I\Rightarrow x\in I , and Q\subseteq P is convex
+if [\mbox{$x,z\in Q$ and $x<y<Z$}] \Rightarrow y\in Q .)
+Theorem 1.8 .
+For fixed d and w , and P ranging over convex subsets
+of \mathbb{N}^{d} with w(P)\in\{2,\ldots,w\} ,
+\delta(P)\rightarrow 1/2 as |P|\rightarrow\infty .
+For d=2 , an ideal of \mathbb{N}^{d} is a Young diagram
+and a convex P\subseteq\mathbb{N}^{d} is a skew Young diagram ;
+for these cases
+Theorem  1.8 was shown by Chan, Pak and Panova  [ 6 ] .
+(Strictly speaking, they assume a bound on the number of rows of the diagram, which is
+a little stronger than bounded width.)
+That Theorem  1.6 implies Theorem  1.8 follows from the next observation.
+Theorem 1.9 .
+For all d>0 :
+(a)
+any convex P\subseteq\mathbb{N}^{d} that is not a chain has
+\pi(P)\geq|P|/2-1.
+(b)
+any ideal P of \mathbb{N}^{d}
+not contained in a coordinate hyperplane has
+\pi(P)>(1-1/d)|P|+O_{d}(1).
+(We just need \pi(P)=\Omega(|P|) but think it worth recording the more precise bounds.)
+Outline:
+Section  2 recalls fundamental results of Shepp and Stanley, and proves
+Theorem  1.5 ;
+Section  3 reduces Theorem  1.3 to a special case (Theorem  3.1 ),
+the proof of which, given in Section  4 , was the most demanding
+part of the present work; and the brief Section  5 proves Theorem  1.9 .
+Usage
+As above we use “ < ” for order in P and “ \prec ”
+for order in a uniform extension,
+in each case adding a dot for cover relations (e.g. x<\hskip-5.05942pt\cdot~y
+means x\leq w\leq y \Rightarrow w\in\{x,y\} ).
+As usual X<Y means x<y \forall(x,y)\in X\times Y .
+Elements x,y of P are comparable , denoted x\sim y , if
+x<y or x>y .
+For Y contained in (the ground set of) P , the subposet P[Y]
+is the poset with ground set Y and order inherited from P .
+We use P=X\sqcup Y to mean the set P
+is the disjoint union of X and Y , and P=X+Y if, in addition, X\not\sim Y .
+A chain is a linearly ordered set and
+an antichain is a set with no relations x<y .
+As above, the width , w(P) , is the maximum size of an antichain.
+The sets of maximal and minimal elements of X\subseteq P are denoted \max(X) and \min(X) .
+An ( order ) ideal (nowadays also called a downset ) of P is I\subseteq P satisfying
+x<y\in I\Rightarrow x\in I , and filter ( upset ) is defined similarly.
+As above, E(P) is the set of linear extensions (we will sometimes say simply extensions )
+of P . We use either \prec
+or f for a uniform member of E(P) (depending on viewpoint),
+and \mathbb{P} and \mathbb{E} for
+the associated probabilities and expectations. (We will also, as necessary,
+use \mathbb{P}_{Q} and \mathbb{E}_{Q} with Q an auxiliary poset.)
+As usual [n]=\{1,\ldots,n\} and events are designated with \{\cdots\} .
+We use standard asymptotic notation ( O(\cdot) , \Omega(\cdot) and so on),
+and usually
+pretend large numbers are integers, rather than clutter the discussion with
+irrelevant floor and ceiling symbols.
+2. Variance and Balance
+Before turning to Theorem  1.5 , we recall a pair of basic results, the first of which is Shepp’s
+“XYZ Inequality” [ 20 ] :
+Theorem 2.1 .
+For x\in P and Y\subseteq P-x ,
+\mathbb{P}(x\succ Y)\geq\prod_{y\in Y}\mathbb{P}(x\succ y).
+(The statement in [ 20 ] is for |Y|=2 , but implies Theorem  2.1
+via a straightforward induction.)
+The next result, due to Stanley [ 21 ] ,
+is used here and again in the proof of Theorem  1.3 (see Section  4 ).
+Theorem 2.2 .
+For any P and x, the sequence \mathbb{P}(f(x)=k) is log-concave.
+(That is, \mathbb{P}(f(x)=k)^{2}\geq\mathbb{P}(f(x)=k-1)\mathbb{P}(f(x)=k+1) for all k .)
+We use this with
+the following standard observation
+(for which we unfortunately don’t know a reference).
+Proposition 2.3 .
+Any
+integer-valued random variable f with
+a log-concave distribution has
+{\rm Var}(f)=O((\max_{k}\mathbb{P}(f(x)=k))^{-2}).
+With
+q(x):=\max_{k}\mathbb{P}(f(x)=k) , we have the following important consequence.
+Corollary 2.4 .
+For any P and x , \sigma(x)=\Theta(1/q(x)) .
+Proof.
+That \sigma(x)=\Omega(1/q(x)) is obvious (even without log-concavity), and \sigma(x)=O(1/q(x))
+is given by Theorem  2.2 and Proposition  2.3 .
+∎
+In view of Corollary  2.4 we may rewrite Theorem  1.5 as
+Theorem 2.5 .
+For fixed w , P of width at most w , and x\in P ,
+\delta_{x}\rightarrow 1/2 as q(x)\rightarrow 0 .
+Remark.
+When w(P)=2 , Theorem  2.5 is easy:
+Let a=|\{y:y\leq x\}| and \Pi(x)=\{y_{1}<y_{2}<\cdots<y_{r}\} .
+Since each of \mathbb{P}(x\prec y_{1}) ( =\mathbb{P}(f(x)=a) and \mathbb{P}(x\succ y_{r}) ( =\mathbb{P}(f(x)=a+r) )
+is at most q(x) , we have
+k:=\max\{i:\mathbb{P}(x\succ y_{i})>1/2\}\in[r-1],
+and
+1/2<\mathbb{P}(x\succ y_{k})=\mathbb{P}(x\succ y_{k+1})+\mathbb{P}(f(x)=a+k)\leq 1/2+q(x).
+For general (fixed) w , the main point for the proof of Theorem  2.5
+is the following statement, which we think is interesting in its own right.
+Theorem 2.6 .
+Suppose P is the disjoint union of \{x\} , D and U , with D an ideal and U a filter;
+that A:=\max(C) and B:=\min(U) satisfy |A|,|B|\leq w ; and that
+(4)
+\mathbb{P}(a\prec x\prec b)\geq\varepsilon\, for all \,a\in A and b\in B .
+Then \mathbb{P}(A\prec x\prec B)\geq\varepsilon^{w^{2}} .
+For Theorem  2.5 (or 1.5 ), notice that the assumptions of
+Theorem  2.6 hold if w(P)\leq w and \delta_{x}\leq 1/2-\varepsilon
+(with D=\{y:\mathbb{P}(x\succ y)\geq 1/2+\varepsilon\} , U=\{y:\mathbb{P}(x\prec y)\geq 1/2+\varepsilon\} , and
+2\varepsilon in place of \varepsilon in ( 4 )).
+Thus \mathbb{P}(f(x)=|A|+1)\geq(2\varepsilon)^{w^{2}} , which is \Omega(1) if w and \varepsilon>0 are fixed.
+(So if w(P)=O(1) and q(x)=o(1) , then \varepsilon must be o(1) .)
+Proof of Theorem  2.6 .
+According to ( 4 )
+(with a and b always in A and B respectively),
+\mathbb{P}(x\prec b|a\prec x)\geq\varepsilon/\mathbb{P}(a\prec x)\,\,\,\forall a,b,
+and Theorem  2.1 gives, for any a ,
+\mathbb{P}(x\prec B|a\prec x)\geq\left[\varepsilon/\mathbb{P}(a\prec x)\right]^{|B|}\geq\left[\varepsilon/\mathbb{P}(a\prec x)\right]^{w},
+whence \mathbb{P}(a\prec x\prec B)\geq\varepsilon^{w} .
+So
+\mathbb{P}(a\prec x|x\prec B)\geq\varepsilon^{w}/\mathbb{P}(x\prec B) , and a second application of
+Theorem  2.1 gives
+\mathbb{P}(A\prec x|x\prec B)\geq\left[\varepsilon^{w}/\mathbb{P}(x\prec B)\right]^{w} and
+\mathbb{P}(A\prec x\prec B)\geq\varepsilon^{w^{2}} .
+∎
+3. Incomparable Pairs and Average Variance
+We now turn to Theorem  1.3 . Since the theorem is not true “locally”
+(that is, \pi(x) large doesn’t imply \sigma(x) large; see the paragraph preceding the
+statement of the theorem),
+a basic difficulty is understanding where,
+given only that some \pi(x) is large,
+one should look to find elements of P with
+large \sigma .
+For disjoint A,B\subseteq P , call the pair (A,B) incomparable if a\nsim b for all
+(a,b)\in A\times B ,
+and call an incomparable (A,B)
+\mu -near maximum —or a \mu -pair —if |A||B|\geq\mu|C||D| for
+every incomparable (C,D) .
+Theorem  1.3 follows from the next assertion.
+Theorem 3.1 .
+For all \mu>0 and L there is a K such that
+if (A,B) is a maximal
+\mu -pair with |B|\geq\max\{\mu|A|,K\} , then
+(5)
+\sum_{x\in A}\sigma^{2}(x)\geq L|A|.
+Thus the conditions on (A,B) imply that even the average variance
+of elements of A is large.
+In the situation of Theorem  1.3 , we may
+of course take \mu=1 : choose (A,B) incomparable with
+|A||B| maximum (so |A||B|\geq 1\cdot\pi(P)=\omega(1) ) and |B|\geq|A| .
+In the rest of our discussion we will usually be working
+with P satisfying
+(6)
+P=X\sqcup Y with X=\{x_{1}<\cdots<x_{m}\} and
+Y=\{y_{1}<\cdots<y_{n}\} .
+We call such a P unidirectional if it has no relations x_{i}>y_{j} .
+We next derive Theorem 3.1 from the following variant, which is proved in
+the Section  4 .
+Theorem 3.2 .
+For all \mu>0 and L there is a K such that if
+P is as in ( 6 ) and unidirectional,
+and (A,B) is a \mu -pair with A\subseteq X , B\subseteq Y
+and |B|\geq\max\{\mu|A|,K\} , then
+\sum_{x\in A}\sigma^{2}(x)\geq L|A|.
+Proof of Theorem  3.1 assuming Theorem  3.2 .
+Let K be as in Theorem  3.2 with
+2L in place of L and \mu/4 in place of \mu ,
+and let A , B be as in Theorem  3.1 .
+Set
+C=\{x\in P\setminus(A\cup B):x<z\text{ for some }z\in A\cup B\}
+and
+D=P\setminus(A\cup B\cup C),
+and notice that
+(7)
+if u<v and u,v are in different members of \{A,B,C,D\} , then u\in C or v\in D .
+Proof.
+We cannot have u\in D since this would forbid u<v\in A\cup B\cup C .
+If u\in A then v\not\in B (since
+(A,B) is incomparable); and if v\in C , say v<w\in A\cup B ,
+then w\in A (since w\sim u\in A ) and v\not\sim B (or one of u,w
+is related to B ); so (A\cup\{v\},B) is incomparable, contradicting maximality of (A,B) .
+Of course the same discussion holds with B in place of A , so u\not\in C implies
+v\in D as desired. ∎
+We next observe that it is enough to show ( 5 ) when A,B,C,D are chains,
+since (i) (A,B) is a \mu -pair in any Q obtained by adding relations to P without
+adding any relations between A and B , and (ii) with \varsigma encoding the restrictions of \prec
+to A,B,C and D ,
+(\sigma^{2}(x)=)\,\,\,{\rm Var}(f(x))=\mathbb{E}[{\rm Var}(f(x)|\varsigma)]+{\rm Var}(\mathbb{E}[f(x)|\varsigma])\geq\mathbb{E}[{\rm Var}(f(x)|\varsigma)].
+Let a and b be the centers of A and B ,
+and assume for simplicity that |A| and |B| are odd.
+Since the statement in Theorem  3.1 doesn’t change if we replace P by its
+“dual” (obtained by reversing the order relations of P ), we may assume
+that \mathbb{P}(a\succ b)\geq 1/2 ; so with A^{\prime}=\{x\in A:x\geq a\} and
+B^{\prime}=\{y\in B:y\leq b\} , we have \mathbb{P}(A^{\prime}\succ B^{\prime})\geq 1/2 .
+Let Q be the (random) poset obtained by specifying the restrictions of \prec to
+C\cup A and B\cup D (and closing transitively),
+and let \mathcal{R} be the event that a\not\sim b in Q .
+Then C\cup A and B\cup D
+are chains of the width 2 poset Q , and there are no relations x>y with
+x\in C\cup A and y\in B\cup D (since ( 7 ) says this is true in P ).
+In particular, \mathbb{P}(\mathcal{R})\geq\mathbb{P}(a\succ b)\geq 1/2 .
+But if \mathcal{R} holds, then (A^{\prime},B^{\prime}) is incomparable in Q , and thus a (\mu/4) -pair (since
+|A|^{\prime}|B^{\prime}|\geq|A||B|/4 ) with |B^{\prime}|\geq\mu|A^{\prime}| ;
+so Theorem 3.2 , with our choice of K , gives
+\sum_{x\in A}{\rm Var}(f(x))\geq\mathbb{P}(\mathcal{R})\sum_{x\in A^{\prime}}{\rm Var}(f(x)\mid\mathcal{R})\geq 2L|A^{\prime}|=L|A|.
+∎
+4. Variance in Width-2 Posets
+It remains to prove Theorem 3.2 , which we will do here
+following a little more preparation.
+The main tools underlying our argument are Stanley’s Theorem  2.2
+(used via Corollary  2.4 ) and the
+following classic result of Graham, Yao and Yao [ 10 ] .
+Theorem 4.1 .
+For P as in ( 6 ), x\in X , y\in Y , I\subseteq X\times Y ,
+and \mathcal{R}=\{x^{\prime}\prec y^{\prime}\,\,\forall(x^{\prime},y^{\prime})\in I\} ,
+\mathbb{P}(x\prec y\mid\mathcal{R})\,\geq\,\mathbb{P}(x\prec y).
+Remark.
+The original proof of Theorem  4.1
+(and its precursor in [ 8 ] )
+viewed linear extensions of P as in ( 6 ) as walks on the lattice of ideals of P ,
+members of which may be identified
+with elements of \{0,\ldots,m\}\times\{0,\ldots,n\} ;
+so
+(i,j) corresponds to the ideal generated by \{x_{i},y_{j}\} ,
+and walks go from (0,0) to (m,n)
+via increments (1,0) and (0,1) , where (e.g.) a step
+(i,\cdot)\rightarrow(i+1,\cdot) corresponds to
+adding x_{i+1} to an extension that we are specifying by adding elements of P one at a time.
+The same viewpoint is taken
+by Chan, Pak, and Panova [ 7 ] in their proof of the Cross Product Conjecture
+for width 2 posets,
+and in the proofs of Theorem  1.3 and
+Conjecture  1.4 for width 2 in [ 1 ] ,
+and was helpful in discovering the present argument.
+We will not use this formulation—or attempt translations—here, but a reader may (or may not)
+find the perspective helpful in visualizing what’s happening below.
+For the rest of our discussion P is as in ( 6 )
+(but need not satisfy the conditions of Theorem  3.2
+until we come to the theorem’s proof at the end of the section.)
+With x ’s and y ’s always taken to lie in X and Y respectively, we define r.v.s
+(8)
+g(x)=|\{y:y\prec x\}|.
+(So g(x_{i})=f(x_{i})-i .)
+We will find one small use for an important geometric result of Grünbaum  [ 11 ] ,
+which in the present setting implies that (for any x )
+(9)
+each of \mathbb{P}(g(x)\geq\mathbb{E}g(x)) , \mathbb{P}(g(x)\leq\mathbb{E}g(x)) is at least 1/e .
+(More generally, \mathbb{P}(f(x)\geq h(x))>1/e for any P and x ; see
+[ 14 , 12 , 9 , 2 ] for more substantial uses of
+Grünbaum’s theorem and variants.)
+The case P=X+Y
+will be important here,
+and for this we will need the easily checked
+(10)
+|E(P)|=\binom{{m+n}}{{m}}
+and
+(11)
+\mathbb{E}g(x_{i})=i\cdot n/(m+1).
+From this point we assume P is (as in ( 6 ) and) unidirectional,
+and use i and j
+for indices from [m] and [n] respectively.
+We will mainly be interested in the events
+\Psi_{i,j}=\{y_{j}\prec x_{i}\prec y_{j+1}\},
+and will also make use of
+\Phi_{j,i}=\{x_{i}\prec y_{j}\prec x_{i+1}\}
+(with \Psi_{i,0}:=\{x_{i}\prec y_{1}\} and \Phi_{j,m}:=\{y_{j}\succ x_{m}\} ).
+The effect of conditioning on such events—which we will do repeatedly—is easily understood:
+Observation 4.2 .
+For i,j\in[m]\times[n] ,
+Q=P[\{x_{1},\ldots,x_{i-1}\}\cup\{y_{1},\ldots,y_{j}\}] ,
+and E any event involving only elements of Q ,
+\mathbb{P}(E\mid\Psi_{i,j})=\mathbb{P}_{Q}(E)
+(since the conditioning puts x_{i} above everything in Q and below everything else).
+Analogous statements apply to conditioning on \Psi_{i,j}\wedge\Psi_{k,\ell}
+or \Psi_{i,j}\wedge\Phi_{\ell,k} .
+Lemma 4.3 .
+(a) If i<\varepsilon j then \mathbb{P}(\Psi_{i,j})<\varepsilon .
+(b)
+If P=X+Y and m<\varepsilon n-1 , then \mathbb{P}(\Psi_{i,j})<\varepsilon
+for any i and j .
+Proof. (a) It is enough to show this conditioned on
+\{x_{i}\prec y_{j+1}\}\wedge\{y_{j}\prec x_{i+1}\} ,
+a prerequisite for \Psi_{i,j} .
+By Theorem  4.1 (and unidirectionality),
+the probability is then maximized
+when there are no other relations between X and Y ,
+in which case it is equal to
+\tbinom{i-1+j}{i-1}/\tbinom{i+j}{i}=i/(i+j)<\varepsilon.
+(b) For any i,j , either i<\varepsilon j or m-i+1<\varepsilon(n-j) ; so
+the assertion is given by (a) applied to either P
+or the dual poset P^{*} . (Note P^{*} is still unidirectional since P=X+Y .)
+∎
+Lemma 4.4 .
+For any \varepsilon>0 there is a K such that, if
+j,n-j>K and
+\frac{n-j}{m-i}<(1+\frac{1}{K})\frac{j}{i} , then
+\mathbb{P}(\Psi_{i,j})<\varepsilon.
+Proof.
+We may assume
+x_{i}<y_{j+1} (since this is a prerequisite for \Psi_{i,j} ) and then,
+by Theorem  4.1 , that there are no other relations between
+X and Y .
+The proof is then just a calculation to show (roughly) that for \ell<j with
+j-\ell small relative to j , \mathbb{P}(\Psi_{i,\ell}) is not much less than
+\mathbb{P}(\Psi_{i,j}) . This yields many \Psi_{i,\ell} ’s with
+probabilities not much less than \mathbb{P}(\Psi_{i,j}) , which gives the lemma.
+Concretely:
+For \ell\leq j , four applications of ( 10 ) give
+(12)
+\frac{\mathbb{P}(\Psi_{i,\ell-1})}{\mathbb{P}(\Psi_{i,\ell})}=\frac{\binom{{i+\ell-2}}{{\ell-1}}\binom{{m-i+n-\ell+1}}{{n-\ell+1}}}{\binom{{i+\ell-1}}{{\ell}}\binom{{m-i+n-\ell}}{{n-\ell}}}=\frac{1+(m-i)/(n-\ell+1)}{1+(i-1)/\ell}.
+Under our hypotheses (with a large enough K ),
+we may then choose B>e/\varepsilon so that for j\geq\ell>j-B , the r.h.s. of ( 12 )
+is at least 1-1/(B+1) ; so |\{\ell:\mathbb{P}(\Psi_{i,\ell})>\mathbb{P}(\Psi_{i,j})/e\}|\geq B ,
+and the lemma follows.
+∎
+Proof of Theorem  3.2 .
+We now assume P,A,B are as in Theorem  3.2 ,
+with \min(A)=\{x_{m-M+1}\} and \max(B)=\{y_{N}\} .
+Then the pair (\{x_{m-M+1},,\ldots,,x_{m}\},\{y_{1},,\ldots,,y_{N}\}) is incomparable
+(since P is unidirectional),
+so |A||B|\geq\mu MN , implying |A|\geq\mu M , |B|\geq\mu N , and
+N\geq|B|\geq\mu|A|\geq\mu^{2}M .
+Given L , choose \varepsilon so that q(x)\leq\varepsilon implies \sigma^{2}(x)\geq 2L
+(see Corollary  2.4 ).
+It is then enough to show—and the rest of our discussion will
+be devoted to this—that, for large enough K ,
+(13)
+|\{x\in A:q(x)\leq\varepsilon\}|\geq|A|/2.
+Proof of ( 13 ).
+Set (recall we pretend large numbers are integers)
+\ell=\max\{m-5M/\mu,0\}.
+(If \ell=0 we may add x_{0}<\{x_{1},y_{1}\} to P , without affecting
+probabilities of interest). Then
+(14)
+x_{\ell}<y_{N/4}.
+(If not, then
+(\{x_{\ell+1},,\ldots,,x_{m}\},\{y_{1},,\ldots,,y_{N/4}\}) is incomparable
+with (m-\ell)N/4=(5M/\mu)N/4>MN/\mu\geq|A||B|/\mu , a contradiction.)
+Suppose first that N\geq 20M/(\varepsilon\mu) .
+Here it will turn out that q(x)<\varepsilon for every
+x\in A ; thus we show, for any x_{i}\in A and j\in[n] ,
+(15)
+\mathbb{P}(\Psi_{i,j})<\varepsilon.
+If j\leq N/2 , then we claim that ( 15 ) is even true “locally”:
+(16)
+\mathbb{P}(\Psi_{i,j}\mid\Psi_{m-M,j^{\prime}}\wedge\Phi_{N,i^{\prime}})<\varepsilon\,\,\,\,\,\mbox{for all feasible $j^{\prime}\in[n]$ and $i^{\prime}\in[m]$}
+(where “feasible” means \Psi_{m-M,j^{\prime}}\wedge\Phi_{N,i^{\prime}}\neq\emptyset ,
+and if n-M=0 we may take \mathbb{P}(\Psi_{m-M,j^{\prime}})=1 ).
+Proof. We may assume j^{\prime}\leq j and i^{\prime}\geq i (or the probability is zero).
+The probability in ( 16 ) is then equal to \mathbb{P}_{Q}(\Psi_{i,j}) , where
+Q=\{x_{n-M+1}<\cdots<x_{i^{\prime}}\}+\{y_{j^{\prime}+1}<\cdots<y_{N-1}\}
+(cf. Observation  4.2 );
+and the chain sizes i^{\prime}-(n-M) and N-1-j^{\prime}
+are as in Lemma  4.3 (b), since N\geq 20M/(\varepsilon\mu) and j\leq N/2 .∎
+If instead j>N/2 , then ( 14 ) says it is enough to show that
+\mathbb{P}(\Psi_{i,j}|\Psi_{\ell,j^{\prime}})<\varepsilon for any j^{\prime}\leq N/4 ,
+which follows from
+Observation  4.2 and Lemma  4.3 (a)
+since
+i-\ell\leq 5M/\mu<\varepsilon N/4<\varepsilon(j-j^{\prime}).
+We turn to the more interesting case N<20M/(\varepsilon\mu) .
+This will involve constants D and C , which, along with the
+constants implicit in O(\cdot) and \Omega(\cdot) , are functions of \mu and \varepsilon .
+It will be clear below that we can choose D and C/D large
+enough to support what we do; roughly, we need
+D large enough for ( 17 ) and T>4DK , where
+T\approx\mu^{3}C is as in ( 20 ) and K is from
+Lemma  4.4 (see the proof of ( 20 )).
+We then assume M and N are much larger, as is true
+if |A| in ( 13 ) is large.
+Set
+I=\{i\in[m-M+1,m]:q(x_{i})>\varepsilon\}.
+We will show that |I|=O(1) , so
+( 13 ) holds for large enough A .
+For each i\in I there is a j=j(i)\in\{0,\ldots,n\}
+with \mathbb{P}(\Psi_{i,j})>\varepsilon ,
+whence,
+by Corollary  2.4 ,
+(17)
+\mathbb{P}(y_{j-D}\prec x_{i}\prec y_{j+D})>1-\varepsilon/4
+for large enough D .
+Let \{i_{1}<\cdots<i_{t}\}\subseteq I be maximal subject to i_{k+1}-i_{k}\geq C (for k\in[t-1] ),
+and set j(i_{k})=j_{k} .
+We will show that
+(18)
+t=O(1),
+whence |I|<2Ct=O(1) , as promised.
+For k\in[t-1] , let r_{k}=(j_{k+1}-j_{k})/(i_{k+1}-i_{k}) .
+For ( 18 ) it is enough to show:
+(19)
+r_{k}=\Omega(1)\,\,\,\forall k\in[t-1];
+(20)
+r_{k+1}>(1+D/T)r_{k}\,\,\,\forall k\in[t-2],
+with T equal to C times the lower bound in ( 19 ); and
+(21)
+r_{k}<3/\varepsilon\,\,\,\forall k\in[t-1];
+(Of course ( 19 ) follows from its truth for k=1 plus ( 20 ),
+but the proof of ( 20 ) uses ( 19 ).)
+We now use
+a\pm b to denote a quantity in (a-b,a+b) .
+Proof of ( 19 ). Here we work with g(x) (see ( 8 )),
+noting to begin that, for any k\in[t] ,
+j_{k}=\mathbb{E}g(x_{i_{k}})\pm D.
+(This follows from ( 17 ) (used with j=j_{k} ) and ( 9 ),
+which give (e.g.)
+\mathbb{P}(j_{k}+D>g(x_{k})>\mathbb{E}g(x_{k}))>1/e-\varepsilon/2>0.)
+It is thus enough to show that
+(22)
+\mathbb{E}[g(x_{i_{k+1}})-g(x_{i_{k}})]=\Omega(i_{k+1}-i_{k}),
+since, with \gamma the implied constant in ( 22 ), we then have
+( 19 ) if \gamma C is (slightly) large relative to D .
+(The \gamma produced below, roughly \mu^{3} , doesn’t involve \varepsilon ;
+but the stronger requirement—see the proof of ( 20 )—that T/D be larger
+than the K of Lemma  4.4 does.)
+Note :
+The argument below will twice use Observation  4.2 to pass from P
+with some conditioning to a related Q ; here we take g(x) to
+continue to count elements of Y\setminus Q that the conditioning
+puts below x .
+Proof of ( 22 ) .
+If j_{k+1}\geq N/2 , then,
+for any j<N/4 and j^{\prime}=j_{k+1}\pm D ,
+(23)
+\displaystyle\mathbb{E}[j^{\prime}-g(x_{i_{k}})\mid\Psi_{i_{k+1},j^{\prime}}\wedge\Psi_{\ell,j}]
+\displaystyle\geq
+\displaystyle j^{\prime}-j-(i_{k}-\ell)(j^{\prime}-j)/(i_{k+1}-\ell)
+(24)
+\displaystyle=
+\displaystyle(j^{\prime}-j)\cdot(i_{k+1}-i_{k})/(i_{k+1}-\ell)\,=\,\Omega(i_{k+1}-i_{k}).
+[ Because :
+With Q=\{x_{\ell+1}<\cdots<x_{i_{k+1}-1}\}+\{y_{j+1}<\cdots<y_{j^{\prime}}\} ,
+Observation  4.2 and Theorem  4.1 lower bound
+the l.h.s. of ( 23 ) by \mathbb{E}_{Q}[(j^{\prime}-j)-(g(x_{i_{k}})-j)] ,
+which by ( 11 ) is equal to the r.h.s.; and the
+l.h.s. of ( 24 ) is \Omega(i_{k+1}-i_{k}) because j^{\prime}-j>N/4-D , i_{k+1}-\ell<5M/\mu , and
+N>\mu^{2}M .]
+It follows that
+\mathbb{E}[g(x_{i_{k+1}})-g(x_{i_{k}})\mid g(x_{i_{k+1}})=j_{k+1}\pm D]=\Omega(i_{k+1}-i_{k})
+(since \mathbb{P}(\cup_{j<N/4}\Psi_{\ell,j})=1 ), and,
+in view of ( 17 ), that
+\mathbb{E}[g(x_{i_{k+1}})-g(x_{i_{k}})]\geq\mathbb{P}(g(x_{i_{k+1}})=j_{k+1}\pm D)\,\mathbb{E}[g(x_{i_{k+1}})-g(x_{i_{k}})\mid g(x_{i_{k+1}})=j_{k+1}\pm D]=\Omega(i_{k+1}-i_{k});
+so we have ( 22 )
+in this case.
+Now assume j_{k+1}\leq N/2 , so also j_{k}\leq N/2 (which is all we now use).
+Then for any j=j_{k}\pm D ,
+\mathbb{E}[g(x_{i_{k+1}})-j\mid\Psi_{i_{k},j}]\geq\mathbb{E}[g(x_{i_{k+1}})-j\mid\Psi_{i_{k},j}\wedge\Phi_{N,m}\}]
+(where, since \Phi_{N,m}=\{y_{N}\succ m\} , the inequality is given by Theorem  4.1 ).
+But by Observation  4.2 , the second expectation is the same as
+\mathbb{E}_{Q}[g(x_{i_{k+1}})-j] , where
+Q=P[\{x_{i_{k}+1},\ldots,x_{m}\}\cup\{y_{j+1},\ldots,y_{N-1}\}]=\{x_{i_{k}+1}<\cdots<x_{m}\}+\{y_{j+1}<\cdots<y_{N-1}\} , which expectation is,
+according to ( 11 ), equal to
+(i_{k+1}-i_{k})(N-j)/(m-i_{k}+1)=\Omega(i_{k+1}-i_{k});
+and combining with ( 17 ) gives ( 22 ).
+Proof of ( 20 ).
+If k violates ( 20 ),
+then for
+j=j_{k}\pm D and j^{\prime}=j_{k+2}\pm D ,
+(25)
+\displaystyle(j^{\prime}-j_{k+1})/(i_{k+2}-i_{k+1})
+\displaystyle<
+\displaystyle(1+D/T)(j_{k+2}-j_{k+1})/(i_{k+2}-i_{k+1})
+(26)
+\displaystyle<
+\displaystyle(1+D/T)^{2}(j_{k+1}-j_{k})/(i_{k+1}-i_{k})
+(27)
+\displaystyle<
+\displaystyle(1+D/T)^{2}(1-D/T)^{-1}(j_{k+1}-j)/(i_{k+1}-i_{k})
+(28)
+\displaystyle<
+\displaystyle(1+4D/T)(j_{k+1}-j)/(i_{k+1}-i_{k}).
+Here ( 25 ) and ( 27 ) are given by
+( 19 )
+(via
+j^{\prime}-j_{k+1}<j_{k+2}-j_{k+1}+D<(1+D/T)(j_{k+2}-j_{k+1})
+and
+j_{k+1}-j>j_{k+1}-j_{k}-D>(1-D/T)(j_{k+1}-j_{k}) );
+( 26 ) is the assumption that ( 20 ) fails; and ( 28 ) holds if T>5D .
+Now assuming T/D>4K ( K as in Lemma  4.4 ),
+Observation  4.2 and Lemma  4.4
+give
+\mathbb{P}(\Psi_{i_{k+1},j_{k+1}}\mid\Psi_{i_{1},j},\Psi_{i_{k+2},j^{\prime}})\leq\varepsilon/2
+for any
+j and j^{\prime} as above, and combining with ( 17 ) gives
+the contradiction
+\mathbb{P}(\Psi_{i_{k+1},j_{k+1}})<(1-\varepsilon/2)\varepsilon/2+\varepsilon/2<\varepsilon,
+proving ( 20 ).
+Proof of ( 21 ). If r_{k}\geq 3/\varepsilon , then for any j=j_{k}\pm D , we have
+i_{k+1}-i_{k}<(\varepsilon/2)(j_{k+1}-j) (using, say, j_{k+1}-j_{k}>i_{k+1}-i_{k}>C>3D ).
+So Observation  4.2 and Lemma  4.3 (a) give
+\mathbb{P}(\Psi_{i_{k+1},j_{k+1}}\mid\Psi_{i_{k},j})\leq\varepsilon/2 ,
+and combining this with ( 17 ) gives the desired contradiction.
+This completes the proofs of Theorems  3.2 and 1.3 .
+∎
+5. Proof of Theorem  1.9
+This is easy and we aim to be brief, omitting some routine verifications.
+We first observe that (a)
+is best possible (for any d ), while (b) is tight up to the O_{d}(1) :
+for (a), let P=\{(x,t):\mbox{$x\in\{(1,0,\ldots,0),(0,1,\ldots,1)\}\subseteq\mathbb{N}^{d-1}$,
+$t\leq|P|/2$}\} ; and for (b),
+let P=\{te_{i}:i\in[d],t\leq\ell\} , with e_{i} ’s the standard basis vectors
+(so \ell=(|P|-1)/d+1 ).
+Proof of Theorem  1.9 .
+(a)
+Since P is not a chain, we may choose a direction i with |\{x_{i}:i\in P\}|>1 ,
+and x,y\in P
+with x minimal subject to x_{i}=\max\{z_{i}:z\in P\}
+and y maximal subject to y_{i}=\min\{z_{i}:z\in P\} ;
+then |\{z\in P:x,y\sim z\}|\leq 2 , implying \max\{\pi(x),\pi(y)\}|\geq(|P|-2)/2 .
+(b)
+We prove this with O_{d}(1)=d^{d} , which should be far from optimal.
+Set \overline{\pi}(x)=|P\setminus\Pi(x)| and |P|=n .
+For i\in[d] , let \ell_{i}=\max\{t:te_{i}\in P\} and m_{i}=|\{x\in P:x_{i}=\ell_{i}\}| .
+Then \ell_{i}m_{i}\leq n (since P is an ideal) and \overline{\pi}(\ell_{i}e_{i})=\ell_{i}+m_{i}-1 .
+So the theorem holds if there is an i with d\leq\ell_{i}\leq n/d ,
+and we assume there is not.
+Call i long if \ell_{i}>n/d and short if \ell_{i}<d .
+We may assume there is at least one i of each type, since all long
+would imply |P|>n ,
+and if all are short then n<d^{d} .
+Let S be the set of short i ’s, say (w.l.o.g.) S=[s] .
+Let \varphi be the natural projection of P on \mathbb{N}^{S} and B=\varphi(P)\subseteq[d]^{S} ,
+and for y\in B , set f(y)=|\varphi^{-1}(y)| .
+Then f is nonincreasing (again, since P is an ideal) and f(\underline{1})\geq(d-s)n/d
+(since \varphi^{-1}(\underline{1}) contains the disjoint intervals [2e_{i},\ell_{i}e_{i}] , i\in[s+1,d] ).
+Choose y maximal in B with f(y)=\min\{f(z):z\in B\} (possible since f is nonincreasing).
+Then
+f(y)<[n-(d-s)n/d]/(|B|-1)\leq(sn/d)/s=n/d
+(note |B|\geq s+1 since no coordinate hyperplane contains P ),
+and, for x=(y,0,\ldots,0) ( \in P ), maximality of y gives
+\overline{\pi}(x)=f(y)+|\{z\in B:z<y\}|<n/d+d^{d}.
+∎
+References
+[1]
+M. Aires, draft manuscript, 2023.
+[2]
+M. Aires and J. Kahn, Balancing extensions in posets of large width,
+[3]
+G. Brightwell, S. Felsner and W.T. Trotter,
+Balancing pairs and the cross-product conjecture,
+Order 12 (1995), 327-349.
+[4]
+S.H. Chan, personal communication.
+[5]
+S.H. Chan and I. Pak, Linear extensions of finite posets, EMS Surv. Math. Sci. (2025), 56 pp.
+[6]
+S.H. Chan, I. Pak and G. Panova,
+Sorting probability for large Young diagrams,
+Discrete Anal. 24 (2021), 57 pp.
+[7]
+S.H. Chan, I. Pak and G. Panova,
+The cross-product conjecture for width two posets,
+Trans. Amer. Math. Soc. 375 (2022), 5923-5961.
+[8]
+F.R.K. Chung, R.L. Graham and P.C. Fishburn,
+On unimodality for linear extensions of partial orders,
+SIAM J. Alg. Disc. Meth. 1 (1980), 405-410.
+[9]
+J. Friedman, A note on poset
+geometries, SIAM J. Computing 22
+(1993), 72-78.
+[10]
+R.L. Graham, A.C. Yao and F.F. Yao,
+Some Monotonicity Properties of Partial Orders
+SIAM J. Alg. Disc. Meth. 1 (1980), 251-258.
+[11]
+B. Grünbaum,
+Partitions of mass-distributions and of convex
+bodies by hyperplanes,
+Pac. J. Math. 10 (1960), 1257-1261.
+[12]
+J. Kahn and N. Linial, Balancing extensions via
+Brunn-Minkowski, Combinatorica 11 (1991),
+363-368.
+[13]
+J. Kahn and M. Saks, Balancing poset extensions, Order 1 (1984), 113-126.
+[14]
+A. Karzanov and L. Khachiyan,
+On the conductance of order Markov chains,
+Order 8 (1991), 7-15.
+[15]
+S.S. Kislitsyn, Finite partially
+ordered sets and their associated sets of
+permutations, Matematicheskiye Zametki
+4 (1968), 511-518.
+[16]
+J. Komlós, A strange pigeon-hole
+principle, Order 7 (1990), 107-113.
+[17]
+A.D. Korshunov, On linear extensions of partially ordered sets (in Russian),
+Trudy Inst. Mat. (Novosibirsk) 27 (1994), 34-42.
+[18]
+N. Linial, The information theoretic
+bound is good for merging, SIAM J. Computing
+13 (1984), 795-801.
+[19]
+L.A. Shepp,
+[20]
+L.A. Shepp,
+The XYZ conjecture and the FKG inequality,
+Ann. Prob. 10 (1982), 824-827.
+[21]
+R.P. Stanley, Two combinatorial applications
+of the Aleksandrov-Fenchel inequalities, J.
+Combinatorial Th. (A) 31 (1981), 56-65.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

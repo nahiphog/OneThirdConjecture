@@ -1,0 +1,34 @@
+n 7
+shard 5/8
+posets 424
+chains 0
+incomparability_graph_connected 292
+incomparability_graph_disconnected 132
+lemma21_violations 0
+lemma21_max_P 0.523809523810 &FA?_OG?@??
+lemma41_no_triple_found 0
+range_3_posets 12
+range_3_min_delta 2/5 1 &FJE?GW?@??
+range_3_min_M 1/2 1 &FJE?GW?@??
+range_3_min_d1 2/7 1 &FCc@_GA???
+range_3_min_slack41 0.040273464417 &FJE?GW?@??
+range_3_ineq41_fail 0
+range_4_posets 81
+range_4_min_delta 14/39 1 &FBE?GW?@??
+range_4_min_M 4/13 1 &FBE?GW?@??
+range_4_min_d1 1/4 2 &F@E?GW?@??
+range_4_min_slack41 0.023606797750 &FC@@GGA???
+range_4_ineq41_fail 0
+range_5_posets 152
+range_5_min_delta 2/5 1 &FAC@?W?@??
+range_5_min_M 4/9 1 &FCC@_?C@??
+range_5_min_d1 5/29 5 &F?f_?CA@??
+range_5_min_slack41 -0.109726535583 &F@?OOCC???
+range_5_ineq41_fail 23
+range_6_posets 47
+range_6_min_delta 2/5 1 &F?E?oOA@??
+range_6_min_M 5/7 1 &F?A`_CC@??
+range_6_min_d1 1/7 11 &F?F_GCA@??
+range_6_min_slack41 -0.181155107012 &F??OGCA@??
+range_6_ineq41_fail 17
+seconds 0.438106

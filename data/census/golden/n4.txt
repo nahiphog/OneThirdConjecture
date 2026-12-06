@@ -1,0 +1,21 @@
+n 4
+shard 0/1
+limit 0
+posets 16
+chains 1
+below_one_third 0
+at_one_third 2
+at_one_third_not_S_T_sum 0
+nonsums 7
+width_ge_3 6
+min_delta 1/3 2
+least_above_one_third 2/5 1
+min_nonsum 2/5 1
+min_width_ge_3 1/2 6
+range_1 1/2 4
+range_2 1/3 2
+range_3 1/2 5
+max_ideals 16
+low_nonsum_stored 0
+low_nonsum_capped no
+seconds 0.077608

@@ -1,0 +1,14 @@
+>A C:\Users\user\Desktop\Kiro\OneThirdConjecture\code\bin\genposetg.exe 7 t m 1 8 
+
+Posets with  1 point on the last level:  1
+
+Posets with  1 level:  0
+Posets with  6 levels: 1
+nauty counts: 0 0 0 0 0
+
+Nontrivial relations | posets
+r(20)=  1
+
+minimal points | maximal points | posets
+p(1,1)=  1
+>Z 1 posets written; 0.00 sec

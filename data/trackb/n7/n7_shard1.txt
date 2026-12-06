@@ -1,0 +1,10 @@
+n 7
+shard 1/8
+posets 1
+chains 0
+incomparability_graph_connected 0
+incomparability_graph_disconnected 1
+lemma21_violations 0
+lemma21_max_P 0.000000000000 
+lemma41_no_triple_found 0
+seconds 0.311838

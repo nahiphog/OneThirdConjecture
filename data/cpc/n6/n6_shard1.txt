@@ -1,0 +1,32 @@
+n 6
+shard 1/8
+posets 170
+chains 0
+triples_with_support 7822
+cpc_instances 5468
+cpc_violations 0
+cpc_violations_width_le_2 0
+cpc_violations_a1_b1 0
+cpc_max_ratio_rhs_over_lhs 1.000000000 &EEEE@@? triple(0,3,5) a=2 b=1 width=3
+cpc_first_violation none
+thm17_violations_fewer_than_two_of_CPC_CPC1_CPC2 0
+thm17_first_violation none
+converse_thm14_violations 0
+converse_thm14_first_violation none
+cpc12_failure_instances_width_le2_chain_triple 36
+cpc12_failure_instances_width_le2_nonchain_triple 166
+cpc12_failure_instances_width_ge3_chain_triple 34
+cpc12_failure_instances_width_ge3_nonchain_triple 234
+cpc1_failures 217
+cpc1_failures_width_le_2 101
+cpc1_first_failure &EEEC@@? triple(0,3,5) k=1 l=1 width=3
+cpc2_failures 253
+cpc2_failures_width_le_2 101
+cpc2_first_failure &E[BBA?? triple(0,1,4) k=2 l=1 width=3
+s910_pairs_tested 80808
+s910_violating_triples 0
+s910_violating_triples_width2 0
+s910_violating_triples_width3 0
+s910_violating_triples_width4plus 0
+s910_first_violation_width_ge3 none
+seconds 5.877261

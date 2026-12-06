@@ -1,0 +1,29 @@
+n 8
+shard 5/8
+posets 3613
+chains 0
+w2_posets 2
+w2_nonsums 0
+w2_min_all 1/3 1 &GW?_OA?OA?O?
+w2_min_nonsum - 0 
+w3_posets 1574
+w3_nonsums 1134
+w3_min_all 5/13 1 &GGb?HB_???O?
+w3_min_nonsum 5/13 1 &GGb?HB_???O?
+w4_posets 1698
+w4_nonsums 1423
+w4_min_all 67/169 1 &G?poS??KA???
+w4_min_nonsum 67/169 1 &G?poS??KA???
+w5_posets 315
+w5_nonsums 281
+w5_min_all 63/136 1 &G??S@?_W??O?
+w5_min_nonsum 63/136 1 &G??S@?_W??O?
+w6_posets 23
+w6_nonsums 21
+w6_min_all 1/2 23 &G?OGA?_GA?O?
+w6_min_nonsum 1/2 21 &G?Bw@?OC@?O?
+w7_posets 1
+w7_nonsums 1
+w7_min_all 1/2 1 &G??C@?OC@?O?
+w7_min_nonsum 1/2 1 &G??C@?OC@?O?
+seconds 0.193

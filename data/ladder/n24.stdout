@@ -1,0 +1,7 @@
+n 24
+search exhaustive over all 2^21 broken sets
+ladders_examined 2097152
+ladders_not_ordinal_sums 2097152
+min_delta 25091/71912 0.348912560
+attained_by 2 broken sets: {1,5,8,9,12,15,19}; {1,5,8,11,12,15,19}
+seconds 346

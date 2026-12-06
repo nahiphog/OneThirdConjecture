@@ -1,0 +1,9 @@
+n 7
+shard 7/8
+posets 1
+chains 0
+w3_posets 1
+w3_nonsums 0
+w3_min_all 1/2 1 &FCA@?OC@??
+w3_min_nonsum - 0 
+seconds 0.206

@@ -1,0 +1,142 @@
+>A C:\Users\user\Desktop\Kiro\OneThirdConjecture\code\bin\genposetg.exe 10 t m 0 8 
+
+Posets with  1 point on the last level:  195144
+Posets with  2 points on the last level: 102276
+Posets with  3 points on the last level: 39704
+Posets with  4 points on the last level: 9465
+Posets with  5 points on the last level: 2034
+Posets with  6 points on the last level: 996
+Posets with  7 points on the last level: 78
+Posets with  8 points on the last level: 8
+Posets with  9 points on the last level: 1
+Posets with 10 points on the last level: 1
+
+Posets with  1 level:  1
+Posets with  2 levels: 3107
+Posets with  3 levels: 100873
+Posets with  4 levels: 153790
+Posets with  5 levels: 73918
+Posets with  6 levels: 16335
+Posets with  7 levels: 1632
+Posets with  8 levels: 46
+Posets with  9 levels: 4
+Posets with 10 levels: 1
+nauty counts: 7389 10282 7242 5342 398
+
+Nontrivial relations | posets
+r(0)=  1
+r(1)=  1
+r(2)=  3
+r(3)=  7
+r(4)=  14
+r(5)=  27
+r(6)=  50
+r(7)=  95
+r(8)=  186
+r(9)=  405
+r(10)=  823
+r(11)=  1596
+r(12)=  2780
+r(13)=  4583
+r(14)=  6972
+r(15)=  9980
+r(16)=  13471
+r(17)=  17319
+r(18)=  21233
+r(19)=  24878
+r(20)=  27947
+r(21)=  29976
+r(22)=  30585
+r(23)=  29550
+r(24)=  27050
+r(25)=  23554
+r(26)=  19685
+r(27)=  15812
+r(28)=  12217
+r(29)=  9176
+r(30)=  6655
+r(31)=  4674
+r(32)=  3185
+r(33)=  2094
+r(34)=  1343
+r(35)=  795
+r(36)=  487
+r(37)=  268
+r(38)=  118
+r(39)=  72
+r(40)=  29
+r(41)=  3
+r(42)=  4
+r(43)=  1
+r(44)=  2
+r(45)=  1
+
+minimal points | maximal points | posets
+p(1,1)=  2066
+p(1,2)=  7438
+p(1,3)=  8350
+p(1,4)=  4385
+p(1,5)=  1252
+p(1,6)=  160
+p(1,7)=  15
+p(1,8)=  3
+p(1,9)=  1
+p(2,1)=  8615
+p(2,2)=  35499
+p(2,3)=  42867
+p(2,4)=  21123
+p(2,5)=  5455
+p(2,6)=  928
+p(2,7)=  113
+p(2,8)=  8
+p(3,1)=  6221
+p(3,2)=  26296
+p(3,3)=  33374
+p(3,4)=  18676
+p(3,5)=  5731
+p(3,6)=  960
+p(3,7)=  71
+p(4,1)=  4469
+p(4,2)=  18648
+p(4,3)=  25320
+p(4,4)=  17002
+p(4,5)=  6229
+p(4,6)=  1048
+p(4,7)=  15
+p(4,8)=  1
+p(5,1)=  2194
+p(5,2)=  10898
+p(5,3)=  17300
+p(5,4)=  11321
+p(5,5)=  3248
+p(5,6)=  538
+p(5,7)=  51
+p(7,1)=  90
+p(7,2)=  401
+p(7,3)=  581
+p(7,4)=  329
+p(7,5)=  170
+p(7,6)=  78
+p(7,7)=  29
+p(7,8)=  7
+p(7,9)=  1
+p(8,1)=  8
+p(8,2)=  31
+p(8,3)=  25
+p(8,4)=  20
+p(8,5)=  15
+p(8,6)=  11
+p(8,7)=  7
+p(8,8)=  4
+p(8,9)=  1
+p(9,1)=  1
+p(9,2)=  1
+p(9,3)=  1
+p(9,4)=  1
+p(9,5)=  1
+p(9,6)=  1
+p(9,7)=  1
+p(9,8)=  1
+p(9,9)=  1
+p(10,10)=  1
+>Z 349707 posets written; 7.93 sec

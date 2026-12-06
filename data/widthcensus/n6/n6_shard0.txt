@@ -1,0 +1,25 @@
+n 6
+shard 0/8
+posets 148
+chains 1
+w2_posets 1
+w2_nonsums 0
+w2_min_all 1/2 1 &EGGCA@?
+w2_min_nonsum - 0 
+w3_posets 91
+w3_nonsums 54
+w3_min_all 2/5 2 &E@EC@@?
+w3_min_nonsum 15/37 1 &EHM??@?
+w4_posets 46
+w4_nonsums 34
+w4_min_all 1/2 46 &EFCC???
+w4_min_nonsum 1/2 34 &EFCC???
+w5_posets 8
+w5_nonsums 6
+w5_min_all 1/2 8 &E??@@@?
+w5_min_nonsum 1/2 6 &E??@@@?
+w6_posets 1
+w6_nonsums 1
+w6_min_all 1/2 1 &E??????
+w6_min_nonsum 1/2 1 &E??????
+seconds 0.232

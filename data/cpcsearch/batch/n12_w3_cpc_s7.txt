@@ -1,0 +1,14 @@
+n 12
+width_cap 3
+mode cpc
+seed 7
+steps 20000
+restarts 10
+evaluations 194319
+restarts_with_violation 0
+violation none
+best_ln_ratio 0.000000000
+best_ratio 1.000000000
+best_poset width=3 triple=(1,5,4) covers: 0<2 0<3 1<4 1<5 2<5 3<5 5<6 4<7 6<7 4<8 5<8 7<9 7<10 8<11
+restart_bests 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+seconds 10.6

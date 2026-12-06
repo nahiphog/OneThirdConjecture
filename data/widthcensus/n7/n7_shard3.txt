@@ -1,0 +1,17 @@
+n 7
+shard 3/8
+posets 24
+chains 0
+w2_posets 17
+w2_nonsums 0
+w2_min_all 1/2 17 &FOE?_OC@??
+w2_min_nonsum - 0 
+w3_posets 6
+w3_nonsums 0
+w3_min_all 1/2 6 &FCA@?WA@??
+w3_min_nonsum - 0 
+w4_posets 1
+w4_nonsums 0
+w4_min_all 1/2 1 &FA@?_OE???
+w4_min_nonsum - 0 
+seconds 0.201

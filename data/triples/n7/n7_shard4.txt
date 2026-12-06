@@ -1,0 +1,9 @@
+n 7
+shard 4/8
+posets 1
+chains 0
+triples_tested 2
+case_A_tested 1
+case_D_tested 1
+case_D_min_slack_2.5 0.056940131083 &FCC@?OC@??
+seconds 0.143589

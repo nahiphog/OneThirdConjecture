@@ -1,0 +1,29 @@
+n 7
+shard 0/8
+posets 1060
+chains 1
+w2_posets 1
+w2_nonsums 0
+w2_min_all 1/2 1 &FGC@?OC@??
+w2_min_nonsum - 0 
+w3_posets 521
+w3_nonsums 332
+w3_min_all 8/21 1 &F?@`?W?@??
+w3_min_nonsum 8/21 1 &F?@`?W?@??
+w4_posets 437
+w4_nonsums 343
+w4_min_all 79/197 1 &FC_Po??@??
+w4_min_nonsum 79/197 1 &FC_Po??@??
+w5_posets 89
+w5_nonsums 73
+w5_min_all 1/2 89 &FB`?_O????
+w5_min_nonsum 1/2 73 &FB`?_O????
+w6_posets 10
+w6_nonsums 8
+w6_min_all 1/2 10 &F???GCA@??
+w6_min_nonsum 1/2 8 &F???GCA@??
+w7_posets 1
+w7_nonsums 1
+w7_min_all 1/2 1 &F?????????
+w7_min_nonsum 1/2 1 &F?????????
+seconds 0.191

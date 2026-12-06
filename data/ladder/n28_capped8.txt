@@ -1,0 +1,7 @@
+n 28
+search RESTRICTED to at most 8 broken rungs
+ladders_examined 1807781
+ladders_not_ordinal_sums 1807781
+min_delta 114803/329015 0.348929380
+attained_by 2 broken sets: {1,5,8,11,16,19,23}; {1,5,8,13,16,19,23}
+seconds 367

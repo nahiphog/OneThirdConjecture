@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/rV+8FHdYDQim2uguZxqZj0tMhNw</id>
+  <title>arXiv Query: search_query=all:"sorting with partial information"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:25:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22sorting+with+partial+information%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0911.0086v3</id>
+    <title>Sorting under Partial Information (without the Ellipsoid Algorithm)</title>
+    <updated>2013-01-21T13:56:44Z</updated>
+    <link href="https://arxiv.org/abs/0911.0086v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0911.0086v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We revisit the well-known problem of sorting under partial information: sort a finite set given the outcomes of comparisons between some pairs of elements. The input is a partially ordered set P, and solving the problem amounts to discovering an unknown linear extension of P, using pairwise comparisons. The information-theoretic lower bound on the number of comparisons needed in the worst case is log e(P), the binary logarithm of the number of linear extensions of P. In a breakthrough paper, Jeff Kahn and Jeong Han Kim (J. Comput. System Sci. 51 (3), 390-399, 1995) showed that there exists a polynomial-time algorithm for the problem achieving this bound up to a constant factor. Their algorithm invokes the ellipsoid algorithm at each iteration for determining the next comparison, making it impractical.
+  We develop efficient algorithms for sorting under partial information. Like Kahn and Kim, our approach relies on graph entropy. However, our algorithms differ in essential ways from theirs. Rather than resorting to convex programming for computing the entropy, we approximate the entropy, or make sure it is computed only once, in a restricted class of graphs, permitting the use of a simpler algorithm. Specifically, we present:
+  - an O(n^2) algorithm performing O(log n log e(P)) comparisons;
+  - an O(n^2.5) algorithm performing at most (1+ epsilon) log e(P) + O_epsilon (n) comparisons;
+  - an O(n^2.5) algorithm performing O(log e(P)) comparisons.
+  All our algorithms can be implemented in such a way that their computational bottleneck is confined in a preprocessing phase, while the sorting phase is completed in O(q) + O(n) time, where q denotes the number of comparisons performed.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-10-31T14:36:36Z</published>
+    <arxiv:comment>v3: Minor changes. A preliminary version appeared in the proceedings of the 42th ACM Symposium on Theory of Computing (STOC 2010)</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Jean Cardinal</name>
+    </author>
+    <author>
+      <name>Samuel Fiorini</name>
+    </author>
+    <author>
+      <name>Gwenaël Joret</name>
+    </author>
+    <author>
+      <name>Raphaël Jungers</name>
+    </author>
+    <author>
+      <name>J. Ian Munro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.08468v3</id>
+    <title>Tight Bounds for Sorting Under Partial Information</title>
+    <updated>2024-07-31T12:39:57Z</updated>
+    <link href="https://arxiv.org/abs/2404.08468v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.08468v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sorting has a natural generalization where the input consists of: (1) a ground set $X$ of size $n$, (2) a partial oracle $O_P$ specifying some fixed partial order $P$ on $X$ and (3) a linear oracle $O_L$ specifying a linear order $L$ that extends $P$. The goal is to recover the linear order $L$ on $X$ using the fewest number of linear oracle queries.
+  In this problem, we measure algorithmic complexity through three metrics: oracle queries to $O_L$, oracle queries to $O_P$, and the time spent. Any algorithm requires worst-case $\log_2 e(P)$ linear oracle queries to recover the linear order on $X$.
+  Kahn and Saks presented the first algorithm that uses $Θ(\log e(P))$ linear oracle queries (using $O(n^2)$ partial oracle queries and exponential time). The state-of-the-art for the general problem is by Cardinal, Fiorini, Joret, Jungers and Munro who at STOC'10 manage to separate the linear and partial oracle queries into a preprocessing and query phase. They can preprocess $P$ using $O(n^2)$ partial oracle queries and $O(n^{2.5})$ time. Then, given $O_L$, they uncover the linear order on $X$ in $Θ(\log e(P))$ linear oracle queries and $O(n + \log e(P))$ time -- which is worst-case optimal in the number of linear oracle queries but not in the time spent.
+  For $c \geq 1$, our algorithm can preprocess $O_P$ using $O(n^{1 + \frac{1}{c}})$ queries and time. Given $O_L$, we uncover $L$ using $Θ(c \log e(P))$ queries and time. We show a matching lower bound, as there exist positive constants $(α, β)$ where for any constant $c \geq 1$, any algorithm that uses at most $α\cdot n^{1 + \frac{1}{c}}$ preprocessing must use worst-case at least $β\cdot c \log e(P)$ linear oracle queries. Thus, we solve the problem of sorting under partial information through an algorithm that is asymptotically tight across all three metrics.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-12T13:32:11Z</published>
+    <arxiv:comment>To appear at FOCS 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Ivor van der Hoog</name>
+    </author>
+    <author>
+      <name>Daniel Rutschmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.12653v2</id>
+    <title>Sorting under Partial Information with Optimal Preprocessing Time via Unified Bound Heaps</title>
+    <updated>2026-10-08T14:58:11Z</updated>
+    <link href="https://arxiv.org/abs/2604.12653v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.12653v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 1972, Fredman proposes the problem of sorting under partial information: preprocess a directed acyclic graph $G$ with vertex set $X$ so that you can sort $X$ in $O(\log e(G))$ time, where $e(G)$ is the number of sorted orders compatible with $G$. Cardinal, Fiorini, Joret, Jungers and Munro [STOC'10] show that you can preprocess $G$ in $O(n^{2.5})$ time and then sort $X$ in $O(\log e(G) + n)$ time and $O(\log e(G))$ comparisons. Recent work of van der Hoog and Rutschmann [FOCS'24] implies an algorithm with $O(n^ω)$ preprocessing time where $ω&lt; 2.372$ and $O(\log e(G))$ sorting time. Haeupler, Hladík, Iacono, Rozhoň, Tarjan and Tětek [SODA'25] achieve an overall running time of $O(\log e(G) + m)$. In this paper, we achieve tight bounds for this problem: $O(m)$ preprocessing time and $O(\log e(G))$ sorting time.
+  As a key ingredient, we design a new fast heap data structure that might be of independent theoretical interest. Our heap satisfies the unified bound, which has previously been studied for dictionaries and binary search trees.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-14T12:22:02Z</published>
+    <arxiv:comment>To appear at FOCS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Daniel Rutschmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.04552v4</id>
+    <title>Fast and Simple Sorting Using Partial Information</title>
+    <updated>2026-05-05T13:29:15Z</updated>
+    <link href="https://arxiv.org/abs/2404.04552v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.04552v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of sorting $n$ items, given the outcomes of $m$ pre-existing comparisons. We present a simple and natural deterministic algorithm that runs in $O(m + \log T)$ time and does $O(\log T)$ comparisons, where $T$ is the number of total orders consistent with the pre-existing comparisons.
+  Our running time and comparison bounds are best possible up to constant factors, thus resolving a problem that has been studied intensely since 1976 (Fredman, Theoretical Computer Science). The best previous algorithm with a bound of $O(\log T)$ on the number of comparisons has a time bound of $O(n^{2.5})$ and is more complicated.
+  Our algorithm combines three classic algorithms: topological sort, heapsort with the right kind of heap, and efficient search in a sorted list. It outputs the items in sorted order one by one. It can be modified to stop early, thereby solving the important and more general top-$k$ sorting problem: Given $k$ and the outcomes of some pre-existing comparisons, output the smallest $k$ items in sorted order. The modified algorithm solves the top-$k$ sorting problem in minimum time and comparisons, to within constant factors.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-06T08:29:44Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Bernhard Haeupler</name>
+    </author>
+    <author>
+      <name>Richard Hladík</name>
+    </author>
+    <author>
+      <name>John Iacono</name>
+    </author>
+    <author>
+      <name>Vaclav Rozhon</name>
+    </author>
+    <author>
+      <name>Robert Tarjan</name>
+    </author>
+    <author>
+      <name>Jakub Tětek</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.06473v1</id>
+    <title>Information-theoretic lower bounds for quantum sorting</title>
+    <updated>2019-02-18T09:16:43Z</updated>
+    <link href="https://arxiv.org/abs/1902.06473v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.06473v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze the quantum query complexity of sorting under partial information. In this problem, we are given a partially ordered set $P$ and are asked to identify a linear extension of $P$ using pairwise comparisons. For the standard sorting problem, in which $P$ is empty, it is known that the quantum query complexity is not asymptotically smaller than the classical information-theoretic lower bound. We prove that this holds for a wide class of partially ordered sets, thereby improving on a result from Yao (STOC'04).</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-18T09:16:43Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Jean Cardinal</name>
+    </author>
+    <author>
+      <name>Gwenaël Joret</name>
+    </author>
+    <author>
+      <name>Jérémie Roland</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1402.5024v2</id>
+    <title>Poset Entropy versus Number of Linear Extensions: the Width-$2$ Case</title>
+    <updated>2014-12-03T12:29:55Z</updated>
+    <link href="https://arxiv.org/abs/1402.5024v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1402.5024v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kahn and Kim (J. Comput. Sci., 1995) have shown that for a finite poset $P$, the entropy of the incomparability graph of $P$ (normalized by multiplying by the order of $P$) and the base-$2$ logarithm of the number of linear extensions of $P$ are within constant factors from each other. The tight constant for the upper bound was recently shown to be $2$ by Cardinal, Fiorini, Joret, Jungers and Munro (STOC 2010, Combinatorica). Here, we refine this last result in case $P$ has width $2$: we show that the constant can be replaced by $2-\varepsilon$ if one also takes into account the number of connected components of size $2$ in the incomparability graph of $P$. Our result leads to a better upper bound for the number of comparisons in algorithms for the problem of sorting under partial information.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-02-20T15:11:13Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Samuel Fiorini</name>
+    </author>
+    <author>
+      <name>Selim Rexhep</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.08280v1</id>
+    <title>Preprocessing Ambiguous Imprecise Points</title>
+    <updated>2019-03-19T22:54:46Z</updated>
+    <link href="https://arxiv.org/abs/1903.08280v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.08280v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${R} = \{R_1, R_2, ..., R_n\}$ be a set of regions and let $ X = \{x_1, x_2, ..., x_n\}$ be an (unknown) point set with $x_i \in R_i$. Region $R_i$ represents the uncertainty region of $x_i$. We consider the following question: how fast can we establish order if we are allowed to preprocess the regions in $R$? The preprocessing model of uncertainty uses two consecutive phases: a preprocessing phase which has access only to ${R}$ followed by a reconstruction phase during which a desired structure on $X$ is computed. Recent results in this model parametrize the reconstruction time by the ply of ${R}$, which is the maximum overlap between the regions in ${R}$. We introduce the ambiguity $A({R})$ as a more fine-grained measure of the degree of overlap in ${R}$. We show how to preprocess a set of $d$-dimensional disks in $O(n \log n)$ time such that we can sort $X$ (if $d=1$) and reconstruct a quadtree on $X$ (if $d\geq 1$ but constant) in $O(A({R}))$ time. If $A({R})$ is sub-linear, then reporting the result dominates the running time of the reconstruction phase. However, we can still return a suitable data structure representing the result in $O(A({R}))$ time.
+  In one dimension, ${R}$ is a set of intervals and the ambiguity is linked to interval entropy, which in turn relates to the well-studied problem of sorting under partial information. The number of comparisons necessary to find the linear order underlying a poset $P$ is lower-bounded by the graph entropy of $P$. We show that if $P$ is an interval order, then the ambiguity provides a constant-factor approximation of the graph entropy. This gives a lower bound of $Ω(A({R}))$ in all dimensions for the reconstruction phase (sorting or any proximity structure), independent of any preprocessing; hence our result is tight.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-19T22:54:46Z</published>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Ivor van der Hoog</name>
+    </author>
+    <author>
+      <name>Irina Kostitsyna</name>
+    </author>
+    <author>
+      <name>Maarten Löffler</name>
+    </author>
+    <author>
+      <name>Bettina Speckmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.06535v1</id>
+    <title>PoseEmbroider: Towards a 3D, Visual, Semantic-aware Human Pose Representation</title>
+    <updated>2024-09-10T14:09:39Z</updated>
+    <link href="https://arxiv.org/abs/2409.06535v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.06535v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Aligning multiple modalities in a latent space, such as images and texts, has shown to produce powerful semantic visual representations, fueling tasks like image captioning, text-to-image generation, or image grounding. In the context of human-centric vision, albeit CLIP-like representations encode most standard human poses relatively well (such as standing or sitting), they lack sufficient acuteness to discern detailed or uncommon ones. Actually, while 3D human poses have been often associated with images (e.g. to perform pose estimation or pose-conditioned image generation), or more recently with text (e.g. for text-to-pose generation), they have seldom been paired with both. In this work, we combine 3D poses, person's pictures and textual pose descriptions to produce an enhanced 3D-, visual- and semantic-aware human pose representation. We introduce a new transformer-based model, trained in a retrieval fashion, which can take as input any combination of the aforementioned modalities. When composing modalities, it outperforms a standard multi-modal alignment retrieval model, making it possible to sort out partial information (e.g. image with the lower body occluded). We showcase the potential of such an embroidered pose representation for (1) SMPL regression from image with optional text cue; and (2) on the task of fine-grained instruction generation, which consists in generating a text that describes how to move from one 3D pose to another (as a fitness coach). Unlike prior works, our model can take any kind of input (image and/or pose) without retraining.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-10T14:09:39Z</published>
+    <arxiv:comment>Published in ECCV 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ginger Delmas</name>
+    </author>
+    <author>
+      <name>Philippe Weinzaepfel</name>
+    </author>
+    <author>
+      <name>Francesc Moreno-Noguer</name>
+    </author>
+    <author>
+      <name>Grégory Rogez</name>
+    </author>
+  </entry>
+</feed>

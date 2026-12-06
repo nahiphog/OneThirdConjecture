@@ -1,0 +1,46 @@
+n 8
+shard 0/1
+posets 16999
+chains 1
+incomparability_graph_connected 12524
+incomparability_graph_disconnected 4474
+lemma21_violations 0
+lemma21_max_P 0.523809523810 &GAOWE@??@?O?
+lemma41_no_triple_found 0
+range_2_posets 1
+range_2_min_delta 13/34 1 &GK@_K@OKA???
+range_2_min_M 13/34 1 &GK@_K@OKA???
+range_2_min_d1 13/34 1 &GK@_K@OKA???
+range_2_min_slack41 0.042234248730 &GK@_K@OKA???
+range_2_ineq41_fail 0
+range_3_posets 130
+range_3_min_delta 16/45 1 &GK@CG@?KA???
+range_3_min_M 14/41 1 &GK@CK@?KA???
+range_3_min_d1 19/73 1 &GBb?MB??@?O?
+range_3_min_slack41 0.008159643278 &GK@CK@?KA???
+range_3_ineq41_fail 0
+range_4_posets 1212
+range_4_min_delta 17/46 1 &GK@?G@?KA???
+range_4_min_M 37/123 1 &GCb_D?OW??O?
+range_4_min_d1 10/49 4 &G@b_A@_W??O?
+range_4_min_slack41 -0.047226535583 &GAOWH@_G@???
+range_4_ineq41_fail 81
+range_5_posets 4035
+range_5_min_delta 19/50 2 &GH`?@A?W??O?
+range_5_min_M 5/14 1 &G?a?W??OA?O?
+range_5_min_d1 9/53 5 &G?roB?oKA???
+range_5_min_slack41 -0.123059868917 &G@OSA?_G??O?
+range_5_ineq41_fail 708
+range_6_posets 5101
+range_6_min_delta 2/5 2 &G?O_OA?W??O?
+range_6_min_M 13/31 2 &G@A?W?OW??O?
+range_6_min_d1 6/41 16 &G?Rw??OC@?O?
+range_6_min_slack41 -0.209726535583 &G?_CA?OG@???
+range_6_ineq41_fail 1905
+range_7_posets 2045
+range_7_min_delta 29/68 2 &G??_IB??A?O?
+range_7_min_M 1/2 4 &G??_OA?OA?O?
+range_7_min_d1 1/8 318 &G?Bw@?OC@?O?
+range_7_min_slack41 -0.359726535583 &G???????????
+range_7_ineq41_fail 1139
+seconds 0.247865

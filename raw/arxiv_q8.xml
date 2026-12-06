@@ -1,0 +1,960 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Lr+m/YVw/v45gVEFOfdC/OwO9DI</id>
+  <title>arXiv Query: search_query=all:"balancing pairs"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:25:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22balancing+pairs%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>46</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/math/0309194v1</id>
+    <title>A Generalized Balanced Pair Algorithm</title>
+    <updated>2003-09-11T15:06:00Z</updated>
+    <link href="https://arxiv.org/abs/math/0309194v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0309194v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We present here a more general version of the balanced pair algorithm. This version works in the reducible case and terminates more often than the standard algorithm. We present examples to illustrate this point. Lastly, we discuss the features which lead to balanced pair algorithms not terminating and state several conjectures.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-09-11T15:06:00Z</published>
+    <arxiv:comment>Latex, 11 pages, no figures. Submitted to Topology Proceedings</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <arxiv:journal_ref>Topology Proceedings Volume 28, No. 1, 2004</arxiv:journal_ref>
+    <author>
+      <name>Brian F. Martensen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.00932v1</id>
+    <title>Balanced pairs on triangulated categories</title>
+    <updated>2021-09-02T13:20:01Z</updated>
+    <link href="https://arxiv.org/abs/2109.00932v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.00932v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $\mathcal{C}$ be a triangulated category. We first introduce the notion of balanced pairs in $\mathcal{C}$, and then establish the bijective correspondence between balanced pairs and proper classes $ξ$ with enough $ξ$-projectives and enough $ξ$-injectives. Assume that $ξ:=ξ_{\mathcal{X}}=ξ^{\mathcal{Y}}$ is the proper class induced by a balanced pair $(\mathcal{X},\mathcal{Y})$. We prove that $(\mathcal{C}, \mathbb{E}_ξ, \mathfrak{s}_ξ)$ is an extriangulated category. Moreover, it is proved that $(\mathcal{C}, \mathbb{E}_ξ, \mathfrak{s}_ξ)$ is a triangulated category if and only if $\mathcal{X}=\mathcal{Y}=0$; and that $(\mathcal{C}, \mathbb{E}_ξ, \mathfrak{s}_ξ)$ is an exact category if and only if $\mathcal{X}=\mathcal{Y}=\mathcal{C}$. As an application, we produce a large variety of examples of extriangulated categories which are neither exact nor triangulated.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-02T13:20:01Z</published>
+    <arxiv:comment>11 pages, all comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Xianhui Fu</name>
+    </author>
+    <author>
+      <name>Jiangsheng Hu</name>
+    </author>
+    <author>
+      <name>Dongdong Zhang</name>
+    </author>
+    <author>
+      <name>Haiyan Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.09264v1</id>
+    <title>Balanced pairs and tilting modules in recollement</title>
+    <updated>2022-05-19T00:57:39Z</updated>
+    <link href="https://arxiv.org/abs/2205.09264v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.09264v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, firstly, we mainly study the relationship of balanced pairs among three Abelian categories in a recollement. As an application of admissible balanced pairs, we introduce the notion of the relative tilting modules, and give a characterization of relative tilting modules, which similar to Bazzoni characterization of n-tilting modules [4]. Finally, we mainly consider the relationship of relative tilting modules in a recollement.</summary>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-19T00:57:39Z</published>
+    <arxiv:primary_category term="math.CT"/>
+    <author>
+      <name>Peiyu Zhang</name>
+    </author>
+    <author>
+      <name>Dajun Liu</name>
+    </author>
+    <author>
+      <name>Jiaqun Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28657v1</id>
+    <title>Ideal balanced pairs in n-exangulated categories</title>
+    <updated>2026-10-09T15:02:57Z</updated>
+    <link href="https://arxiv.org/abs/2610.28657v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28657v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper is devoted to ideal approximation theory in $n$-exangulated categories. We define ideal balanced pairs and explore their properties and equivalent characterizations. We prove that any complete ideal cotorsion triple $(\mathcal{I},\mathcal{K},\mathcal{J})$ satisfying suitable assumptions yields an ideal balanced pair $(\mathcal{I}, \mathcal{J})$, and the converse holds under additional hypotheses. We further show that for an ideal balanced pair, it is equivalent to an additive subfunctor with enough projective morphisms and enough injective morphisms.</summary>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-09T15:02:57Z</published>
+    <arxiv:primary_category term="math.CT"/>
+    <author>
+      <name>Peiyu Zhang</name>
+    </author>
+    <author>
+      <name>Zhuolin Zheng</name>
+    </author>
+    <author>
+      <name>Li Wang</name>
+    </author>
+    <author>
+      <name>Dajun Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0812.0140v2</id>
+    <title>Homotopy Equivalences induced by Balanced Pairs</title>
+    <updated>2010-04-26T14:15:11Z</updated>
+    <link href="https://arxiv.org/abs/0812.0140v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0812.0140v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the notion of balanced pair of additive subcategories in an abelian category. We give sufficient conditions under which the balanced pair of subcategories gives rise to equivalent homotopy categories of complexes. As an application, we prove that for a left-Gorenstein ring, there exists a triangle-equivalence between the homotopy category of its Gorenstein projective modules and the homotopy category of its Gorenstein injective modules, which restricts to a triangle-equivalence between the homotopy category of projective modules and the homotopy category of injective modules. In the case of commutative Gorenstein rings we prove that up to a natural isomorphism our equivalence extends Iyengar-Krause's equivalence.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-11-30T14:11:56Z</published>
+    <arxiv:comment>Comments are welcome!</arxiv:comment>
+    <arxiv:primary_category term="math.RA"/>
+    <arxiv:journal_ref>Journal of Algebra, 324 (2010), 2718-2731</arxiv:journal_ref>
+    <author>
+      <name>Xiao-Wu Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.01354v1</id>
+    <title>Balanced pairs and recollements in extriangulated categories with negative first extensions</title>
+    <updated>2021-09-03T07:43:02Z</updated>
+    <link href="https://arxiv.org/abs/2109.01354v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.01354v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A notion of balanced pairs in an extriangulated category with a negative first extension is defined in this article. We prove that there exists a bijective correspondence between balanced pairs and proper classes $ξ$ with enough $ξ$-projectives and enough $ξ$-injectives. It can be regarded as a simultaneous generalization of Fu-Hu-Zhang-Zhu and Wang-Li-Huang. Besides, we show that if $(\mathcal A ,\mathcal B,\mathcal C)$ is a recollement of extriangulated categories, then balanced pairs in $\mathcal B$ can induce balanced pairs in $\mathcal A$ and $\mathcal C$ under natural assumptions. As a application, this result gengralizes a result by Fu-Hu-Yao in abelian categories. Moreover, it highlights a new phenomena when it applied to triangulated categories.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-03T07:43:02Z</published>
+    <arxiv:comment>18 pages. arXiv admin note: text overlap with arXiv:2109.00932. text overlap with arXiv:2104.04924</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Jian He</name>
+    </author>
+    <author>
+      <name>Panyue Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.10167v1</id>
+    <title>On a conjecture about the absence of an initial balanced pair for Pisot substitutions</title>
+    <updated>2017-11-28T08:11:23Z</updated>
+    <link href="https://arxiv.org/abs/1711.10167v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.10167v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sellami and Sirvent conjectured that the balanced pair algorithm fails for the following pair of Pisot substitutions:
+  \[ \varphi_0: \begin{array}{l} a \mapsto abc b \mapsto a c \mapsto ac \end{array} \quad \text{ and } \quad \varphi_1: \begin{array}{l} a \mapsto cba b \mapsto a c \mapsto ca \end{array}. \]
+  The conjecture stated the balanced pair algorithm fails because there is no initial balanced pair.
+  In the present note we prove this conjecture using a method based on simultaneous coding of the pair of the fixed points of the morphisms.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-28T08:11:23Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Víctor F. Sirvent</name>
+    </author>
+    <author>
+      <name>Štěpán Starosta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.11604v2</id>
+    <title>Greedy balanced pairs in $N$-free ordered sets</title>
+    <updated>2020-10-09T23:13:07Z</updated>
+    <link href="https://arxiv.org/abs/2002.11604v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.11604v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An $α$-greedy balanced pair in an ordered set $P=(V,\leq)$ is a pair $(x,y)$ of elements of $V$ such that the proportion of greedy linear extensions of $P$ that put $x$ before $y$ among all greedy linear extensions is in the real interval $[α, 1-α]$. We prove that every $N$-free ordered set which is not totally ordered has a $\frac{1}{2}$-greedy balanced pair.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-26T16:43:23Z</published>
+    <arxiv:comment>9 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Imed Zaguia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.09267v1</id>
+    <title>Star modules with respect to balanced pair</title>
+    <updated>2022-05-19T01:05:35Z</updated>
+    <link href="https://arxiv.org/abs/2205.09267v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.09267v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>n this article, firstly, we introduce the notion of star modules with respect to a balanced pair and obtain some properties. We mainly give the relationship between n-X star modules and n-X tilting modules [9], and a new characterization of n-X tilting modules.</summary>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-19T01:05:35Z</published>
+    <arxiv:primary_category term="math.CT"/>
+    <author>
+      <name>Peiyu Zhang</name>
+    </author>
+    <author>
+      <name>Dajun Liu</name>
+    </author>
+    <author>
+      <name>Jiaqun Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.18818v2</id>
+    <title>Balanced pairs, virtually Gorenstein rings, and cotorsion torsion triples</title>
+    <updated>2026-09-30T14:33:48Z</updated>
+    <link href="https://arxiv.org/abs/2602.18818v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.18818v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any ring $R$, we investigate balanced pairs of classes of modules and their relations to cotorsion triples. We characterize the special balanced pairs that fit into complete hereditary cotorsion triples. As an application, we prove that Gorenstein projective and Gorenstein injective modules form a balanced pair, if and only if $R$ is right virtually Gorenstein. We also characterize the tilting and cotilting cotorsion pairs arising from balanced pairs.
+  In [4], cotorsion torsion triples in abelian categories were employed in the representation theory of rectangular grids occurring in persistent homology theory. For module categories, we use infinite dimensional tilting theory to completely classify all cotorsion torsion triples by means of $1$-resolving subcategories of $\rfmod R$, and to give an explicit 1-1 correspondence between the formally dual notions of cotorsion torsion triples of right $R$-modules and torsion cotorsion triples of left $R$-modules. This correspondence is bijective in case the underlying ring $R$ is left noetherian, but not in general.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-21T12:35:39Z</published>
+    <arxiv:comment>24 pages. A revised version, with stronger and more general results on balanced pairs presented in Section 3</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Sergio Estrada</name>
+    </author>
+    <author>
+      <name>Jiangsheng Hu</name>
+    </author>
+    <author>
+      <name>Jan Trlifaj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.07340v2</id>
+    <title>Lyapunov maximizing measures for balanced pairs of matrices</title>
+    <updated>2025-12-14T15:19:24Z</updated>
+    <link href="https://arxiv.org/abs/2512.07340v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.07340v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that every balanced pair (see Definition 1.1) of real $2\times 2$ matrices admits a unique Lyapunov maximizing measure, and the measure is always Sturmian.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-08T09:28:33Z</published>
+    <arxiv:comment>17 pages, minor corrections</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Rui Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1507.03862v1</id>
+    <title>Applications of Balanced Pairs</title>
+    <updated>2015-07-14T14:27:49Z</updated>
+    <link href="https://arxiv.org/abs/1507.03862v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1507.03862v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(\mathscr{X}$, $\mathscr{Y})$ be a balanced pair in an abelian category. We first introduce the notion of cotorsion pairs relative to $(\mathscr{X}$, $\mathscr{Y})$, and then give some equivalent characterizations when a relative cotorsion pair is hereditary or perfect. We prove that if the $\mathscr{X}$-resolution dimension of $\mathscr{Y}$ (resp. $\mathscr{Y}$-coresolution dimension of $\mathscr{X}$) is finite, then the bounded homotopy category of $\mathscr{Y}$ (resp. $\mathscr{X}$) is contained in that of $\mathscr{X}$ (resp. $\mathscr{Y}$). As a consequence, we get that the right $\mathscr{X}$-singularity category coincides with the left $\mathscr{Y}$-singularity category if the $\mathscr{X}$-resolution dimension of $\mathscr{Y}$ and the $\mathscr{Y}$-coresolution dimension of $\mathscr{X}$ are finite.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-07-14T14:27:49Z</published>
+    <arxiv:comment>17 pages, accepted for publication in Science China Mathematics</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Huanhuan Li</name>
+    </author>
+    <author>
+      <name>Junfu Wang</name>
+    </author>
+    <author>
+      <name>Zhaoyong Huang</name>
+    </author>
+    <arxiv:doi>10.1007/s11425-015-5094-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11425-015-5094-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.29392v1</id>
+    <title>Admissible balanced pairs over cleft extensions</title>
+    <updated>2026-11-22T11:08:36Z</updated>
+    <link href="https://arxiv.org/abs/2611.29392v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.29392v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(B, A, i, e, l)$ be a cleft extension of abelian categories such that $e$ has a right adjoint $r$. It is proved that $(C, D)$ is an admissible balanced pair in $B$ if and only if $(\operatorname{add}(lC), \operatorname{add}(rD))$ is an admissible balanced pair in $A$. When the extension is directed with respect to a finite product decomposition of $B$, the lifting of complete hereditary cotorsion pairs $(C, Y)$ and $(X, D)$ to $A$ is characterized by the vanishing of first derived functors. Under a compatibility condition, the pair of special classes $(Δ(C), \nabla(D))$ is then shown to be admissible balanced if and only if $(C, D)$ is. As an application, for rings $A, B$ and a $(B, A)$-bimodule $U$ of finite flat dimension over $A$ and finite projective dimension over $B$, the triangular matrix ring $\left(\begin{smallmatrix}A &amp; 0\\ U &amp; B\end{smallmatrix}\right)$ is left virtually Gorenstein if and only if $A$ and $B$ are.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-22T11:08:36Z</published>
+    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Junpeng Ren</name>
+    </author>
+    <author>
+      <name>Zheng-Gang Wu</name>
+    </author>
+    <author>
+      <name>Mengzhen Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.08843v1</id>
+    <title>Balanced pairs of operators and their relative index</title>
+    <updated>2016-05-28T04:28:30Z</updated>
+    <link href="https://arxiv.org/abs/1605.08843v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.08843v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that the K_1 group of a C*-algebra $A$ can be defined as homotopy classes of pairs, called balanced, of not necessarily unitary matrices over $A$ that have equal defects from being unitary. We also consider pairs of order zero pseudodifferential operators, not necessarily elliptic, with symbols being a balanced pair. A relative index is defined for such pairs of operators and it equals the topological index of the pair of their symbols.</summary>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-28T04:28:30Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="math.KT"/>
+    <author>
+      <name>Vladimir Manuilov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.09989v1</id>
+    <title>On some applications of balanced pairs and their relation with cotorsion triplets</title>
+    <updated>2018-02-27T16:09:58Z</updated>
+    <link href="https://arxiv.org/abs/1802.09989v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.09989v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Balanced pairs appear naturally in the realm of Relative Homological Algebra associated to the balance of right derived functors of the $\mathsf{Hom}$ functor. A natural source to get such pairs is by means of cotorsion triplets. In this paper we study the connection between balanced pairs and cotorsion triplets by using recent quiver representation techniques. In doing so, we find a new characterization of abelian categories having enough projectives and injectives in terms of the existence of complete hereditary cotorsion triplets. We also give a short proof of the lack of balance for derived functors of $\mathsf{Hom}$ computed by using flat resolutions which extends the one showed by Enochs in the commutative case.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-27T16:09:58Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Sergio Estrada</name>
+    </author>
+    <author>
+      <name>Marco A. Pérez</name>
+    </author>
+    <author>
+      <name>Haiyan Zhu</name>
+    </author>
+    <arxiv:doi>10.1017/S0013091519000270</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/S0013091519000270" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.01188v4</id>
+    <title>Quillen equivalence for chain homotopy categories induced by balanced pairs</title>
+    <updated>2026-04-22T05:34:29Z</updated>
+    <link href="https://arxiv.org/abs/2503.01188v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.01188v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a balanced pair $(\mathcal{X},\mathcal{Y})$ in an abelian category, we investigate when the chain homotopy categories ${\bf K}(\mathcal{X})$ and ${\bf K}(\mathcal{Y})$ are triangulated equivalent. To this end, we realize these chain homotopy categories as homotopy categories of certain model categories and give conditions that ensure the existence of a Quillen equivalence between the model categories in question. We further give applications to cotorsion triples, Gorenstein projective and Gorenstein injective modules, as well as pure projective and pure injective objects.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-03T05:27:46Z</published>
+    <arxiv:comment>24 pages</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Jiangsheng Hu</name>
+    </author>
+    <author>
+      <name>Wei Ren</name>
+    </author>
+    <author>
+      <name>Xiaoyan Yang</name>
+    </author>
+    <author>
+      <name>Hanyang You</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.31729v2</id>
+    <title>Gorenstein cotorsion pairs induced by balanced pairs</title>
+    <updated>2026-10-09T15:48:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.31729v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.31729v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(\mathcal{X},\mathcal{Y})$ be an admissible balanced pair in a locally presentable abelian category $\mathcal{A}$, and let $\mathcal{E}$ be its induced exact structure. We study the class $G(\mathcal{X})$ of cycles of two-sided complexes with terms in $\mathcal{X}$ that are both right and left $\mathcal{X}$-acyclic. If $\mathcal{X}$ is closed under direct summands and finite direct sums and is $κ$-Kaplansky for every sufficiently large regular cardinal $κ$, we prove that $(G(\mathcal{X}),G(\mathcal{X})^{\perp *})$ is a hereditary cotorsion pair relative to $\mathcal E$. For relative purity determined by finitely presented modules, we give two criteria for functorial completeness and show that relative periodic modules generate a functorially complete hereditary cotorsion pair. We also compute the relative Gorenstein objects, their right orthogonal, and explicit approximations for a family of exact structures over Dedekind domains.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-22T13:34:55Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Konstantinos Golfis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.09979v1</id>
+    <title>Balanced pairs of Cartan-Eilenberg complexes over virtually Gorenstein rings</title>
+    <updated>2026-08-03T20:33:50Z</updated>
+    <link href="https://arxiv.org/abs/2608.09979v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.09979v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let R be a ring and let Ch(R) be the category of complexes of left R-modules. We consider the C-E (Cartan-Eilenberg) exact structure on Ch(R) and show that it is an efficient exact category. We prove that if R is a left virtually Gorenstein ring, the pair (C-E(GProj),C-E(GInj)) is a C-E-admissible balanced pair. Under suitable additional hypotheses, the converse holds. We also consider the C-E version of Tate cohomology and establish C-E analogues of the Avramov-Martsinkovsky exact sequences and balance results for both Ext and Tor.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-03T20:33:50Z</published>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Sergio Estrada</name>
+    </author>
+    <author>
+      <name>Alina Iacob</name>
+    </author>
+    <author>
+      <name>Yucheng Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1302.5967v1</id>
+    <title>Antimatroids and Balanced Pairs</title>
+    <updated>2013-02-24T23:18:23Z</updated>
+    <link href="https://arxiv.org/abs/1302.5967v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1302.5967v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize the 1/3-2/3 conjecture from partially ordered sets to antimatroids: we conjecture that any antimatroid has a pair of elements x,y such that x has probability between 1/3 and 2/3 of appearing earlier than y in a uniformly random basic word of the antimatroid. We prove the conjecture for antimatroids of convex dimension two (the antimatroid-theoretic analogue of partial orders of width two), for antimatroids of height two, for antimatroids with an independent element, and for the perfect elimination antimatroids and node search antimatroids of several classes of graphs. A computer search shows that the conjecture is true for all antimatroids with at most six elements.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-02-24T23:18:23Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Order 31(1):81-99, 2014</arxiv:journal_ref>
+    <author>
+      <name>David Eppstein</name>
+    </author>
+    <arxiv:doi>10.1007/s11083-013-9289-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11083-013-9289-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.09923v1</id>
+    <title>Quark Flavor Balancing in Nuclear Collisions</title>
+    <updated>2024-08-19T11:57:55Z</updated>
+    <link href="https://arxiv.org/abs/2408.09923v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.09923v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The notion of charge balance function, originally designed to study the evolution of charge production in heavy-ion collisions, is extended to consider quark flavor balancing. This extension is considered based on simulations performed with the PYTHIA 8 event generator in the context of pp collisions at $\sqrt{s} = 13.6$ TeV but can be trivially applied to any other scenario and implemented in measurements of correlated particle production in pp, pA, and AA collisions at colliders. Correlation of selected flavor balancing pairs are examined as function of the produced charged particle multiplicity. One finds that the amplitude of the correlations increases monotonically with the number of balanced flavors and the actual flavor content of correlated particles.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-19T11:57:55Z</published>
+    <arxiv:primary_category term="hep-ph"/>
+    <author>
+      <name>Yash Patley</name>
+    </author>
+    <author>
+      <name>Basanta Nandi</name>
+    </author>
+    <author>
+      <name>Sadhana Dash</name>
+    </author>
+    <author>
+      <name>Victor Gonzalez</name>
+    </author>
+    <author>
+      <name>Claude Pruneau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1107.5626v2</id>
+    <title>The 1/3-2/3 conjecture for $N$-free ordered sets</title>
+    <updated>2012-05-20T00:27:16Z</updated>
+    <link href="https://arxiv.org/abs/1107.5626v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1107.5626v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A balanced pair in a finite ordered set $P=(V,\leq)$ is a pair $(x,y)$ of elements of $V$ such that the proportion of linear extensions of $P$ that put $x$ before $y$ is in the real interval $[1/3, 2/3]$. We prove that every finite $N$-free ordered set which is not totally ordered has a balanced pair.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-07-28T05:31:19Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Imed Zaguia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1602.00958v1</id>
+    <title>A finitedimensional version of Fredholm representations</title>
+    <updated>2016-02-02T15:02:03Z</updated>
+    <link href="https://arxiv.org/abs/1602.00958v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.00958v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider pairs of maps from a discrete group to the unitary group. The deficiencies of these maps from being homomorphisms may be great, but if they are close to each other then we call such pairs balanced. We show that balanced pairs determine elements in the K-theory group of the classifying space of the discrete group. We also show that a Fredholm representation determines balanced pairs.</summary>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-02-02T15:02:03Z</published>
+    <arxiv:comment>7 pages</arxiv:comment>
+    <arxiv:primary_category term="math.KT"/>
+    <author>
+      <name>V. Manuilov</name>
+    </author>
+    <arxiv:doi>10.1134/S1061920816020072</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S1061920816020072" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.00496v3</id>
+    <title>Fixed lines in a non-Hermitian Kitaev chain with spatially balanced pairing processes</title>
+    <updated>2023-09-22T23:10:56Z</updated>
+    <link href="https://arxiv.org/abs/2305.00496v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.00496v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Exact solutions for non-Hermitian quantum many-body systems are rare but may provide valuable insights into the interplay between Hermitian and non-Hermitian components. We report our investigation of a non-Hermitian variant of a p-wave Kitaev chain by introducing staggered imbalanced pair creation and annihilation terms. We find that there exists a fixed line in the phase diagram, at which the ground state remains unchanged in the presence of non-Hermitian term under the periodic boundary condition for a finite system. This allows the constancy of the topological index in the process of varying the balance strength at arbitrary rate, exhibiting the robustness of the topology for non-Hermitian Kitaev chain under time-dependent perturbations. The underlying mechanism is investigated through the equivalent quantum spin system obtained by the Jordan-Wigner transformation for infinite chain. In addition, the exact solution shows that a resonant non-Hermitian impurity can induce a pair of zero modes in the corresponding Majorana lattice, which asymptotically approach the edge modes in the thermodynamic limit, manifesting the bulk-boundary correspondence. Numerical simulation is performed for the quench dynamics for the systems with slight deviation from the fixed line to show the stability region in time. This work reveals the interplay between the pair creation and annihilation pairing processes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-30T14:41:42Z</published>
+    <arxiv:comment>9 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. B 108, 125121 (2023)</arxiv:journal_ref>
+    <author>
+      <name>Y. B. Shi</name>
+    </author>
+    <author>
+      <name>Z. Song</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevB.108.125121</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevB.108.125121" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.11456v2</id>
+    <title>Balanced notation for $τ$-rigid pairs</title>
+    <updated>2026-08-10T07:27:05Z</updated>
+    <link href="https://arxiv.org/abs/2607.11456v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11456v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a new notation for $τ$-rigid pairs called ``balanced pairs''. The notation $\frac AB$ allows for simplification of some formulas, for example the Jasso category and its dual. Using this balanced notation we show that the $g$-vector $g(\frac AB)$ has nice geometric and algebraic implications: It defines ``lower'' and ``upper'' chambers and we prove that this corresponds to generalized Bongartz and co-Bongartz completions of balanced pairs. We also show that the balanced notation agrees the wall labels for the semi-invariant picture in the hereditary case and, in the general case, we describe the relation between balanced notation and the wall labels.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-13T12:06:30Z</published>
+    <arxiv:comment>37 pages, 10 figures. The idea behind this paper was presented at the 2021 Workshop on Cluster Algebras and Related Topics at the Morningside Center for Mathematics at CAS in Beijing, August 2021. v2: added details and theorems. Submitted to Axioms Journal</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Kiyoshi Igusa</name>
+    </author>
+    <author>
+      <name>Gordana Todorov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.04985v2</id>
+    <title>On the $1/3-2/3$ Conjecture</title>
+    <updated>2018-01-31T20:15:22Z</updated>
+    <link href="https://arxiv.org/abs/1706.04985v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.04985v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(P,\leq)$ be a finite poset (partially ordered set), where $P$ has cardinality $n$. Consider linear extensions of $P$ as permutations $x_1x_2\cdots x_n$ in one-line notation. For distinct elements $x,y\in P$, we define $\mathbb{P}(x\prec y)$ to be the proportion of linear extensions of $P$ in which $x$ comes before $y$. For $0\leq α\leq \frac{1}{2}$, we say $(x,y)$ is an $α$-balanced pair if $α\leq \mathbb{P}(x\prec y) \leq 1-α.$ The $1/3-2/3$ Conjecture states that every finite partially ordered set which is not a chain has a $1/3$-balanced pair. We make progress on this conjecture by showing that it holds for certain families of posets. These include lattices such as the Boolean, set partition, and subspace lattices; partial orders that arise from a Young diagram; and some partial orders of dimension $2$. We also consider various posets which satisfy the stronger condition of having a $1/2$-balanced pair. For example, this happens when the poset has an automorphism with a cycle of length $2$. Various questions for future research are posed.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-15T17:38:48Z</published>
+    <arxiv:comment>V2 is revised to reflect referee's comments, notation change in Prop 3.4, other typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Emily J. Olson</name>
+    </author>
+    <author>
+      <name>Bruce E. Sagan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.3584v1</id>
+    <title>Matching for balance, pairing for heterogeneity in an observational study of the effectiveness of for-profit and not-for-profit high schools in Chile</title>
+    <updated>2014-04-14T14:01:42Z</updated>
+    <link href="https://arxiv.org/abs/1404.3584v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.3584v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conventionally, the construction of a pair-matched sample selects treated and control units and pairs them in a single step with a view to balancing observed covariates $\mathbf{x}$ and reducing the heterogeneity or dispersion of treated-minus-control response differences, $Y$. In contrast, the method of cardinality matching developed here first selects the maximum number of units subject to covariate balance constraints and, with a balanced sample for $\mathbf{x}$ in hand, then separately pairs the units to minimize heterogeneity in $Y$. Reduced heterogeneity of pair differences in responses $Y$ is known to reduce sensitivity to unmeasured biases, so one might hope that cardinality matching would succeed at both tasks, balancing $\mathbf{x}$, stabilizing $Y$. We use cardinality matching in an observational study of the effectiveness of for-profit and not-for-profit private high schools in Chile - a controversial subject in Chile - focusing on students who were in government run primary schools in 2004 but then switched to private high schools. By pairing to minimize heterogeneity in a cardinality match that has balanced covariates, a meaningful reduction in sensitivity to unmeasured biases is obtained.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-14T14:01:42Z</published>
+    <arxiv:comment>Published in at http://dx.doi.org/10.1214/13-AOAS713 the Annals of Applied Statistics (http://www.imstat.org/aoas/) by the Institute of Mathematical Statistics (http://www.imstat.org)</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <arxiv:journal_ref>Annals of Applied Statistics 2014, Vol. 8, No. 1, 204-231</arxiv:journal_ref>
+    <author>
+      <name>José R. Zubizarreta</name>
+    </author>
+    <author>
+      <name>Ricardo D. Paredes</name>
+    </author>
+    <author>
+      <name>Paul R. Rosenbaum</name>
+    </author>
+    <arxiv:doi>10.1214/13-AOAS713</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1214/13-AOAS713" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1410.6229v2</id>
+    <title>Symmetric intersections of Rauzy fractals</title>
+    <updated>2015-02-25T19:32:29Z</updated>
+    <link href="https://arxiv.org/abs/1410.6229v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1410.6229v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article we study symmetric subsets of Rauzy fractals of unimodular irreducible Pisot substitutions. The symmetry considered is reflection through the origin. Given an unimodular irreducible Pisot substitution, we consider the intersection of its Rauzy fractal with the Rauzy fractal of the reverse substitution. This set is symmetric and it is obtained by the balanced pair algorithm associated with both substitutions.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-10-23T02:43:49Z</published>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Tarek Sellami</name>
+    </author>
+    <author>
+      <name>Víctor F. Sirvent</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1610.00809v3</id>
+    <title>The 1/3-2/3 Conjecture for ordered sets whose cover graph is a forest</title>
+    <updated>2017-06-18T19:05:22Z</updated>
+    <link href="https://arxiv.org/abs/1610.00809v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.00809v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A balanced pair in an ordered set $P=(V,\leq)$ is a pair $(x,y)$ of elements of $V$ such that the proportion of linear extensions of $P$ that put $x$ before $y$ is in the real interval $[1/3, 2/3]$. We define the notion of a good pair and claim any ordered set that has a good pair will satisfy the conjecture and furthermore every ordered set which is not totally ordered and has a forest as its cover graph has a good pair.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-04T00:52:34Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Imed Zaguia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.38996v1</id>
+    <title>Graftings and cograftings for species</title>
+    <updated>2026-10-28T22:23:13Z</updated>
+    <link href="https://arxiv.org/abs/2610.38996v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.38996v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce graftings and cograftings for vector species, modelled on the elementary operations of adjoining and deleting a root in a rooted forest. We relate these maps to operads, up and down operators, and obtain nontrivial balanced pairs, admitting pair of creation/annihilation operators with commuting relations. We establish universal properties for the species of rooted forests. Using Fock functors, we recover the classical Connes--Kreimer Hopf algebra, its noncommutative planar analogue, and Foissy's $q$-infinitesimal Hopf algebra.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-28T22:23:13Z</published>
+    <arxiv:comment>45 pages, 13 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Pierre Clavier</name>
+    </author>
+    <author>
+      <name>Yannic Vargas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.20198v2</id>
+    <title>Two-particle number and transverse momentum balance function with event topology in pp collisions at $\sqrt{s}=13$ TeV</title>
+    <updated>2026-08-24T13:29:47Z</updated>
+    <link href="https://arxiv.org/abs/2508.20198v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.20198v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The first study of charge-dependent two-particle differential number ($B$) and momentum balance functions ($P_{2}^{CD}$) with respect to an event shape variable, transverse spherocity, is reported. Results are presented from PYTHIA8 and EPOS-LHC model calculations in proton-proton (pp) collisions at $\sqrt{s} = 13$ TeV. To distinguish between back-to-back jet-like topologies and isotropic events, low and high transverse spherocity values are chosen. The correlation functions are measured as a function of averaged charged-particle multiplicity ($\langle N_{ch}\rangle$) in relative pseudorapidity ($Δη$) and relative azimuthal angle ($Δφ$) with $|η| &lt; 2.4$ and $0.2 &lt; p_{\rm {T}} &lt; 2.0$ GeV. A narrowing of the balance function width is observed in $Δη$ and $Δφ$ from low- to high-multiplicity collisions. Wider balance functions are found in isotropic events as compared to jet-like events. However, for the momentum correlations, a nearly flat dependence is observed with $\langle N_{ch}\rangle$. This study investigates charge conservation mechanisms and their correlations for events classified with jet-like and isotropic topologies. To isolate medium-driven effects, we compare EPOS-LHC with its hydrodynamic core enabled and disabled and observed narrowing patterns in $B$ and $P_{2}^{CD}$ as a quantitative handle on radial-flow-induced localization of charge-balancing pairs.</summary>
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-27T18:22:19Z</published>
+    <arxiv:comment>15 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-ex"/>
+    <author>
+      <name>Subash Chandra Behera</name>
+    </author>
+    <author>
+      <name>Arvind Khuntia</name>
+    </author>
+    <arxiv:doi>10.1103/xfgy-dmmb</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/xfgy-dmmb" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00457v1</id>
+    <title>Bilateral Christoffel-Geronimus-Uvarov formulas for mixed-type orthogonality on algebraic supports</title>
+    <updated>2026-10-30T23:19:28Z</updated>
+    <link href="https://arxiv.org/abs/2611.00457v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.00457v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Christoffel-type determinant formulas construct both normalized polynomial families and their reproducing kernel for mixed-type orthogonality in several variables after independent rational matrix transformations on the two arguments. The pairing may have a rectangular matrix of functionals, with separate degree bounds on each component, and may be supported on an algebraic variety. The reduced matrices are calculated from the original biorthogonal polynomials, rational moments, polynomial division and the masses left free by division; their nonvanishing determinants characterize existence and uniqueness. For measure pairings the rational data are expressed by Cauchy and multivariate Fantappie transforms. Exact dimension counts incorporate the four matrix factors and the relations of the support. For normal degree-ordered original families and fixed factors, when the component degrees on each side differ by a bounded amount and the normalization dimension grows at most like one degree layer, the resulting orders are bounded on curves and grow at most linearly on surfaces. For pairings allowing scalar factors to move between arguments, called balanced pairings, an exact obstruction determines whether a bilateral mass decomposes into unilateral masses when the denominators act injectively. Residue duality provides coordinates for division and mass quotients on integral curves, including singular points, and on the finite surface quotients specified here. Explicit singular-curve families retain nondegenerate residue pairings as denominator zeros coalesce. Positive congruences admit a further reduction by orthogonal projection, while balanced pairings give simultaneous intertwining identities for all coordinate multiplication matrices.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-30T23:19:28Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Manuel Mañas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.12140v3</id>
+    <title>Balanced systems for $\mathrm{Hom}$</title>
+    <updated>2024-01-26T17:32:19Z</updated>
+    <link href="https://arxiv.org/abs/2203.12140v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.12140v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>From the notion of (co)generator in relative homological algebra, we present the concept of finite balanced system $[(\mathcal{X} , ω); (ν, \mathcal{Y})]$ as a tool to induce balanced pairs $(\mathcal{X} , \mathcal{Y} )$ for the $\mathrm{Hom}$ functor with domain determined by the finiteness of homological dimensions relative to $\mathcal{X}$ and $\mathcal{Y}$.
+  This approach to balance will cover several well known ambients where right derived functors of $\mathrm{Hom}$ are obtained relative to certain classes of objects in an abelian category, such as Gorenstein projective and injective modules and chain complexes, Gorenstein modules relative to Auslander and Bass classes, among others.</summary>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-23T02:16:16Z</published>
+    <arxiv:primary_category term="math.CT"/>
+    <author>
+      <name>Víctor Becerril</name>
+    </author>
+    <author>
+      <name>Octavio Mendoza</name>
+    </author>
+    <author>
+      <name>Marco A. Pérez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.05766v1</id>
+    <title>Learning to Count Objects in Natural Images for Visual Question Answering</title>
+    <updated>2018-02-15T21:16:59Z</updated>
+    <link href="https://arxiv.org/abs/1802.05766v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.05766v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual Question Answering (VQA) models have struggled with counting objects in natural images so far. We identify a fundamental problem due to soft attention in these models as a cause. To circumvent this problem, we propose a neural network component that allows robust counting from object proposals. Experiments on a toy task show the effectiveness of this component and we obtain state-of-the-art accuracy on the number category of the VQA v2 dataset without negatively affecting other categories, even outperforming ensemble models with our single model. On a difficult balanced pair metric, the component gives a substantial improvement in counting over a strong baseline by 6.6%.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-15T21:16:59Z</published>
+    <arxiv:comment>Published in ICLR 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yan Zhang</name>
+    </author>
+    <author>
+      <name>Jonathon Hare</name>
+    </author>
+    <author>
+      <name>Adam Prügel-Bennett</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.11954v1</id>
+    <title>Cutting and Gluing Surfaces</title>
+    <updated>2019-10-25T22:18:16Z</updated>
+    <link href="https://arxiv.org/abs/1910.11954v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.11954v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We start with a disk with $2n$ vertices along its boundary where pairs of vertices are connected with $n$ strips with certain restrictions. This forms a {\it pairing}. To relate two pairings, we define an operator called a cut-and-glue operation. We show that this operation does not change an invariant of pairings known as the {\it signature.} Pairings with a signature of $0$ are special because they are closely related to a topological construction through cut and glue operations that have other applications in topology. We prove that all balanced pairings for a fixed $n$ are connected on a surface with any number of boundary components. As a topological application, combined with works of Li, this shows that a properly embedded surface induces a well-defined grading on the sutured monopole Floer homology defined by Kronheimer and Mrowka.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-25T22:18:16Z</published>
+    <arxiv:comment>24 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="math.GT"/>
+    <author>
+      <name>Nithin Kavi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.17713v1</id>
+    <title>Distance-Based Hierarchical Cutting of Complex Networks with Non-Preferential and Preferential Choice of Seeds</title>
+    <updated>2024-03-26T13:59:42Z</updated>
+    <link href="https://arxiv.org/abs/2403.17713v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.17713v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graphs and complex networks can be successively separated into connected components associated to respective seed nodes, therefore establishing a respective hierarchical organization. In the present work, we study the properties of the hierarchical structure implied by distance-based cutting of Erdős-Rényi, Barabási-Albert, and a specific geometric network. Two main situations are considered regarding the choice of the seeds: non-preferential and preferential to the respective node degree. Among the obtained findings, we have the tendency of geometrical networks yielding more balanced pairs of connected components along the network progressive separation, presenting little chaining effects, followed by the Erdős-Rényi and Barabási-Albert types of networks. The choice of seeds preferential to the node degree tended to enhance the balance of the connected components in the case of the geometrical networks.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-26T13:59:42Z</published>
+    <arxiv:comment>15 pages and 9 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <author>
+      <name>Alexandre Benatti</name>
+    </author>
+    <author>
+      <name>Luciano da F. Costa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.00034v1</id>
+    <title>Near-Balanced Incomplete Block Designs with An Application to Poster Competitions</title>
+    <updated>2018-05-31T18:14:20Z</updated>
+    <link href="https://arxiv.org/abs/1806.00034v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.00034v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Judging scholarly posters creates a challenge to assign the judges efficiently. If there are many posters and few reviews per judge, the commonly used Balanced Incomplete Block Design is not a feasible option. An additional challenge is an unknown number of judges before the event. We propose two connected near-balanced incomplete block designs that both satisfy the requirements of our setting: one that generates a connected assignment and balances the treatments and another one that further balances pairs of treatments. We describe both fixed and random effects models to estimate the population marginal means of the poster scores and rationalize the use of the random effects model. We evaluate the estimation accuracy and efficiency, especially the winning chance of the truly best posters, of the two designs in comparison with a random assignment via simulation studies. The two proposed designs both demonstrate accuracy and efficiency gains over the random assignment.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-31T18:14:20Z</published>
+    <arxiv:comment>14 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Xiaoyue Niu</name>
+    </author>
+    <author>
+      <name>James L. Rosenberger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.16294v1</id>
+    <title>Models for chain homotopy category of relative acyclic complexes</title>
+    <updated>2025-10-18T01:38:38Z</updated>
+    <link href="https://arxiv.org/abs/2510.16294v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.16294v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(\mathcal{X}, \mathcal{Y})$ be a balanced pair in an abelian category $\mathcal{A}$. Denote by ${\bf K}_{\mathcal{E}\text{-}{\rm ac}}(\mathcal{X})$ the chain homotopy category of right $\mathcal{X}$-acyclic complexes with all items in $\mathcal{X}$, and dually by ${\bf K}_{\mathcal{E}\text{-}{\rm ac}}(\mathcal{Y})$ the chain homotopy category of left $\mathcal{Y}$-acyclic complexes with all items in $\mathcal{Y}$. We establish realizations of ${\bf K}_{\mathcal{E}\text{-}{\rm ac}}(\mathcal{X})$ and ${\bf K}_{\mathcal{E}\text{-}{\rm ac}}(\mathcal{Y})$ as homotopy categories of model categories under mild conditions. Consequently, we obtain relative versions of recollements of Krause and Neeman-Murfet. We further give applications to Gorenstein projective and Gorenstein injective modules.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-18T01:38:38Z</published>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Jiangsheng Hu</name>
+    </author>
+    <author>
+      <name>Wei Ren</name>
+    </author>
+    <author>
+      <name>Xiaoyan Yang</name>
+    </author>
+    <author>
+      <name>Hanyang You</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.12955v3</id>
+    <title>Gorenstein $\mathrm{FP}_n$-flat modules and weak global dimensions</title>
+    <updated>2024-12-04T19:50:37Z</updated>
+    <link href="https://arxiv.org/abs/2303.12955v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.12955v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we characterize the relative Gorenstein weak global dimension of the generalized Gorenstein $\mathrm{FP}_n$-flat $R$-modules and Projective Coresolved $\mathrm{FP}_n$-flat $R$-modules recently studied by S. Estrada, A. Iacob, and M. A. Pérez. As application we prove that the weak global dimension that comes from the Gorenstein $\mathrm{FP}_n$-flat modules is finite over a Gorenstein $n$-coherent ring and coincide with the flat dimension of the right $\mathrm{FP}_n$-injective $R$-modules. This result extends the known for Gorenstein flat modules over Iwanaga-Gorenstein and Ding-Chen rings. We also show that there is a close relationship between the global dimensions of the generalized Gorenstein $\mathrm{FP}_n$-projectives and $\mathrm{FP}_n$-injectives and the relative Gorenstein weak global dimension presented here, obtaining in the process a balanced pair.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-22T23:34:27Z</published>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Víctor Becerril</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1510.07098v1</id>
+    <title>Applications of Exact Structures in Abelian Categories</title>
+    <updated>2015-10-24T01:27:57Z</updated>
+    <link href="https://arxiv.org/abs/1510.07098v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1510.07098v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In an abelian category $\mathscr{A}$ with small ${\rm Ext}$ groups, we show that there exists a one-to-one correspondence between any two of the following: balanced pairs, subfunctors $\mathcal{F}$ of ${\rm Ext}^{1}_{\mathscr{A}}(-,-)$ such that $\mathscr{A}$ has enough $\mathcal{F}$-projectives and enough $\mathcal{F}$-injectives and Quillen exact structures $\mathcal{E}$ with enough $\mathcal{E}$-projectives and enough $\mathcal{E}$-injectives. In this case, we get a strengthened version of the translation of the Wakamatsu lemma to the exact context, and also prove that subcategories which are $\mathcal{E}$-resolving and epimorphic precovering with kernels in their right $\mathcal{E}$-orthogonal class and subcategories which are $\mathcal{E}$-coresolving and monomorphic preenveloping with cokernels in their left $\mathcal{E}$-orthogonal class are determined by each other. Then we apply these results to construct some (pre)enveloping and (pre)covering classes and complete hereditary $\mathcal{E}$-cotorsion pairs in the module category.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-10-24T01:27:57Z</published>
+    <arxiv:comment>15 pages, accepted for publication in Publicationes Mathematicae Debrecen</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Junfu Wang</name>
+    </author>
+    <author>
+      <name>Zhaoyong Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.19062v1</id>
+    <title>Log-optimal two-sample testing by betting</title>
+    <updated>2026-11-14T01:14:21Z</updated>
+    <link href="https://arxiv.org/abs/2611.19062v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.19062v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For each standard Borel observation space, we construct a single anytime-valid two-sample procedure that is asymptotically log-optimal for every pair of unknown probability laws and every limiting ratio of diverging sample sizes, including zero and infinity. For independent balanced pairs, the optimal log-wealth rate is $2\JS(P,Q)$, where $\JS$ is the Jensen--Shannon divergence. Unequal sizes yield weighted Jensen--Shannon information and the one-sample limit $\log W(n_1,n_2)/n_2\to\KL(Q\|P)$ when $n_1/n_2\to\infty$. Refining finite partitions and logarithmic-loss learning with measurable characteristic kernels provide universal constructions. Our main contribution is the generality of our construction, and its connections to classical batch efficiency notions. Practical implementations allow continuous classifier fine-tuning, as demonstrated on finite alphabets, Gaussian data, and handwritten digits.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-14T01:14:21Z</published>
+    <arxiv:comment>55pgs</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Aaditya Ramdas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.29045v1</id>
+    <title>HumanCentric-Scenes-AI: A Human-Curated Multimodal Dataset of AI-Generated Human-Centric Scenes Across Surveillance, Occupational Portraits, AI-Edited Images, and Short-Form Video</title>
+    <updated>2026-10-21T01:20:14Z</updated>
+    <link href="https://arxiv.org/abs/2610.29045v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.29045v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce HumanCentric-Scenes-AI, a human-curated dataset of 296 AI-generated stimuli that depict people across four contexts in which people encounter AI-generated media. The Surveillance subset contains 85 AI-generated CCTV-style images. The Occupations subset contains 128 AI-generated occupational portraits in a balanced paired design covering 64 occupations with one female and one male version of each. The AI-edited subset contains 27 real photographs in which a region was altered or replaced by a generative model. The Video subset contains 56 AI-generated short videos. We curated the images and videos manually over multiple rounds to make them as photorealistic as possible. For each stimulus we release the file, the generation prompt where recorded, and per-stimulus metadata. We report depicted-gender distributions from an initial set of 134 generations without a specified gender and compare them with U.S. Bureau of Labor Statistics occupational gender shares. We report edit-region size and its association with zero-shot detection difficulty for the AI-edited subset. We report image-quality distributions for the Surveillance subset and subject-category coverage for the Video subset. HumanCentric-Scenes-AI is intended first for human-perception research, and also for calibration of AI-detection classifiers and bias analysis of generative models.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-21T01:20:14Z</published>
+    <arxiv:comment>14 pages, 3 figures, 10 tables. Dataset: https://huggingface.co/datasets/Nima0Kamali/humancentric-scenes-ai</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Nima Kamali</name>
+    </author>
+    <author>
+      <name>Sana Nasiri</name>
+    </author>
+    <author>
+      <name>Negar Kamali</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.00412v1</id>
+    <title>Spectral Singularities in the TE and TM modes of a PT-Symmetric Slab System: Optimal conditions for realizing a CPA-Laser</title>
+    <updated>2016-05-30T16:15:27Z</updated>
+    <link href="https://arxiv.org/abs/1606.00412v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.00412v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Among the interesting outcomes of the study of the physical applications of spectral singularities in PT-symmetric optical systems is the discovery of CPA-lasers. These are devices that act both as a threshold laser and a coherent perfect absorber (CPA) for the same values of their physical parameters. Unlike a homogeneous slab that is made to act as a CPA, a slab CPA-laser would absorb the incident waves coming from the left and right of the device provided that they have appropriate intensity and phase contrasts. We provide a comprehensive study of one of the simplest experimentally accessible examples of a CPA-laser, namely a PT-symmetric optical slab system consisting of a balanced pair of adjacent or separated gain and loss components. In particular, we give a closed form expression describing the spectral singularities of the system which correspond to its CPA-laser configurations. We determine the intensity and phase contrasts for the TE and TM waves that are emitted (absorbed) whenever the slab acts as a laser (CPA). We also investigate the behavior of the time-averaged energy density and Poynting vector for these waves. This is necessary for determining the optimal values of the physical parameters of the system that make it act as a CPA-laser. These turn out to correspond to situations where the separation distance $s$ between the gain and loss layers is an odd multiple of a characteristic length scale $s_0$. A curious by-product of our study is that, except for the cases where $s$ is an even integer multiple of $s_0$, there is a critical angle of polarization beyond which the energy of the waves emitted from the lossy layer can be larger than the energy of those emitted from the gain layer.</summary>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-30T16:15:27Z</published>
+    <arxiv:comment>28 pages, 6 tables, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.optics"/>
+    <arxiv:journal_ref>Ann. Phys. (NY) 375, 265-287 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Ali Mostafazadeh</name>
+    </author>
+    <author>
+      <name>Mustafa Sarisaman</name>
+    </author>
+    <arxiv:doi>10.1016/j.aop.2016.09.008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.aop.2016.09.008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/9705108v1</id>
+    <title>Self-Consistent Thermal Accretion Disk Corona Models for Compact Objects: I. Properties of the Corona and the Spectrum of Escaping Radiation</title>
+    <updated>1997-05-14T18:14:30Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/9705108v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/9705108v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We present the properties of accretion disk corona (ADC) models, where the radiation field, the temperature, and the total opacity of the corona are determined self-consistently. We use a non-linear Monte Carlo code to perform the calculations. As an example, we discuss models where the corona is situated above and below a cold accretion disk with a plane-parallel (slab) geometry, similar to the model of Haardt and Maraschi. By Comptonizing the soft radiation emitted by the accretion disk, the corona is responsible for producing the high-energy component of the escaping radiation. Our models include the reprocessing of radiation in the accretion disk. Here, the photons either are Compton reflected or photo-absorbed, giving rise to fluorescent line emission and thermal emission. The self-consistent coronal temperature is determined by balancing heating (due to viscous energy dissipation) with Compton cooling, determined using the fully relativistic, angle-dependent cross-sections. The total opacity is found by balancing pair productions with annihilations. We find that, for a disk temperature kT_bb \lta 200 eV, these coronae are unable to have a self-consistent temperature higher than \sim 120 keV if the total optical depth is \gta 0.2, regardless of the compactness parameter of the corona and the seed opacity. This limitation corresponds to the angle-averaged spectrum of escaping radiation having a photon index \gta 1.8 within the 5 keV - 30 keV band. Finally, all models that have reprocessing features also predict a large thermal excess at lower energies. These constraints make explaining the X-ray spectra of persistent black hole candidates with ADC models very problematic.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1997-05-14T18:14:30Z</published>
+    <arxiv:comment>15 pages, Latex, 9 .eps figures, uses emulateapj.sty (included). To be published in ApJ, October 1, 1997, Vol. 487</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <author>
+      <name>James B. Dove</name>
+      <arxiv:affiliation>JILA, Boulder, CO</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jorn Wilms</name>
+      <arxiv:affiliation>Institute for Astronomy and Astrophysics, Tuebingen, Germany</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mitchell C. Begelman</name>
+      <arxiv:affiliation>JILA, Boulder, CO</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1086/304632</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1086/304632" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.33424v1</id>
+    <title>The Analytical Investigation of Inductor-Coupled Mixers</title>
+    <updated>2026-10-24T03:39:44Z</updated>
+    <link href="https://arxiv.org/abs/2610.33424v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.33424v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inductor- and transformer-coupled balanced mixers are usually analyzed with switching approximations, conversion matrices, harmonic balance, or circuit simulation. This paper instead derives their loaded quasistatic equations from the device laws, keeping the transformer ratios, reflected load, bias, and the connections that set the IF common mode. The functions needed to solve these equations are surprisingly varied. A Shockley single-balanced pair is solved by the principal Lambert function $W_0$ under a quantified one-diode-dominance condition. The double-balanced ring has a unique loaded solution that reduces to an exact inverse-hyperbolic-tangent form only for an open IF port. Vacuum diodes and triodes lead to Cardano cubics and structured sextics, whereas depletion JFET/MESFET crossbars need only square roots. Bilateral MOS channels give piecewise quadratics in strong inversion, or a Ferrari quartic when the IF winding floats. In weak inversion they give an exact $W_0$, the real $r$-Lambert function, or the inverse of $\sinh x+ρx$, depending on topology and IF connection. In matched BJT and HBT Gilbert cells, equal emitter resistors turn the hyperbolic-tangent current steering into an exact $r$-Lambert function. Fourier projection brings in Beta/Gamma, modified Bessel, and complete elliptic functions. We checked the equations against 37 LTspice simulations using seven independent Python programs. In the 12 primary comparisons, which implement the assumed device laws exactly, every RMS waveform error was below 0.017% of the analytical RMS value; built-in and vendor device models were examined separately. Two design examples show how the closed forms size a thermionic IF load and a Gilbert-cell tail current without parameter sweeps.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-24T03:39:44Z</published>
+    <arxiv:comment>32 pages, 7 figures. Data and code: https://doi.org/10.5281/zenodo.23608384</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Arash Ghasemi</name>
+      <arxiv:affiliation>Sumer Analog LLC, Knoxville, USA</arxiv:affiliation>
+      <arxiv:affiliation>University of Tennessee System, USA</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.18508v1</id>
+    <title>Style over Substance: A Shortcut Audit of Emotion-Description Preference Evaluation</title>
+    <updated>2026-07-20T21:05:08Z</updated>
+    <link href="https://arxiv.org/abs/2607.18508v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18508v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Preference over model-generated emotion descriptions is emerging as a standard evaluation metric for multimodal emotion understanding, exemplified by the MER2026 MER-Prefer track on EmoPrefer. Such benchmarks assume that predicting the preferred description requires grounded cross-modal understanding of the video. We conduct a systematic shortcut audit of EmoPrefer using content-blind probes. A simple logistic regression using only description length and generator identity, without processing the text, video, or audio, performs comparably to LoRA-finetuned 7B text and audio-visual judges (65.8 versus 66.8 WAF on EmoPrefer-V2). Generator identity is recoverable from description text with 99.5 percent accuracy, every candidate pair contrasts two distinct generators, and the human preference labels agree with a fold-exclusive per-generator win-rate prior on 66 percent of the evaluated pairs. When the human label conflicts with this prior, trained judges still follow the style prior on 63 to 80 percent of the pairs. On a length-matched subset that neutralizes verbosity bias, the tested media configurations yield no statistically significant improvement, while an ODIN-inspired diagnostic that decouples the style shortcut leaves its content head near chance. These results do not imply that human preferences are inherently stylistic or that the descriptions contain no emotional information. Instead, they show that the current scores can be reached without verifying either description against the video. We recommend source-balanced pairing, strict length control, counter-stereotypical sliced reporting, and multi-annotator consensus for future cross-generator evaluations. Code is available at https://github.com/jiabingyang01/EmoPrefer-Audit.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-20T21:05:08Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiabing Yang</name>
+    </author>
+    <author>
+      <name>Yixiang Chen</name>
+    </author>
+    <author>
+      <name>Yuan Xu</name>
+    </author>
+    <author>
+      <name>Qisen Ma</name>
+    </author>
+    <author>
+      <name>Tao Yu</name>
+    </author>
+    <author>
+      <name>Peiyan Li</name>
+    </author>
+    <author>
+      <name>Yingda Li</name>
+    </author>
+    <author>
+      <name>Yan Huang</name>
+    </author>
+    <author>
+      <name>Liang Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.08298v1</id>
+    <title>Knots, black holes, databases, and birthdays: Collision entropy of knot invariants</title>
+    <updated>2026-09-08T06:13:30Z</updated>
+    <link href="https://arxiv.org/abs/2609.08298v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.08298v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A knot invariant is a fingerprint shared by equivalent knots: unequal values certify inequivalence, while equal values may conceal different knots. Under two rooted random-diagram models, we prove that the incomplete normalized Alexander polynomial separates random pairs but collides in a growing database. If $D_n$ and $D_n'$ are independent $n$-crossing diagrams, then $\Pr\{Δ_{K(D_n)}=Δ_{K(D_n')}\}=O(n^{-1/2})$, and every fixed normalized Alexander polynomial is exponentially rare. With exponentially high probability, the diagram shadow contains linearly many disjoint opened-trefoil slots. Conditional on the shadow and exterior crossing signs, their indicators are independent Bernoulli$(1/4)$ variables whose sum is a binomial coordinate in the $3$-adic determinant valuation. Consequently, $\sup_{a\geq 1}\Pr\{\det K(D_n)=a\}=O(n^{-1/2})$. For a discrete invariant $I$, let $α_n(I)=\Pr\{I(D_n)=I(D_n')\}$. Its collision entropy is $H_2(I(D_n))=-\logα_n(I)$. An independent sample of size $M$ has $\binom{M}{2}α_n(I)$ colliding pairs on average and birthday scale $α_n(I)^{-1/2}$. If $M_n^2α_n(I)\to\infty$, a repeated value occurs with probability tending to one even when $α_n(I)\to0$. For the determinant, $M=o(n^{1/4})$ suffices for collision freedom with high probability; a matching lower bound is open. We also give exact finite-population formulas for fixed censuses, calculate the expected cost of invariant cascades, and relate collision probability to the frequency of calls to a complete equivalence procedure. On a balanced pair-classification benchmark, the normalized-Alexander rule has balanced accuracy $1-O(n^{-1/2})$ but cannot distinguish inequivalent pairs in one fiber.</summary>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-08T06:13:30Z</published>
+    <arxiv:comment>12 pages, 2 figures. This arXiv version contains the main article only</arxiv:comment>
+    <arxiv:primary_category term="math.GT"/>
+    <author>
+      <name>Pedro Olivares-Sánchez</name>
+    </author>
+    <author>
+      <name>Edison Jessie Vázquez Gordillo</name>
+    </author>
+    <author>
+      <name>Radmila Sazdanović</name>
+    </author>
+    <author>
+      <name>Carlos Alfonso Ruiz Guido</name>
+    </author>
+    <author>
+      <name>Aldo Guzmán-Sáenz</name>
+    </author>
+    <author>
+      <name>Renato Osvaldo Salmerón-García</name>
+    </author>
+    <author>
+      <name>Ramiro López-Vázquez</name>
+    </author>
+    <author>
+      <name>Ernesto Lupercio</name>
+    </author>
+  </entry>
+</feed>

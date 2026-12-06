@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/R7BZU3WsesGohUtMxvIxCmXS1wQ</id>
+  <title>arXiv Query: search_query=all:"linear extensions" AND all:"balance constant"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:24:41Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22linear+extensions%22+AND+all:%22balance+constant%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1709.05753v2</id>
+    <title>A Family of Partially Ordered Sets with Small Balance Constant</title>
+    <updated>2021-10-18T00:04:55Z</updated>
+    <link href="https://arxiv.org/abs/1709.05753v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.05753v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a finite poset $\mathcal P$ and two distinct elements $x$ and $y$, we let $\operatorname{pr}_{\mathcal P}(x \prec y)$ denote the fraction of linear extensions of $\mathcal P$ in which $x$ precedes $y$. The balance constant $δ(\mathcal P)$ of $\mathcal P$ is then defined by \[ δ(\mathcal P) = \max_{x \neq y \in \mathcal P} \min \left\{ \operatorname{pr}_{\mathcal P}(x \prec y), \operatorname{pr}_{\mathcal P}(y \prec x) \right\}. \] The $1/3$-$2/3$ conjecture asserts that $δ(\mathcal P) \ge \frac13$ whenever $\mathcal P$ is not a chain, but except from certain trivial examples it is not known when equality occurs, or even if balance constants can approach $1/3$.
+  In this paper we make some progress on the conjecture by exhibiting a sequence of posets with balance constants approaching $\frac{1}{32}(93-\sqrt{6697}) \approx 0.3488999$, answering a question of Brightwell. These provide smaller balance constants than any other known nontrivial family.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-18T02:54:23Z</published>
+    <arxiv:comment>11 pages, 4 figures. Latest version fixed a small typo reported by A Gudibanda in July 2017, and is otherwise unchanged</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Electr. J. Comb., 2018, 25: P4.43</arxiv:journal_ref>
+    <author>
+      <name>Evan Chen</name>
+    </author>
+    <arxiv:doi>10.37236/7337</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.37236/7337" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.09719v2</id>
+    <title>Balance constants for Coxeter groups</title>
+    <updated>2023-08-09T20:26:15Z</updated>
+    <link href="https://arxiv.org/abs/2005.09719v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.09719v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The $1/3$-$2/3$ Conjecture, originally formulated in 1968, is one of the best-known open problems in the theory of posets, stating that the balance constant (a quantity determined by the linear extensions) of any non-total order is at least $1/3$. By reinterpreting balance constants of posets in terms of convex subsets of the symmetric group, we extend the study of balance constants to convex subsets $C$ of any Coxeter group. Remarkably, we conjecture that the lower bound of $1/3$ still applies in any finite Weyl group, with new and interesting equality cases appearing.
+  We generalize several of the main results towards the $1/3$-$2/3$ Conjecture to this new setting: we prove our conjecture when $C$ is a weak order interval below a fully commutative element in any acyclic Coxeter group (an generalization of the case of width-two posets), we give a uniform lower bound for balance constants in all finite Weyl groups using a new generalization of order polytopes to this context, and we introduce generalized semiorders for which we resolve the conjecture.
+  We hope this new perspective may shed light on the proper level of generality in which to consider the $1/3$-$2/3$ Conjecture, and therefore on which methods are likely to be successful in resolving it.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-19T19:34:24Z</published>
+    <arxiv:comment>28 pages; to appear in Transactions of the AMS</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Trans. Amer. Math. Soc. 376 (2023), 8973-9000</arxiv:journal_ref>
+    <author>
+      <name>Christian Gaetz</name>
+    </author>
+    <author>
+      <name>Yibo Gao</name>
+    </author>
+    <arxiv:doi>10.1090/tran/9040</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/tran/9040" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.23926v2</id>
+    <title>Balance Constants, Majority Cycles, and the Gold Partition Conjecture through Fourteen Elements</title>
+    <updated>2026-07-30T06:19:13Z</updated>
+    <link href="https://arxiv.org/abs/2607.23926v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.23926v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We determine the exact extremal balance data of all 1,338,193,159,771 unlabeled posets on fourteen elements. The least balance constant exceeding $1/3$ is $37/106$. The least over posets that are not nontrivial ordinal sums is $254/725$, attained by a ladder with broken rungs; this confirms a conjecture of Peczarski at order 14, while orders 12 and 13 reproduce De Loof, De Baets, and De Meyer. No balance constant lies in the gap above $1/3$ that Peczarski conjectures to be empty. Exactly 128 classes attain $1/3$, and every one is an ordinal sum of singletons and copies of the three-element poset with one relation, a family whose non-chain members are counted by $a(n)-1$, where $a(n)=a(n-1)+a(n-3)$. In the linear-extension-majority digraph the longest simple cycle has length 8, against 7 at order 13, and exactly 30 classes attain it; of the thirteen such classes whose witnesses the census retains, nine have a cycle spectrum containing no odd cycle at all. A second exhaustive pass over the same classes verifies Peczarski's Gold Partition Conjecture through fourteen elements, extending his order-11 frontier and implying in particular that the $1/3$-$2/3$ Conjecture holds through order 14. All arithmetic is exact and every extremal witness is recomputed by an independent program.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-27T01:41:27Z</published>
+    <arxiv:comment>16 pages, 3 figures. Version 2 adds an exhaustive order-14 balance and linear-extension-majority census, including extremal balance constants, the equality locus, and cycle spectra; the Gold Partition result is unchanged. Code, data, and archived computational artifacts: https://doi.org/10.5281/zenodo.21696940</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Anish Gupta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30888v2</id>
+    <title>Breaking the Infinite Barrier in the $\frac{1}{3}$--$\frac{2}{3}$ Conjecture</title>
+    <updated>2026-10-28T19:02:56Z</updated>
+    <link href="https://arxiv.org/abs/2609.30888v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30888v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The balance constant is a poset parameter measuring how well random linear extensions can be split according to their relative order on two elements. We give an $\varepsilon$-improvement for the balance constant over the bound by Brightwell, Felsner and Trotter (1995), for some small $\varepsilon&gt;0$. This is the first general result towards the $\frac{1}{3}$--$\frac{2}{3}$ conjecture in over 30 years.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T06:53:25Z</published>
+    <arxiv:comment>32 pages, v2 simplifies the proof of Lemmas 4.2 and 6.4</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Max Aires</name>
+    </author>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.01500v2</id>
+    <title>Improving the $\frac{1}{3}-\frac{2}{3}$ Conjecture for Width Two Posets</title>
+    <updated>2021-06-18T00:55:39Z</updated>
+    <link href="https://arxiv.org/abs/1811.01500v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.01500v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extending results of Linial (1984) and Aigner (1985), we prove a uniform lower bound on the balance constant of a poset $P$ of width $2$. This constant is defined as $δ(P) = \max_{(x, y)\in P^2}\min\{\mathbb{P}(x\prec y), \mathbb{P}(y\prec x)\}$, where $\mathbb{P}(x\prec y)$ is the probability $x$ is less than $y$ in a uniformly random linear extension of $P$. In particular, we show that if $P$ is a width $2$ poset that cannot be formed from the singleton poset and the three element poset with one relation using the operation of direct sum, then \[δ(P)\ge\frac{-3 + 5\sqrt{17}}{52}\approx 0.33876\ldots.\] This partially answers a question of Brightwell (1999); a full resolution would require a proof of the $\frac{1}{3}-\frac{2}{3}$ Conjecture that if $P$ is not totally ordered then $δ(P)\ge\frac{1}{3}$.
+  Furthermore, we construct a sequence of posets $T_n$ of width $2$ with $δ(T_n)\rightarrowβ\approx 0.348843\ldots$, giving an improvement over a construction of Chen (2017) and over the finite posets found by Peczarski (2017). Numerical work on small posets by Peczarski suggests the constant $β$ may be optimal.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-05T03:29:36Z</published>
+    <arxiv:comment>Incorporated referee comments</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Combinatorica volume 41, pages 99-126 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Ashwin Sah</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/LtVvuPK1MHlUmM4tKq2oqy8fRp8</id>
+  <title>arXiv Query: search_query=all:"gold partition"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:24:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22gold+partition%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2607.23926v2</id>
+    <title>Balance Constants, Majority Cycles, and the Gold Partition Conjecture through Fourteen Elements</title>
+    <updated>2026-07-30T06:19:13Z</updated>
+    <link href="https://arxiv.org/abs/2607.23926v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.23926v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We determine the exact extremal balance data of all 1,338,193,159,771 unlabeled posets on fourteen elements. The least balance constant exceeding $1/3$ is $37/106$. The least over posets that are not nontrivial ordinal sums is $254/725$, attained by a ladder with broken rungs; this confirms a conjecture of Peczarski at order 14, while orders 12 and 13 reproduce De Loof, De Baets, and De Meyer. No balance constant lies in the gap above $1/3$ that Peczarski conjectures to be empty. Exactly 128 classes attain $1/3$, and every one is an ordinal sum of singletons and copies of the three-element poset with one relation, a family whose non-chain members are counted by $a(n)-1$, where $a(n)=a(n-1)+a(n-3)$. In the linear-extension-majority digraph the longest simple cycle has length 8, against 7 at order 13, and exactly 30 classes attain it; of the thirteen such classes whose witnesses the census retains, nine have a cycle spectrum containing no odd cycle at all. A second exhaustive pass over the same classes verifies Peczarski's Gold Partition Conjecture through fourteen elements, extending his order-11 frontier and implying in particular that the $1/3$-$2/3$ Conjecture holds through order 14. All arithmetic is exact and every extremal witness is recomputed by an independent program.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-27T01:41:27Z</published>
+    <arxiv:comment>16 pages, 3 figures. Version 2 adds an exhaustive order-14 balance and linear-extension-majority census, including extremal balance constants, the equality locus, and cycle spectra; the Gold Partition result is unchanged. Code, data, and archived computational artifacts: https://doi.org/10.5281/zenodo.21696940</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Anish Gupta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.12494v2</id>
+    <title>The gold partition conjecture and the Lexicographic sum of posets</title>
+    <updated>2026-09-26T10:45:47Z</updated>
+    <link href="https://arxiv.org/abs/2410.12494v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.12494v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that if a finite poset $Q$ satisfies the Gold Partition Conjecture, and $P$ is a finite poset, then for any $i\in P$ the lexicographic sum $P\circ_iQ$ of $P$ with $Q$ on the point $i$, satisfies the Gold Partition Conjecture.
+  Let $L(P)$ be the set of linearizations of $P$, $e(P)=\#L(P)$, $ \mathbb{P}(x&lt;y)=\frac{\#\{f\in L(P)|x&lt;_f y\}|}{e(P)}$, and $δ(P)=\max_{x,y\in P}\min\{\mathbb{P}(x&lt;y),$ $\mathbb{P}(y&lt;x)\}$. We describe the behavior of those numbers when $P$ is a lexicographic sum. Namely, $\prod_{i=1}^n e(Q_i)\,$ divides $\,e(P( Q_1,\dots,Q_{|P|}))$, and $δ(P(Q_1,\dots,Q_n))\geq \max_{1\leq i\leq n}\{ δ(Q_i)\}$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-16T12:15:08Z</published>
+    <arxiv:comment>To appear on Order</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Order 43, 34 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Eric R. Dolores-Cuenca</name>
+    </author>
+    <author>
+      <name>Aldo Guzmán-Sáenz</name>
+    </author>
+    <author>
+      <name>Sangil Kim</name>
+    </author>
+    <arxiv:doi>10.1007/s11083-026-09747-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11083-026-09747-y" title="doi"/>
+  </entry>
+</feed>

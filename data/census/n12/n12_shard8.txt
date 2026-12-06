@@ -1,0 +1,28 @@
+n 12
+shard 8/64
+limit 0
+posets 15596348
+chains 0
+below_one_third 0
+at_one_third 0
+at_one_third_not_S_T_sum 0
+nonsums 14137122
+width_ge_3 15594379
+min_delta 9/25 1
+least_above_one_third 9/25 1
+min_nonsum 146/395 1
+min_width_ge_3 298/805 1
+range_2 1/2 67
+range_3 9/25 1
+range_4 298/805 1
+range_5 146/395 1
+range_6 829/2215 1
+range_7 52/135 1
+range_8 763/1942 1
+range_9 2209/5641 1
+range_10 11/27 1
+range_11 404/927 1
+max_ideals 848
+low_nonsum_stored 0
+low_nonsum_capped no
+seconds 477.318452

@@ -1,0 +1,1050 @@
+﻿
+Balance Constants, Majority Cycles,and the Gold Partition Conjecturethrough Fourteen Elements
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract
+1 Introduction
+1.1 Extremal balance
+1.2 Majority cycles
+1.3 The Gold Partition Conjecture
+1.4 What is new
+2 Machinery
+2.1 Exact counting
+2.2 Ordinal sums
+3 Balance constants
+3.1 The low tail
+3.2 Ladders with broken rungs
+3.3 The equality locus
+4 Majority cycles
+4.1 Which majority relation
+4.2 The spectrum at order 14
+4.3 Cycles of length eight
+4.4 Even spectra
+5 The Gold Partition Conjecture
+5.1 Certificates
+5.2 The order-14 decision
+6 Where the extremal posets sit
+7 Verification
+External ground truth.
+Independent recomputation.
+Internal consistency.
+Provenance.
+8 Open questions
+9 Reproducibility
+Acknowledgment of generative-AI assistance.
+References
+License: CC BY 4.0
+arXiv:2607.23926v2 [math.CO] 30 Jul 2026
+Balance Constants, Majority Cycles,
+and the Gold Partition Conjecture
+through Fourteen Elements
+Anish Gupta
+† † thanks: Independent researcher.
+ag2269@cantab.ac.uk ;
+ORCID: 0009-0008-8137-7729 .
+July 2026
+Abstract
+We determine the exact extremal balance data of all
+1{,}338{,}193{,}159{,}771 unlabeled posets on fourteen elements. The least
+balance constant exceeding 1/3 is 37/106 . The least over posets that are
+not nontrivial ordinal sums is 254/725 , attained by a ladder with broken
+rungs; this confirms a conjecture of Peczarski at order 14 , while orders
+12 and 13 reproduce De Loof, De Baets, and De Meyer. No balance constant
+lies in the gap above 1/3 that Peczarski conjectures to be empty. Exactly
+128 classes attain 1/3 , and every one is an ordinal sum of
+singletons and copies of the three-element poset with one relation, a family
+whose non-chain members are counted by
+a(n)-1 , where a(n)=a(n-1)+a(n-3) . In the
+linear-extension-majority digraph the
+longest simple cycle has length 8 , against 7 at order 13 , and exactly
+30 classes attain it; of the thirteen such classes whose witnesses the
+census retains, nine have a cycle spectrum containing no odd cycle at all. A
+second exhaustive pass over
+the same classes verifies Peczarski’s Gold Partition Conjecture through
+fourteen elements, extending his order- 11 frontier and implying in
+particular that the 1/3 – 2/3 Conjecture holds through order 14 . All
+arithmetic is exact and every extremal witness is recomputed by an independent
+program.
+2020 Mathematics Subject Classification.
+Primary 06A07; Secondary 05A16, 68R05.
+Keywords.
+Partially ordered set, linear extension, balance constant, Gold Partition
+Conjecture, 1/3 – 2/3 Conjecture, linear extension majority cycle,
+computer-assisted proof.
+1 Introduction
+Let P be a finite poset on n elements and write \mathrm{e}(P) for its number
+of linear extensions. For x,y\in P , let P+xy denote the poset obtained by
+adjoining x<y and taking the transitive closure; if y<x already, set
+\mathrm{e}(P+xy)=0 . Thus
+\Pr[x\prec y]\;=\;\frac{\mathrm{e}(P+xy)}{\mathrm{e}(P)}
+is the probability that x precedes y in a uniformly chosen linear
+extension. For a non-chain P , its balance constant is
+\mathrm{b}(P)=\max_{x\parallel y}\min\{\Pr[x\prec y],\,\Pr[y\prec x]\},
+the maximum over incomparable pairs. The 1/3 – 2/3 Conjecture asserts that
+\mathrm{b}(P)\geq 1/3 for every finite non-chain. It was independently posed by
+Kislitsyn, Fredman, and Linial in connection with sorting under partial
+information [ 18 , 12 , 19 ] . Kahn and Saks [ 17 ]
+first proved a uniform positive bound, improved by Brightwell, Felsner, and
+Trotter [ 5 ] ; Chen [ 8 ] gives width-two constructions near the
+conjectured gap, while Sah [ 26 ] gives the sharpest known quantitative
+width-two bound. Olson and Sagan [ 21 ] treat several structured
+families, and Aires and Kahn
+[ 3 , 4 ] have recently obtained large-width and
+bounded-width results. Chan and Pak [ 7 ] survey the area.
+Two exhaustive computations over the order- 14 classes are reported here.
+The first is a census of exact balance and majority-cycle data
+(Sections  3 – 4 ); the second decides a stronger
+conjecture of Peczarski for every class (Section  5 ).
+They share the generator and the ideal-lattice machinery of
+Section  2 but are separate passes with separate binaries,
+and we keep their evidence separate.
+Running both permits a comparison that neither pass records directly. The
+Gold Partition run counts certificates but not their posets; the census
+records extremal posets but not their certificates. Section  6
+classifies the retained extremal witnesses: many low-tail witnesses need a
+triple certificate, whereas all 37 retained length- 7 or length- 8
+witnesses have a pair certificate. Their deterministic retention rules are
+biased, so this comparison does not estimate class-wide conditional rates.
+1.1 Extremal balance
+Peczarski [ 25 ] studied which posets are worst balanced.
+He observed that the global minimum of \mathrm{b} above 1/3 is not informative
+on its own: forming the ordinal sum of P with a singleton leaves \mathrm{b}
+unchanged, so the minimum is inherited from smaller orders rather than
+attained afresh. Restricting to posets that are not nontrivial ordinal sums
+— equivalently, not linear sums — he conjectured that the worst is always
+a ladder with broken rungs , and separately that no poset has balance
+constant strictly between 1/3 and approximately 0.348843 . He verified the first at orders 3 , 4 , 6 , 9 , 10 , and 11 and
+conjectured it for every order except 5 , 7 , and 8 , which he excludes
+explicitly; at n\geq 12 he restricted his searches to width two, width three,
+and the ladder classes, judging a complete pass infeasible.
+Theorem 1 .
+The minimum balance constant over the order- 14 posets that are not
+nontrivial ordinal sums is 254/725 , attained by the ladder L_{14,1,9} .
+De Loof, De Baets, and De Meyer determined the same quantity — they call
+such posets worst balanced — for every order up to 13
+[ 10 , §4.2.2] , and observed that orders 12 and 13 also
+fall into Peczarski’s class. Theorem  1 extends that by one
+order; our orders 12 and 13 reproduce their result and are reported as a
+regression, not as a contribution.
+Theorem 2 .
+No poset on at most 14 elements has balance constant strictly between 1/3
+and 0.348843 . The least value above 1/3 at order 14 is
+37/106=0.349056\ldots , inherited from a ten-element poset.
+Here 0.348843 is the decimal printed in [ 25 ] for a
+conjectured limit, not an exact rational threshold, so Theorem  2
+verifies the conjecture at these orders rather than saying anything about the
+limit itself. A gap of this kind was asked for by Brightwell
+[ 2 ] and is a theorem in width two: Sah [ 26 ] proves
+\mathrm{b}(P)\geq(-3+5\sqrt{17})/52=0.33876\ldots for every width-two poset
+that is not such an ordinal sum. Theorem  2 is weaker in reach and
+stronger in constant — it holds over all widths but only to order 14 , and
+it clears Peczarski’s larger threshold rather than Sah’s proved one.
+Proposition 3 .
+Let T be the three-element poset consisting of a two-element chain and an
+isolated point. Every ordinal sum of singletons and copies of T , other than
+the chain, has balance constant exactly 1/3 , and the number of such posets
+on n elements is a(n)-1 , where
+a(n)=a(n-1)+a(n-3),\qquad a(0)=a(1)=a(2)=1.
+No other poset on at most 14 elements has balance constant 1/3 .
+The converse is a theorem in width two: Aigner [ 1 ] showed that the
+width-two posets with \mathrm{b}(P)=1/3 are exactly the ordinal sums of singletons
+and copies of T . Every one of the 128 order- 14 equality classes
+has width two, so at order 14 the census does not extend Aigner’s
+classification within width two; what it adds is that no poset of any larger
+width attains 1/3 either, which his argument does not cover.
+For n=3,\ldots,14 the counts are
+1,2,3,5,8,12,18,27,40,59,87,128 .
+1.2 Majority cycles
+The linear-extension-majority (LEM) digraph \mathrm{D}(P) has vertex set
+P and an edge x\to y whenever \Pr[x\prec y]>1/2 . It has no loop and
+no 2 -cycle, since \Pr[x\prec y]+\Pr[y\prec x]=1 , but it need not be
+acyclic: a directed cycle is a Condorcet-style failure of transitivity for the
+majority relation. The majority relation appeared in Kislitsyn
+[ 18 ] ; Fishburn exhibited cycles in 1974
+[ 13 ] and later studied its majority graphs
+[ 14 ] . Gehrlein and Fishburn made the first exhaustive
+search for cycles, through order 9 [ 15 ] . De Loof, De
+Baets, and De Meyer [ 10 ] counted the posets carrying such a
+cycle, by length, through order 13 , where the longest has length 7 and is
+attained by exactly one class.
+Theorem 4 .
+The longest simple cycle in the linear-extension-majority digraph of an
+order- 14 poset has length 8 . Exactly 30 classes carry one.
+1.3 The Gold Partition Conjecture
+The Gold Partition Conjecture is stronger than the 1/3 – 2/3 Conjecture.
+It asks for two comparisons chosen in advance such that t_{0}\geq t_{1}+t_{2} for
+every sequence of outcomes, where t_{0} is the initial number of linear
+extensions and t_{i} the number remaining after the first i comparisons,
+with t_{2}=1 when the first comparison leaves a chain. Peczarski introduced
+it, proved that it implies the 1/3 – 2/3 Conjecture, and verified it
+through 11 elements [ 22 , Conjecture 1, Proposition 1, and
+Theorem 3] ; the name refers to the resulting sorting bound
+C(P)\leq\log_{\varphi}\mathrm{e}(P) with \varphi=(1+\sqrt{5})/2
+[ 22 , Propositions 2–3] . We are aware of no later exhaustive
+extension.
+Theorem 5 .
+Every non-chain poset on at most 14 elements satisfies the Gold Partition
+Conjecture.
+Corollary 6 .
+Every non-chain poset on at most 14 elements has balance constant at least
+1/3 .
+Corollary  6 follows from Theorem  5 and Peczarski’s
+Proposition 1, and is confirmed independently by the census, which computes
+\mathrm{b}(P) exactly for every class and finds no value below 1/3 . Only its
+order- 14 case advances the previous computational frontier: De Loof, De
+Baets, and De Meyer computed all mutual rank probabilities and determined the
+worst balanced posets through order 13   [ 10 ] .
+Structurally, Peczarski proved the conjecture for posets with a nontrivial
+automorphism, for a class containing the N -free posets, and for 6 -thin
+posets [ 24 , 23 ] , and Dolores-Cuenca,
+Guzmán-Sáenz, and Kim showed it is preserved by lexicographic sum
+[ 11 , Lemma 2.5] , an argument that applies unchanged to the
+non-strict inequality.
+1.4 What is new
+Relative to the literature, the complete balance and majority-cycle census is
+new at order 14 , while the Gold Partition verification is new at orders
+12 – 14 : Peczarski’s exhaustive frontier was order 11 . The worst
+balanced posets through order 13 reproduce De Loof et al.
+[ 10 , §4.2.2] , as do the cycle counts at orders 9 through
+13 , and the ladder values reproduce Peczarski’s Table 1
+[ 25 ] . Relative to the first arXiv version of this paper,
+the new material is the order- 14 census and the synthesis of its data with
+the Gold Partition certificates. The all-pairs recurrence on the lattice of
+order ideals is due to De Loof, De Meyer, and De Baets
+[ 9 ] ; modulus sharding is standard, with prior art in both
+enumeration papers we depend on [ 6 , 10 ] . Our
+contribution is the new exhaustive ranges, their witnesses, the
+certificate-directed implementation where its effect is measured, and the
+reproducible verification package.
+2 Machinery
+2.1 Exact counting
+Let \mathcal{I}(P) be the lattice of order ideals of P , and let F(I) be
+the number of linear extensions of the induced poset on I . Then
+F(\varnothing)=1,\qquad F(I)=\sum_{x\in\max(I)}F(I\setminus\{x\}).
+(1)
+Assigning zero to ideals that violate an adjoined comparison gives
+\mathrm{e}(P+xy) and \mathrm{e}(P+xy+yz) .
+If B(I) is the number of ways to complete a linear extension whose initial
+ideal is I , then one forward and one backward pass supply every pair count:
+\mathrm{e}(P+xy)=\sum_{\begin{subarray}{c}I\in\mathcal{I}(P)\\
+x\in I,\ y\notin I\\
+I\cup\{y\}\in\mathcal{I}(P)\end{subarray}}F(I)B(I\cup\{y\}).
+(2)
+Each product in ( 2 ) counts a subset of the linear extensions,
+their sum is at most \mathrm{e}(P) , and the comparisons use only small integer
+multiples. This ideal-lattice method for obtaining all mutual rank
+probabilities in one forward and one backward pass is due to De Loof,
+De Meyer, and De Baets [ 9 ] . Our contribution is not a new
+all-pairs algorithm.
+The two passes use it differently, and the difference is the reason there are
+two. The census needs every pair probability of every class, so it evaluates
+( 2 ) in full for each class surviving the ordinal-sum and duality
+reductions of Section  3 . The Gold Partition decision needs
+only a certificate, so it directs the same recurrences toward the cheapest
+sufficient test and stops there (Section  5 ).
+All extension counts are unsigned 64 -bit integers. This is sufficient
+through order 14 , since \mathrm{e}(P)\leq 14!<2^{41} ; the formulas above use only
+small integer multiples of these counts. Every comparison of two
+probabilities is an exact cross product in unsigned 128 -bit arithmetic, and
+every balance constant is reduced and stored as a numerator–denominator pair.
+No floating-point value is computed, compared, or stored anywhere in a
+decision path; decimals appear only in printed reports. The independent
+checkers use Python integers and fractions.Fraction for the same
+reason.
+The posets are supplied by Brinkmann and McKay’s genposetg , which
+uses nauty for canonical labelling  [ 6 , 20 ] . Both
+properties studied here are invariant under isomorphism, so one representative
+of each unlabeled class suffices. The generator’s deterministic modulus filter
+divides the stream into disjoint residues: the Gold Partition run used modulus
+4{,}096 and the invocation
+gpc 14 o q m <residue> 4096 ,
+and the census used modulus 16{,}384 . Every shard records the parameters it
+was compiled with and the SHA-256 of the binary that produced it; each
+aggregator refuses a shard set whose parameters or binary differ, verifies that
+the residues are disjoint and covering, and checks the total against the
+published class count.
+Two capacities and one search budget could in principle be exceeded in the
+census: the tail table, the equality table, and the per-poset cycle-search node
+budget. Each causes a nonzero exit, leaving the shard rejected rather than
+silently truncated. Nothing is capped quietly.
+Among all posets attaining an extremal value the census retains the
+lexicographically least encoding, so the reported witness does not depend on
+the shard count or on scheduling. One qualification: the duality filter
+processes one member of each dual pair, so the witness is least among the
+retained representatives.
+2.2 Ordinal sums
+Let the connected components of the incomparability graph of P be
+P_{1},\ldots,P_{r} . Any two elements in different components are comparable
+and, for a fixed pair of components, all such comparisons point the same way,
+so P=P_{1}\oplus\cdots\oplus P_{r} is the finest ordinal-sum decomposition. A
+linear extension of an ordinal sum is exactly a concatenation of independently
+chosen linear extensions of the summands, so the restriction map
+\mathcal{E}(P)\to\mathcal{E}(P_{i}) is surjective with all fibres of size
+\mathrm{e}(P)/\mathrm{e}(P_{i}) . Hence probabilities within a summand are computed in the
+summand, and
+\mathrm{b}(P)=\max_{i}\mathrm{b}(P_{i}),
+(3)
+the maximum over non-singleton summands. Cycles likewise cannot cross
+summands in \mathrm{D}_{\mathrm{inc}} , and in \mathrm{D} a crossing edge always points
+the same way, so no cycle uses one. The census decomposes and works summand
+by summand, which is both a large saving and the reason the non-ordinal-sum
+minimum is well defined.
+Identity ( 3 ) has the consequence Peczarski noted, and it is easy
+to overlook when reading a table of minima: \mathrm{b}(P\oplus\mathbf{1})=\mathrm{b}(P) ,
+so the global minimum above 1/3 is non-increasing in n and, at these
+orders, is inherited from a smaller summand rather than newly attained by an
+order- n ordinal-indecomposable poset. The value 37/106 comes from
+L_{10,1,5} , a ten -element ladder, padded with singletons. The quantity
+that can still move with n , and the one
+Theorem  1 is about, is the minimum over posets that are not
+nontrivial ordinal sums.
+3 Balance constants
+3.1 The low tail
+Figure  1 shows every distinct balance constant in the window
+(1/3,\,9/25] , with the number of classes attaining it. The window is
+compiled into the binary and comfortably contains every published record.
+conjectured gap: no class here \tfrac{1}{3} \tfrac{9}{25} \frac{37}{106}   \times 11 \frac{97}{277}   \times 3 \frac{254}{725} ∗   \times 1 \frac{157}{448}   \times 2 \frac{20}{57}   \times 6 \frac{103}{292} ∗   \times 2
+Figure 1: The low balance tail: all 42 distinct balance constants
+of order- 14 posets in (1/3,\,9/25] . The shaded region is the gap
+conjectured empty in [ 25 ] ; no class lies in it. Stem
+height grows with the number of classes attaining the value, shown as
+\times k ; values marked \ast are attained by a poset that is not a
+nontrivial ordinal sum. Six values are labelled; the rest are drawn
+unlabelled.
+At order 14 there are 42 distinct values in the window, attained
+by 469 classes in all. Exactly 30 are the order- 13 tail
+inherited by ordinal-sum padding; the remaining 12 are attained by an
+order- 14 non-sum. The values cluster immediately above the conjectured gap
+rather than spreading across the window: the five smallest,
+37/106 , 97/277 , 254/725 , 157/448 , and 20/57 , all lie within
+2\times 10^{-3} of each other, and the whole window holds fewer than five
+hundred classes out of 1.3 trillion. The 12 new values are attained by
+one or two non-sum classes each; their minimum is the quantity
+Theorem  1 concerns.
+3.2 Ladders with broken rungs
+For n\geq 3 the ladder L_{n} has elements u_{1}<u_{2}<\cdots and
+v_{1}<v_{2}<\cdots interleaved by rungs; breaking a rung deletes one cross
+relation. Peczarski writes L_{n,i_{1},\ldots,i_{k}} for the n -element ladder
+with rungs i_{1},\ldots,i_{k} broken [ 25 ] .
+We did not quote his table. For each order the program constructs every
+broken-rung ladder from his definition, computes its balance constant exactly,
+and takes the minimum; at order 14 this is an exhaustive search over all
+2^{11}=2{,}048 rung subsets. The result is then compared with the census
+minimum over non-ordinal-sums, which is what proves Theorem  1 .
+n
+census minimum, non-sum
+worst broken-rung ladder
+agree
+7
+14/39
+9/25=L_{7,1,2}
+no †
+8
+16/45
+17/46=L_{8,1,2,3}
+no †
+9
+6/17
+6/17=L_{9,1,2,3,4}
+yes
+10
+37/106
+37/106=L_{10,1,5}
+yes
+11
+20/57
+20/57=L_{11,1,6}
+yes
+12
+97/277
+97/277=L_{12,1,7}
+yes ‡
+13
+157/448
+157/448=L_{13,1,8}
+yes ‡
+14
+254/725
+254/725=L_{14,1,9}
+yes, new
+Table 1: Peczarski’s broken-rung conjecture against the census. Each ladder
+value was recomputed by exhaustive search over rung subsets, not quoted.
+\dagger : n=5,7,8 are the exceptions [ 25 ] excludes
+explicitly; his conjecture is stated for every other order, and verified there
+at 3 , 4 , 6 , 9 , 10 , and 11 . \ddagger : also obtained by De Loof
+et al. [ 10 , §4.2.2] ; our rows reproduce theirs.
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 broken broken
+Figure 2: L_{14,1,9} , the worst broken-rung ladder at order 14 , with
+\mathrm{b}=254/725 and \mathrm{e}=725 . The two rungs marked broken are the
+missing cross relations.
+Table  1 agrees with his Table 1 at every order where the two
+overlap, including the two exceptions he records.
+A reader tabulating n=10 through 14 will notice that the extremal ladder
+is L_{n,1,n-5} throughout, and should know that this does not continue: it
+fails at n=9 , where four rungs break, and Peczarski’s Table 1 gives
+L_{15,1,5,6,10} and L_{17,1,5,8,12} .
+3.3 The equality locus
+Proof of Proposition  3 .
+The poset T has \mathrm{e}(T)=3 and \mathrm{b}(T)=1/3 . By ( 3 ), an
+ordinal sum of singletons and copies of T has balance constant 1/3 as soon
+as at least one summand is a copy of T ; if all summands are singletons the
+sum is a chain and has no incomparable pair. Decomposition into
+ordinal-indecomposable summands is unique, so these posets are in bijection
+with the compositions of n into parts 1 and 3 . Splitting on the first
+part gives a(n)=a(n-1)+a(n-3) , and discarding the all-singleton composition
+gives a(n)-1 .
+∎
+The converse — that nothing else attains 1/3 — is a computational
+statement, verified here at every order through 14 and, to our knowledge,
+not proved. The aggregator does not merely count: it recomputes each
+representative’s balance constant and separately recognises the family
+structurally, by decomposing the poset and checking that every summand is a
+singleton or a copy of T , without computing any probability. The two
+recognitions must agree.
+4 Majority cycles
+4.1 Which majority relation
+De Loof et al. define the LEM relation as the strict 1/2 -cut of the mutual
+rank probability relation over all ordered pairs of distinct elements.
+A comparable pair x<y has \Pr[x\prec y]=1 and so contributes an edge.
+Writing \mathrm{D}_{\mathrm{inc}}(P) for the sub-digraph on incomparable pairs
+only, \mathrm{D}(P) is \mathrm{D}_{\mathrm{inc}}(P) together with the strict order
+relation of P .
+One would like to work with the cheaper \mathrm{D}_{\mathrm{inc}}(P) , arguing that
+comparable edges cannot lie on a cycle. That is provable only for triangles.
+Proposition 7 .
+No 3 -cycle of \mathrm{D}(P) uses a comparable edge.
+Proof.
+Suppose x\to y\to z\to x with x<y in P . Then z\to x and x<y give
+\Pr[z\prec y]\geq\Pr[z\prec x]>1/2 , since every extension with z\prec x
+also has z\prec y . Thus z\to y , contradicting y\to z .
+∎
+The natural extension of this argument replaces a k -cycle through a
+comparable edge by a (k-1) -cycle which need not contain one, so it yields a
+contradiction only at k=3 . Rather than carry an unproved lemma into a
+computation of this size, the census builds the full relation \mathrm{D}(P) , which
+is what [ 10 ] defines, and computes the restricted spectrum
+alongside it as a separate set of counters. The comparison then becomes
+measured data. Adding the comparable edges costs nothing: they are read off
+the order relation and require no linear-extension counting.
+4.2 The spectrum at order 14
+n
+any
+3
+4
+5
+6
+7
+8
+9
+5
+5
+0
+0
+0
+0
+0
+10
+153
+148
+6
+0
+0
+0
+0
+11
+5,815
+5,740
+101
+0
+0
+0
+0
+12
+218,097
+216,573
+2,885
+5
+21
+0
+0
+13
+9,348,400
+9,318,881
+102,127
+471
+363
+1
+0
+14
+478,632,938
+477,954,774
+5,419,981
+33,473
+10,423
+61
+30
+Table 2: Classes carrying a simple majority cycle of each length. A class may
+carry cycles of several lengths, so the “any” column is not the row sum.
+Orders 9 – 13 reproduce [ 10 ] . No class at order 14
+carries a cycle of length 9 or more.
+The proportion of classes carrying a cycle continues to rise, as Gehrlein and
+Fishburn conjectured [ 15 ] : at order 14 it is 3.5767
+per 10^{4} , against 2.764 at order 13 . De Loof et al. fitted
+f(n)=a+bn+n\log n to their orders 9 through 13 , obtaining a=5.2304
+and b=-2.7572 , and expected it to approximate the incidence for n below
+about 50 . Their fit gives f(14)=3.5764 , against the measured 3.5767 .
+The residual is 0.00031 , but one out-of-sample point cannot validate the
+functional form.
+The counts fall steeply in length but not monotonically. At order 12 there
+are 21 classes with a 6 -cycle and only 5 with a 5 -cycle; at orders
+13 and 14 the order reverses, though the 5 -to- 6 ratio stays far below
+the 3 -to- 4 ratio. Section  4.4 offers a structural reason why
+even lengths can be over-represented.
+4.3 Cycles of length eight
+Exactly 30 classes carry an 8 -cycle. The census reports as its
+canonical witness the lexicographically least encoding,
+14:0000000000000000000300050006000300050002000400f7035705a7 ,
+in the encoding of Section  7 , with \mathrm{e}(P)=7{,}511{,}140 ,
+\mathrm{b}(P)=1/2 , width 8 , height 3 , and cycle spectrum \{3,4,5,6,7,8\} .
+Figure  3 draws a different member of the family,
+14:0000000000000003000500030005000300050002000401ff043f03c7 ,
+chosen because its cycle spectrum is exactly \{4,8\} — it carries an
+8 -cycle and no odd cycle at all — which is the phenomenon of
+Section  4.4 . It has three minimal elements, an eight-element
+antichain, and three maximal elements. For both posets the restricted digraph
+\mathrm{D}_{\mathrm{inc}}(P) has the same spectrum as \mathrm{D}(P) .
+11 12 13 3 5 7 4 6 8 9 10 0 1 2 (a) P , with \mathrm{e}(P)=4,369,616 3 4 6 7 5 9 8 10 (b) D(P) restricted to the cyclic part
+Figure 3: An order- 14 poset P whose majority digraph contains an 8 -cycle.
+In (a) the elements lying on a cycle are drawn with a heavy border; they are
+exactly the eight-element middle antichain. In (b) the highlighted 8 -cycle
+is 3\to 4\to 6\to 7\to 5\to 9\to 8\to 10\to 3 , and the two shadings are the two
+sides of a bipartition of the underlying graph, so every cycle of \mathrm{D}(P)
+has even length. Here \mathrm{e}(P)=4{,}369{,}616 and \mathrm{b}(P)=1/2 exactly.
+4.4 Even spectra
+Call the cyclic part of \mathrm{D}(P) the set of vertices lying on at least
+one directed cycle. The following is immediate but explains a pattern in the
+data.
+Observation 8 .
+If the underlying undirected graph of the cyclic part of \mathrm{D}(P) is
+bipartite, then every simple cycle of \mathrm{D}(P) has even length. In
+particular \mathrm{D}(P) has no 3 -cycle.
+The census retains one witness per cycle length per shard, giving 13
+distinct posets carrying an 8 -cycle out of the 30 that exist, and
+28 carrying a 7 -cycle. Of the 13 , nine have
+bipartite cyclic part and spectrum exactly \{4,8\} ; the remaining four have
+the full spectrum \{3,4,5,6,7,8\} . None of the 28 length- 7 witnesses is
+bipartite, as Observation  8 requires, since a 7 -cycle is odd.
+The implication does not reverse. Of the 3{,}212 retained witnesses with
+an all-even spectrum, seven have nonbipartite cyclic part; their spectrum is
+exactly \{4\} in every case. One is
+14:00000000000000000000000000070019002a0034000100200413082c . An
+undirected odd cycle need not be consistently oriented, so it need not carry a
+directed one.
+Although 3 -cycles outnumber 8 -cycles by seven orders of magnitude
+(Table  2 ), the witness in Figure  3 has an
+8 -cycle and no 3 -cycle. In that witness the
+cyclic part is a 2 -in, 2 -out bipartite digraph on 4+4 vertices, and the
+8 -cycle is a Hamiltonian cycle of that digraph. We do not know whether the
+even-spectrum posets form a natural class, nor whether the \{4,8\} spectrum
+is forced once the cyclic part is bipartite and has eight vertices.
+Two further regularities are recorded as observations because we can neither
+prove them nor rule out that they are artefacts of how witnesses are sampled:
+within each shard the census retains the lexicographically least encoding for
+each cycle length, so the witness set is determined by the encoding rather
+than drawn uniformly from the classes.
+Observation 9 .
+All 37 recorded order- 14 posets carrying a cycle of length 7 or 8 have
+\mathrm{b}(P)=1/2 exactly.
+Since \mathrm{b}(P)\leq 1/2 always, this says the poset is perfectly balanced. The
+natural reading — that a long majority cycle forces near-ties — should be
+resisted without a control, and the control weakens it. Across all
+44{,}013 distinct witnesses the census retains, the proportion with
+\mathrm{b}(P)=1/2 is 71.0\% at length 3 ( 11{,}626 of 16{,}384 ), 49.8\%
+at length 4 ( 8{,}162 of 16{,}384 ), 27.2\% at length 5 ( 2{,}296 of
+8{,}428 ), and 98.8\% at length 6 ( 3{,}067 of 3{,}103 ). Exact
+balance is therefore common among
+cycle-carrying posets generally, and conspicuously not monotone in cycle
+length, so the value 100\% at lengths 7 and 8 — over 28 and 13
+witnesses — is suggestive rather than evidence of a universal mechanism.
+A transposing automorphism of an incomparable pair forces that pair to be
+exactly balanced [ 21 , Prop. 2.3] , and 35 of the 37 witnesses
+admit one. The remaining two have trivial automorphism group and are exactly
+balanced anyway.
+Observation 10 .
+The cyclic part of \mathrm{D}(P) is an antichain in P for every one of the 37
+recorded posets carrying a cycle of length 7 or 8 , but not in general:
+of the 44{,}013 distinct retained witnesses, 166 have a cyclic part
+containing a comparable pair. They are concentrated at length 6 , where
+118 of 3{,}103 do, against under 0.42\% at every other length.
+Thus Proposition  7 does not extend to the whole cyclic part:
+166 retained witnesses contain a comparable pair among their cyclic
+vertices, although no directed 3 -cycle uses a comparable edge. This is
+compatible with Observation  11 : a comparable pair may lie in
+the cyclic part without any cycle using the edge between them.
+For every order- 14 class the census computes the cycle spectrum of \mathrm{D}(P)
+and of \mathrm{D}_{\mathrm{inc}}(P) separately.
+Observation 11 .
+For every enumerated poset through order 14 , the full and restricted
+majority digraphs have the same cycle spectrum.
+This is an exhaustive computational conclusion, not merely a comparison of
+retained witnesses. For each length, the classes carrying that cycle in
+\mathrm{D}_{\mathrm{inc}}(P) form a subset of those carrying it in \mathrm{D}(P) ,
+because the former is a subdigraph of the latter. The exhaustive counters
+give equal cardinalities for these two sets at every tested order and length,
+so the sets, and hence every class’s spectrum, agree. Proposition
+7 proves the length- 3 case in general; the longer-cycle
+statement remains Question  14 below.
+5 The Gold Partition Conjecture
+5.1 Certificates
+For an ordered incomparable pair (x,y) , Peczarski calls z a slave
+if either z>x and z\parallel y , or z<y and z\parallel x . The verifier
+uses the following sufficient conditions from Peczarski’s Definitions 1–2 and
+Lemmas 1–2 [ 22 , pp. 91–92] .
+Lemma 12 (Peczarski) .
+A non-chain P has the Gold Partition property if one of the following
+conditions holds.
+1.
+There is an ordered incomparable pair (x,y) with at most one slave
+and
+2\mathrm{e}(P+xy)\geq\mathrm{e}(P).
+2.
+There are three distinct elements x,y,z such that
+\mathrm{e}(P+xy+yz)\leq\max\{\mathrm{e}(P+yx),\mathrm{e}(P+zy)\}\leq\frac{\mathrm{e}(P)}{2}.
+The elements in condition (2) need not be pairwise incomparable. Peczarski’s
+separate cyclic-triple screen is subsumed by the exhaustive search for
+condition (2). In each case the proof supplies two comparisons fixed before
+their outcomes are known, as required by the conjecture.
+The verifier also accepts a half-balanced incomparable pair (x,y) , meaning
+2\mathrm{e}(P+xy)=2\mathrm{e}(P+yx)=\mathrm{e}(P).
+Indeed, use this pair as the first comparison. Then t_{1}=t_{0}/2 , while any
+fixed second comparison leaves at most t_{1} extensions; hence
+t_{0}\geq t_{1}+t_{2} . This direct argument is also recorded by
+Peczarski  [ 24 ] .
+There is a useful inexpensive screen for condition (1). If both orientations
+of an incomparable pair have at most one slave, one of \mathrm{e}(P+xy) and
+\mathrm{e}(P+yx) is at least \mathrm{e}(P)/2 , so condition (1) holds without counting
+either quantity. The verifier applies this bilateral screen first. It then
+searches for a low-slave pair or a half-balanced pair, and finally for a
+triple satisfying condition (2). The division between the first two
+certificate counters depends on search order; their union does not, and only
+the union is reported.
+Candidate pairs are tried in a simple structural order and candidate triples
+by decreasing right-hand bound in Lemma  12 . In the
+production classifier two configurations need no new recurrence:
+\mathrm{e}(P+xy+yz)=0 when z<x , and when x<z the positions of y relative to
+x<z partition the extensions, giving
+\mathrm{e}(P)-\mathrm{e}(P+yx)-\mathrm{e}(P+zy) .
+5.2 The order-14 decision
+n=12
+n=13
+n=14
+isomorphism classes
+1,104,891,746
+33,823,827,452
+1,338,193,159,771
+chain
+1
+1
+1
+pair certificate
+1,066,006,204
+32,418,324,910
+1,272,077,147,789
+balanced-triple certificate
+38,885,541
+1,405,502,541
+66,116,011,981
+open
+0
+0
+0
+Table 3: Gold Partition certificate aggregates under a pair-first
+classification. “Pair certificate” means that a low-slave or half-balanced
+pair exists; “balanced-triple certificate” means that no pair certificate
+exists and a triple does. For each order the four rows partition the total.
+The order- 14 aggregate contains all 4{,}096 residues and agrees with the
+published number of unlabeled posets, first obtained by Heitzig and Reinhold
+and independently confirmed by Brinkmann and McKay
+[ 16 , 6 ] . Exactly one class is a chain, the
+certificate counts partition the total, and the open count is zero, which is
+Theorem  5 . The known total checks enumeration completeness; the
+partition and shard checks are internal consistency tests; the zero open count
+is the computational conclusion. The released aggregator was rerun on the
+preserved 4{,}096 -shard archive, and the same executable reproduces the
+known class totals at orders 10 through 13 together with the certificate
+counts of an earlier run.
+The share of classes needing the weaker balanced-triple certificate rises
+steadily: 2.65 , 3.02 , 3.52 , 4.16 , and 4.94 percent at orders 10
+through 14 . Peczarski observes that his Table I might suggest almost all
+posets fall to the low-slave condition and shows this is false: by a zero-one
+law the fraction of posets satisfying its hypothesis tends to 0
+[ 22 , p. 94] . The five measured orders are consistent with
+that result, but the reported pair category also includes half-balanced pairs,
+so it does not by itself imply that the balanced-triple share must rise. How
+that share behaves, and whether the certificate scheme stays practical at
+orders we cannot reach, the data does not say.
+The order- 14 calculation took 1{,}694 user core-hours over a 19 -hour
+shard span on AMD EPYC 7B13 processors; the census took 5{,}103 user
+core-hours over a 53 -hour shard span on the same hardware, the difference
+being that a census cannot stop at a certificate. In a controlled ablation on
+the production platform, removing only the bilateral early exit increased
+median user time by factors of 4.25 , 4.81 , 5.57 , and 8.55 at orders
+10 through 13 , respectively. The first figure is a complete pass; the others
+aggregate the same three fixed modulus shards over alternating repetitions.
+The baseline binary is the production binary, and the total, pair-certificate
+union, balanced-triple count, and open count agreed in every comparison. This
+measures the screening step within the present implementation, not a speedup
+over the programs of Peczarski or De Loof et al.
+6 Where the extremal posets sit
+Sections  3 and  4 produce two families of
+extremal objects; Section  5 partitions every class by the
+certificate that resolves it. Neither program records what the other
+measures, so we classified the recorded extremal witnesses with an independent
+implementation of Lemma  12 (Section  7 ).
+These are the witness sets the census retains — one per distinct extremal
+value, one per cycle length per shard — not samples drawn from the classes,
+and they cannot estimate class-wide rates. How much that matters is visible
+directly: of the 42 one-per-value low-tail witnesses 21 have no pair
+certificate, while of the 180 distinct low-tail witnesses retained across
+all shards 64 also have no pair certificate. The same property, two
+retention rules, 50\% against 35.6\% . For scale only, 4.94\% of all
+order- 14 classes need the balanced triple (Table  3 ); that
+exhaustive class rate is not commensurable with either witness fraction.
+The two exhaustive runs do give one population-level intersection. The
+twelve low-tail values first attained at order 14 contain all 17
+non-ordinal-sum classes in the recorded tail: the 14 classes at the nine
+lower values require a balanced triple, while the three classes at the three
+higher values have a bilateral pair certificate. Each value is one complete
+duality orbit, so classifying its representative and dual exhausts the
+attainment set.
+The following statements concern named retained witnesses and do not infer
+population rates.
+L_{14,1,9} , the worst-balanced non-sum poset of Theorem  1 ,
+has no pair certificate and is resolved only by a balanced triple.
+Every one of the 37 recorded posets carrying a cycle of length 7 or 8
+has balance 1/2 and hence a half-balanced pair certificate. In addition,
+all 37 are caught by the bilateral screen, which needs both orientations to
+have at most one slave; this stronger fact is observed rather than forced.
+And the families separate by width:
+every retained low-tail witness has width 2 or 3 and every equality
+representative width exactly 2 , against 7 to 10 for the long-cycle
+witnesses. Every equality-family class also has a bilateral certificate:
+in a T=\{a<b,c\} summand the ordered pair (a,c) has the sole slave b ,
+while (c,a) has none, and every other ordinal summand is comparable with
+both elements.
+Observation 13 .
+Every recorded order- 14 poset carrying a majority cycle has balance constant
+at least 2869/5810=0.4938\ldots , while the low tail is bounded above by 9/25 .
+The disjointness alone is weaker than the observed balance separation, and no
+overlap probability can be inferred because the witnesses are retained
+deterministically rather than sampled from the classes. What
+Observation  13 adds is that the separation is not marginal — the
+two families sit at opposite ends of the balance range, one pressed against
+1/3 and the other against 1/2 .
+Settling any of this over all classes would need a pass recording both
+statistics together; the existing shards store marginals and selected
+witnesses, so it cannot be done retrospectively.
+7 Verification
+A witness is written n:xxxx… , the order followed by n
+four-digit hexadecimal upper-set masks: bit y of mask x is set exactly
+when x<y in the strict transitive closure. The decoder validates
+irreflexivity, antisymmetry, and transitive closure before use, so a malformed
+or non-transitive string is rejected rather than silently interpreted.
+We separate three kinds of check, because they carry very different weight.
+External ground truth.
+Both runs’ class totals agree exactly with the published number of unlabeled
+posets on 14 points [ 16 , 6 ] . A single
+missing, duplicated, or truncated shard would shift a total by roughly
+10^{8} , so digit-exact agreement is a strong check on enumeration
+completeness and on the disjointness of the residue partition. The census
+cycle counts at orders 9 through 13 agree exactly with
+[ 10 ] , and the ladder values with Table 1 of
+[ 25 ] .
+Two further external checks are available and both pass. First, Peczarski’s
+Table I [ 22 ] supplies an external regression for the
+certificate logic. It gives, for 4\leq n\leq 11 , the number of non-chain
+ordinal-indecomposable
+classes with dual pairs identified together with the number resolved by each
+criterion. Rebuilding that universe and classifying it with an independent
+implementation of Lemma  12 reproduces both his class
+counts and his pair/triple split exactly at every order our independent
+generator reaches, which is 4\leq n\leq 8 .
+At orders 4 through 8 he records respectively 6 , 21 , 111 , 725 ,
+and 6{,}474 classes. Their pair-certificate counts are 6 , 19 , 105 ,
+704 , and 6{,}322 , while the balanced-triple counts are 0 , 2 , 6 ,
+21 , and 152 ; the independent classification returns every number exactly.
+This is the only check that tests the certificate conditions against an
+external source rather than against the enumeration, and it is the check the
+order- 14 decision most needs, since \mathrm{open}=0 is otherwise
+self-reported.
+Second, the census’s count of ordinal-indecomposable classes is externally
+determined. Ordinal decomposition into indecomposable summands is unique, so
+if A(x)=\sum_{n}a(n)x^{n} with a(0)=1 and a(n) the number of unlabeled
+n -element posets, and B(x) is the corresponding series for the
+indecomposables, then A=1/(1-B) . Inverting against the published totals
+[ 16 , 6 ] predicts 1{,}269{,}310{,}589{,}336
+indecomposable classes at order 14 and 31{,}559{,}446{,}774 at order 13 ;
+the census counts exactly those. This validates the ordinal-sum decomposition
+on which Theorem  1 depends and which nothing else in the
+pipeline tests.
+The order- 14 extremal data itself has, by construction, nothing external to
+be checked against.
+Independent recomputation.
+Every extremal witness is recomputed from its witness string alone by a
+program sharing no algorithm with the census: where the census multiplies
+prefix and suffix counts over the ideal lattice as in ( 2 ), the
+checker counts, for each ordered pair separately, the linear extensions with
+that pair’s relation adjoined, by a plain forward recurrence. At orders 5
+through 9 the census is compared on every class against a brute-force
+reference that enumerates linear extensions directly.
+For the Gold Partition pass, a Python program generates every unlabeled poset
+through order 7 and applies the certificate definitions to explicitly
+enumerated extensions, and a second implementation using a plain subset
+recurrence is compared with the released classifier on every poset at orders
+8 and 9 , including non-topological labelings. Neither shares
+extension-counting or certificate code with the classifier. No independent
+per-poset check is made above order 9 .
+Internal consistency.
+For each run: the residues are disjoint and covering; every shard carries
+exactly one summary and one parameter line; every shard records the same
+binary hash; the census payloads match the SHA-256 sealed into their metadata
+before publication; the census equality, tail, and cycle-budget counters report
+no overflow; the certificate counters partition the total; and exactly one
+class is a chain. These checks would not detect a classifier that is
+consistently wrong, which is why they are listed last.
+Provenance.
+Each production binary hash is conditional on the recorded native build, GCC
+13.3.0 on AMD EPYC 7B13 with -march=native : independent builds on two
+hosts of that model are byte-identical, which does not generalise to other
+silicon. A portable build is provided and produces identical output, as do
+GCC 13, 14, and 16 at orders 10 and 11 .
+8 Open questions
+Question 14 .
+Do \mathrm{D}(P) and \mathrm{D}_{\mathrm{inc}}(P) have the same cycle spectrum for
+every finite poset? Proposition  7 settles length 3 ;
+Observation  11 is the evidence for the rest.
+Question 15 .
+Do posets whose majority digraph has bipartite cyclic part admit a
+characterisation? Observation  8 gives a sufficient condition for
+the absence of odd Condorcet cycles, and only a sufficient one: the converse
+fails already at order 14 , where retained witnesses with cycle spectrum
+exactly \{4\} have a cyclic part that is not bipartite. An undirected odd
+cycle need not be consistently oriented, so it need not carry a directed one.
+Question 16 .
+Does Peczarski’s broken-rung conjecture hold for all n\geq 9 ?
+Question 17 .
+Is the family of Proposition  3 the complete equality locus
+of the 1/3 – 2/3 Conjecture at every order?
+De Loof et al. also study cycle-free cut levels, which require repeated cycle
+detection at many thresholds. We did not compute them; it is the natural
+follow-up to this census.
+9 Reproducibility
+The manuscript, source, tests, and compact aggregate data are available at
+\text{\url{https://github.com/agupta/gold-partition-conjecture}}.
+The compact aggregate reports for both runs are included in the repository
+under data/ . The complete order- 14 shard archives, their checksum
+manifests, and the build records are archived on Zenodo. The concept DOI
+10.5281/zenodo.21576029
+resolves to the latest version; readers checking the data behind this
+paper should use the version DOI recorded in data/census-n14.txt ,
+since the concept DOI will move when a later version is deposited.
+The shard archive retains witness strings for every extremum and tail value,
+every equality representative, and one witness per cycle length per shard.
+The compact aggregate enriches its global extrema with canonical and Hasse
+digraph6 encodings. Witness-specific claims can be recomputed from
+those strings; global counts, completeness, and the equality classification
+are checked by the aggregator over the complete sealed shard set. The
+retained-witness statistics are recomputed by
+scripts/analyze_witness_archive.py . The figures are generated
+from fixed witness strings by scripts/make_census_figures.py ,
+which re-verifies the asserted properties before drawing them. Each archive
+includes the source files used to build the corresponding production binary.
+The calculations used genposetg 1.1 from nauty 2.9.1 and native GCC
+13.3.0 builds on AMD EPYC 7B13 processors. The repository build is portable
+by default. Tests of the shard protocol and aggregation rules are included
+with the source, and the make check target runs the independent and
+differential small-order checks, aggregation tests, and an end-to-end sharding
+test.
+An earlier version of this paper reported the Gold Partition result alone,
+without the census of Sections  3 – 4 .
+Acknowledgment of generative-AI assistance.
+Anthropic Claude Code (Claude 5 family) and OpenAI Codex (GPT-5.6 family) were
+used extensively for software development and optimization, computational
+experiment design, literature discovery, and drafting and editing the
+manuscript. The author selected the arguments and methods, checked the cited
+sources and reported computations, and takes full responsibility for the
+content.
+References
+[1]
+M. Aigner,
+A note on merging ,
+Order 2 (1985), 257–264.
+doi:10.1007/BF00333131 .
+[2]
+G. R. Brightwell,
+Balanced pairs in partial orders ,
+Discrete Math. 201 (1999), 25–52.
+doi:10.1016/S0012-365X(98)00311-2 .
+[3]
+M. Aires and J. Kahn,
+Balancing extensions in posets of large width ,
+arXiv:2509.11549 (2025).
+[4]
+M. Aires and J. Kahn,
+Variance vs. range for linear extensions, and balancing extensions in
+posets of bounded width ,
+arXiv:2510.26134 (2025).
+[5]
+G. R. Brightwell, S. Felsner, and W. T. Trotter,
+Balancing pairs and the cross product conjecture ,
+Order 12 (1995), 327–349.
+doi:10.1007/BF01110378 .
+[6]
+G. Brinkmann and B. D. McKay,
+Posets on up to 16 points ,
+Order 19 (2002), 147–179.
+doi:10.1023/A:1016543307592 .
+[7]
+S. H. Chan and I. Pak,
+Linear extensions of finite posets ,
+EMS Surv. Math. Sci. (2025), published online first.
+doi:10.4171/EMSS/97 .
+[8]
+E. Chen,
+A family of partially ordered sets with small balance constant ,
+Electron. J. Combin. 25 (2018), #P4.43.
+doi:10.37236/7337 .
+[9]
+K. De Loof, H. De Meyer, and B. De Baets,
+Exploiting the lattice of ideals representation of a poset ,
+Fund. Inform. 71 (2006), 309–321.
+doi:10.3233/FUN-2006-712-309 .
+[10]
+K. De Loof, B. De Baets, and H. De Meyer,
+Counting linear extension majority cycles in partially ordered sets
+on up to 13 elements ,
+Comput. Math. Appl. 59 (2010), 1541–1547.
+doi:10.1016/j.camwa.2009.12.021 .
+[11]
+E. R. Dolores-Cuenca, A. Guzmán-Sáenz, and S. Kim,
+The Gold Partition Conjecture and the lexicographic sum of posets ,
+arXiv:2410.12494 (2024).
+[12]
+M. L. Fredman,
+How good is the information theory bound in sorting? ,
+Theoret. Comput. Sci. 1 (1976), 355–361.
+[13]
+P. C. Fishburn,
+On the family of linear extensions of a partial order ,
+J. Combin. Theory Ser. B 17 (1974), 240–243.
+doi:10.1016/0095-8956(74)90030-6 .
+[14]
+P. C. Fishburn,
+On linear extension majority graphs of partial orders ,
+J. Combin. Theory Ser. B 21 (1976), 65–70.
+doi:10.1016/0095-8956(76)90028-9 .
+[15]
+W. V. Gehrlein and P. C. Fishburn,
+Linear extension majority cycles for small ( n\leq 9 ) partial orders ,
+Comput. Math. Appl. 20 (1990), 41–44.
+doi:10.1016/0898-1221(90)90239-G .
+[16]
+J. Heitzig and J. Reinhold,
+The number of unlabeled orders on fourteen elements ,
+Order 17 (2000), 333–341.
+doi:10.1023/A:1006431609027 .
+[17]
+J. Kahn and M. Saks,
+Balancing poset extensions ,
+Order 1 (1984), 113–126.
+doi:10.1007/BF00565647 .
+[18]
+S. S. Kislitsyn,
+Finite partially ordered sets and their associated sets of
+permutations ,
+Mat. Zametki 4 (1968), 511–518.
+[19]
+N. Linial,
+The information-theoretic bound is good for merging ,
+SIAM J. Comput. 13 (1984), 795–801.
+[20]
+B. D. McKay and A. Piperno,
+Practical graph isomorphism, II ,
+J. Symbolic Comput. 60 (2014), 94–112.
+doi:10.1016/j.jsc.2013.09.003 .
+[21]
+E. J. Olson and B. E. Sagan,
+On the 1/3 – 2/3 Conjecture ,
+Order 35 (2018), 581–596.
+doi:10.1007/s11083-017-9450-3 .
+[22]
+M. Peczarski,
+The Gold Partition Conjecture ,
+Order 23 (2006), 89–95.
+doi:10.1007/s11083-006-9033-1 .
+[23]
+M. Peczarski,
+The Gold Partition Conjecture for 6-thin posets ,
+Order 25 (2008), 91–103.
+doi:10.1007/s11083-008-9081-9 .
+[24]
+M. Peczarski,
+Comments on the Golden Partition Conjecture ,
+Contrib. Discrete Math. 12 (2017), 106–109.
+doi:10.55016/ojs/cdm.v12i1.62349 .
+[25]
+M. Peczarski,
+The worst balanced partially ordered sets—ladders with broken rungs ,
+Exp. Math. 28 (2019), 181–184.
+doi:10.1080/10586458.2017.1368050 .
+[26]
+A. Sah,
+Improving the 1/3 – 2/3 conjecture for width two posets ,
+Combinatorica 41 (2021), 99–126.
+doi:10.1007/s00493-020-4091-3 .
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

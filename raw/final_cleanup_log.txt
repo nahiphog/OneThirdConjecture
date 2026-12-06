@@ -1,0 +1,26 @@
+start 2026-12-06T11:31:03
+[ok] remove scratch files: 0.0 s
+done
+[ok] leftover jobs before: 0.0 s
+0
+[ok] build all tools: 36.3 s
+built tests
+built census
+built balance_cli
+built trackb
+built triples
+built width2
+built anneal
+built widthcensus
+built findwidth
+built cpc
+built cpcsearch
+[ok] unit tests: 0.7 s
+24854 checks, 0 failures
+[ok] manifest: 18.3 s
+wrote C:\Users\user\Desktop\Kiro\OneThirdConjecture\data\MANIFEST.md (1055 result files)
+[ok] remove caches: 0.0 s
+done
+[ok] leftover jobs after: 0.0 s
+0
+end 2026-12-06T11:31:58

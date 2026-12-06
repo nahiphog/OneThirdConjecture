@@ -1,0 +1,1115 @@
+﻿
+Improving the {1/3}-{2/3} Conjecture for Width Two Posets
+Skip to main content
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Contents
+Reading mode
+Colour theme
+Abstract.
+1 Introduction
+2 Path-Counting Interpretation of Linear Extensions
+2.1 The Interpretation
+2.2 Path-Counting Inequalities
+3 Bounding \delta(P)
+4 A Sequence of Posets with Small Balance Constant
+5 Further remarks
+5.1 Optimal Constants
+5.2 Conjectures and Further Questions
+A Construction Computations
+A.1 Computing t_{i,j}
+A.2 The First 27 Cells
+A.3 The Cell C_{i,j} is in R_{m}
+A.4 Conclusion
+References
+License: arXiv.org perpetual non-exclusive license
+arXiv:1811.01500v2 [math.CO] 18 Jun 2021
+{asydef}
+// Global Asymptote definitions can be put here.
+usepackage("mathdots");
+Improving the \frac{1}{3}-\frac{2}{3} Conjecture for Width Two Posets
+Ashwin Sah
+Address:  Massachusetts Institute of Technology, Cambridge, MA 02139, USA
+Email address: asah@mit.edu
+Abstract.
+Extending results of Linial (1984) and Aigner (1985), we prove a uniform lower bound on the balance constant of a poset P of width 2 . This constant is defined as \delta(P)=\max_{(x,y)\in P^{2}}\min\{\mathbb{P}(x\prec y),\mathbb{P}(y\prec x)\} , where \mathbb{P}(x\prec y) is the probability x is less than y in a uniformly random linear extension of P . In particular, we show that if P is a width 2 poset that cannot be formed from the singleton poset and the three element poset with one relation using the operation of direct sum, then
+\delta(P)\geq\frac{-3+5\sqrt{17}}{52}\approx 0.33876\ldots.
+This partially answers a question of Brightwell (1999); a full resolution would require a proof of the \frac{1}{3}-\frac{2}{3} Conjecture that if P is not totally ordered then \delta(P)\geq\frac{1}{3} .
+Furthermore, we construct a sequence of posets T_{n} of width 2 with \delta(T_{n})\rightarrow\beta\approx 0.348843\ldots , giving an improvement over a construction of Chen (2017) and over the finite posets found by Peczarski (2017). Numerical work on small posets by Peczarski suggests the constant \beta may be optimal.
+Key words and phrases:  \frac{1}{3}-\frac{2}{3} Conjecture, balance constant, poset, width two.
+2010 Mathematics Subject Classification 06A07, 05A20, 05D99
+1. Introduction
+Definition 1.1 .
+Given a fixed, underlying poset (P,\leq) , \mathbb{P}(x\prec y) is the probability that x precedes y in a uniformly random linear extension of P . We define \mathbb{P}(x\prec x)=0 .
+A conjecture dating back to 1968 states that in any finite partial order not a chain, there is a pair (x,y) such that \mathbb{P}(x\prec y)\in\left[\frac{1}{3},\frac{2}{3}\right] . Kislitsyn [ 13 ] , Fredman [ 9 ] , and Linial [ 14 ] independently made this so-called \frac{1}{3}-\frac{2}{3} Conjecture. Each had in mind an application to sorting theory. In particular, this conjecture implies that the number of comparisons needed to fully sort elements that are already known to be in the partial order P is at most (1+o(1))\log_{\frac{3}{2}}e(P) , within a constant factor of the trivial information-theoretic lower bound \log_{2}e(P) . Here e(P) is the number of linear extensions of P .
+Definition 1.2 .
+The balance constant of poset P is
+\delta(P)=\max_{(x,y)\in P^{2}}\min\{\mathbb{P}(x\prec y),\mathbb{P}(y\prec x)\}.
+We can thus restate the \frac{1}{3}-\frac{2}{3} Conjecture as follows.
+Conjecture 1.3 .
+If P is a finite poset that is not totally ordered, then \delta(P)\geq\frac{1}{3} .
+Brightwell [ 3 ] deemed it “one of the major open problems in the combinatorial theory of partial orders.”
+This conjecture is known to be true for certain classes of posets: width 2 by Linial [ 14 ] , height 2 by Trotter, Gehrlein, and Fishburn [ 18 ] , 6 -thin by Peczarski [ 16 ] , semiorders by Brightwell [ 4 ] , N -free posets by Zaguia [ 19 ] , and posets whose Hasse diagram is a forest by Zaguia [ 20 ] .
+We can ask how the balance constant interacts with the fundamental operations of disjoint union and direct sum. (Direct sum will be important in characterizing equality cases.) It is clear that if \oplus denotes direct sum of posets and \sqcup disjoint union of posets then
+\displaystyle\delta(P\oplus Q)
+\displaystyle=\max\{\delta(P),\delta(Q)\},
+\displaystyle\delta(P\sqcup Q)
+\displaystyle\geq\max\{\delta(P),\delta(Q)\}.
+We more formally define P\oplus Q on the union set such that x\leq y precisely when x\leq_{P}y or x\leq_{Q}y or both x\in P and y\in Q . Also, P\sqcup Q is defined on the union such that x\leq y precisely when x\leq_{P}y or x\leq_{Q}y . Thus the \frac{1}{3}-\frac{2}{3} Conjecture is true for direct sums and disjoint unions of posets which satisfy it. It follows easily that the conjecture holds, for instance, for series-parallel posets, i.e. N -free posets. Brightwell, Felsner, and Trotter [ 2 ] showed that if P is not totally ordered, then \delta(P)\geq\frac{5-\sqrt{5}}{10} , improving on methods of Kahn and Saks [ 12 ] . See the survey of Brightwell [ 3 ] for more information on general progress.
+Aigner [ 1 ] showed that the only width 2 posets that achieve equality ( \delta(P)=\frac{1}{3} ) are those formed from \mathbf{1} and \mathcal{E} using the operation of direct sum: \mathbf{1} is the poset with one element and \mathcal{E} is the poset with three elements and exactly one relation x\leq y . Alternatively, \mathcal{E}=(\mathbf{1}\oplus\mathbf{1})\sqcup\mathbf{1} .
+Brightwell [ 3 ] posed the question of understanding in general the structure of the set \mathcal{B}=\{\delta(P):P\text{ a finite partial order}\} , asking whether there is a gap after \frac{1}{3} . Of course, a result of this form would be much stronger than the \frac{1}{3}-\frac{2}{3} Conjecture.
+We answer this question in the affirmative in the width 2 setting, thus extending the results of Aigner [ 1 ] and Linial [ 14 ] . In particular, we prove
+Theorem 1.4 .
+If P is a finite, width 2 poset that cannot be formed from \mathbf{1} and \mathcal{E} using the operation of direct sum, then
+\delta(P)\geq\lambda=\frac{-3+5\sqrt{17}}{52}=0.33876\ldots.
+The proof relies on a path-counting interpretation of linear extensions of width 2 posets, and as noted in Section  5 , computer results seem to indicate that we can improve the constant, potentially to 0.348842 or so.
+On the other side of the issue, Chen [ 6 ] exhibited a sequence of width 2 posets whose balance constants approach \frac{93-\sqrt{6697}}{32}\approx 0.3488999\ldots . Using our path-counting interpretation, we can easily compute balance constants of similar families, and in particular show
+Theorem 1.5 .
+There is a sequence T_{n} of width 2 posets with
+\delta(T_{n})\rightarrow\beta=\frac{5864893+27\sqrt{57}}{16812976}\approx 0.348843\ldots.
+It is worth noting the similarity of our results to some known results about poset entropy. Let \overline{G}(P) be the incomparability graph of P , with vertex set P and an edge between x,y\in P if and only if x and y are incomparable. Let H(P) be the graph entropy of the \overline{G}(P) . Cardinal, Fiorini, Joret, Jungers, and Monro [ 5 ] showed that
+|P|\cdot H(P)\leq 2\log_{2}e(P),
+improving a result of Kahn and Kim [ 11 ] . This is the optimal constant; however, for width 2 posets Fiorini and Rexhep [ 7 ] showed that the multiplicative constant 2 can be improved to 2-\epsilon for some \epsilon\approx 0.26 as long as \overline{G}(P) has no connected component of size 2 . Their methods are unrelated to those of this work, but suggest that “extremal posets” with respect to statistics of linear extensions are somewhat separated from typical posets.
+In Section  2 we outline the key path-counting interpretation of linear extensions of width 2 posets, and prove essential properties of the correspondence. In Section  3 we prove Theorem  1.4 using those properties. In Section  4 we prove Theorem  1.5 by outlining the computations, also based on the path-counting interpretation of linear extensions, that determine \delta(T_{n}) . Auxiliary calculations for this section are contained in Appendix  A . Finally, we discuss the optimal constants and other outstanding questions in Section  5 .
+2. Path-Counting Interpretation of Linear Extensions
+2.1. The Interpretation
+Let P be a finite, width 2 poset. We can reinterpret linear extensions of P in a natural way. First recall that a width w poset can be partitioned into w chains. Hence we can write P=\{a_{1},\ldots,a_{m},b_{1},\ldots,b_{n}\} , where a_{1}\leq\cdots\leq a_{m} and b_{1}\leq\cdots\leq b_{n} (there may also be relations of the form a_{i}\leq b_{j} or b_{j}\leq a_{i} ).
+Definition 2.1 .
+The grid diagram of P is formed as follows. Draw an m\times n grid. Label the segments along the bottom axis by a_{1},\ldots,a_{m} from left to right, and label the segments along the left axis by b_{1},\ldots,b_{n} from bottom to top. Let C_{i,j} the cell in the i th row from the left and j th column from the bottom. We also label all (m+1)(n+1) grid points so that the bottom left is (0,0) and the top right is (m,n) . Thus (i,j) is the top right corner of C_{i,j} . Now, if a_{i}\leq b_{j} then color the cell C_{i,j} red, while if a_{i}\geq b_{j} then color the cell C_{i,j} blue. Let R be the set of red cells, and B the set of blue cells. Finally, let S be the set of C_{i,j} such that 1\leq i\leq m , 1\leq j\leq n , and \mathbb{P}(a_{i}\prec b_{j})\leq\frac{1}{2} .
+It will later be convenient to sometimes color cells C_{0,i} for 1\leq i\leq n red and cells C_{j,0} for 1\leq j\leq m blue, but we do not include such cells in the definition of the sets R and B .
+An example of a width 2 poset P and its corresponding grid diagram is shown in Figure  1 . Notice also that the grid diagram of a poset may depend on its presentation P=\{a_{1},\ldots,a_{m},b_{1},\ldots,b_{n}\} , since there may be multiple ways to decompose it into chains. This is a technicality which will not be too important.
+In order the characterize the structure of grid diagrams, we recall that a Young diagram is a finite collection of boxes arranged in left-justified rows with decreasing row lengths from top to bottom. For our purposes, however, we will also allow a Young diagram to be right-justified with decreasing row lengths from bottom to top, i.e., rotated 180 degrees.
+Proposition 2.2 .
+In the grid diagram of finite width 2 poset P , the sets R and B form Young diagrams. R is left- and top-justified, and B is right- and bottom-justified. Furthermore, R\cap B=\varnothing .
+Proof.
+We see that if C_{i,j} is filled in red, then a_{i}\leq b_{j} . Thus if additionally i^{\prime}\leq i and j\leq j^{\prime} then a_{i^{\prime}}\leq a_{i}\leq b_{j}\leq b_{j^{\prime}} . In particular, i^{\prime}\leq i , j\leq j^{\prime} , and (i,j)\in R together imply that (i^{\prime},j^{\prime})\in R . Therefore R indeed corresponds to a Young diagram which is left- and top-justified. Similarly, B corresponds to a Young diagram which is right- and bottom-justified. Clearly these two Young diagrams do not intersect.
+∎
+Any linear extension \prec of P can be written as a rearrangement of the symbols a_{1},\ldots,a_{m},b_{1},\ldots,b_{n} , interpreted in increasing order. It must contain a_{1},\ldots,a_{m} in that order, and b_{1},\ldots,b_{n} in that order. Hence it corresponds to a path from the bottom left corner (0,0) to the top right corner (m,n) of the grid diagram of P that only goes up and right: the order of the segments used gives precisely the linear extension as written above.
+Furthermore, it is easy to see that the paths corresponding to linear extensions of P are precisely those that stay between B and R .
+Definition 2.3 .
+A up-right path from (0,0) to (m,n) in the grid diagram of P is valid if it stays between B and R .
+Additionally, notice that a_{i}\prec b_{j} if and only if the corresponding path goes below the cell C_{i,j} : the extension must make its j th up move after making its i th right move.
+Figure 1. Example of poset and grid diagram.
+Now, we study the structure of S using its definition from the end of Definition  2.1 .
+Proposition 2.4 .
+In the grid diagram of finite width 2 poset P , the set S forms a right- and bottom-justified Young diagram satisfying B\subseteq S and S\cap R=\varnothing .
+Proof.
+Notice that if a_{i^{\prime}}\prec b_{j^{\prime}} , i\leq i^{\prime} , and j^{\prime}\leq j then a_{i}\prec b_{j} . Thus
+\mathbb{P}(a_{i^{\prime}}\prec b_{j^{\prime}})\leq\mathbb{P}(a_{i}\prec b_{j})
+if i\leq i^{\prime} and j^{\prime}\leq j . In particular, i\leq i^{\prime} , j^{\prime}\leq j , and (i,j)\in S imply (i^{\prime},j^{\prime})\in S . Thus S is a right- and bottom-justified Young diagram. Also, if a_{i}\geq b_{j} then clearly \mathbb{P}(a_{i}\prec b_{j})=0 so that (i,j)\in S . Thus B\subseteq S . Similarly, we see that if a_{i}\leq b_{j} then \mathbb{P}(a_{i}\prec b_{j})=1 , hence S\cap R=\varnothing .
+∎
+We will often consider the path \partial S along the border of S , from the bottom left corner to top right corner of our grid diagram. From this path S can be reconstructed. It is a path which stays between R and B , by Proposition  2.4 . An example is shown in Figure  1 . \partial S will be denoted by a dotted arrow in all figures.
+Incidentally, \partial S thus corresponds to a linear extension \prec_{0} of P due to the correspondence between paths and linear extensions given earlier. Furthermore, we see that a_{i}\prec_{0}b_{j} if and only if a_{i} comes before b_{j} in \partial S , which means cell C_{i,j} is not in S . By definition of S , this occurs precisely when \mathbb{P}(a_{i}\prec b_{j})>\frac{1}{2} . This demonstrates that x\prec_{0}y if and only if \mathbb{P}(x\prec y)>\frac{1}{2} or \mathbb{P}(x\prec y)=\frac{1}{2} and y=a_{i} and x=b_{j} for some i,j . (Fishburn [ 8 ] showed that there are posets with no transitive relation \prec_{0} satisfying x\prec_{0}y if \mathbb{P}(x\prec y)>\frac{1}{2} .)
+Figure 2. Example of poset sum.
+Finally, it will be useful to understand the structure of a grid diagram of a poset direct sum.
+Proposition 2.5 .
+If in the grid diagram of finite width 2 poset P the sets B and R have cells that share a vertex, then P decomposes as a direct sum. Otherwise, if either the bottom left or top right cell of the grid diagram is in B\cup R , then P decomposes as a direct sum.
+Proof.
+First suppose that B and R have cells that share a vertex (i,j) . Consider the induced subposets P_{1} and P_{2} of P obtained by restricting to \{a_{1},\ldots,a_{i},b_{1},\ldots,b_{j}\} and \{a_{i+1},\ldots,a_{m},b_{j+1},\ldots,b_{n}\} , respectively.
+Since (i,j) is the vertex of some cell of B , we see that the cells C_{i^{\prime},j^{\prime}} for i^{\prime}\geq i+1 and j^{\prime}\leq j are in B . Similarly, the cells C_{i^{\prime},j^{\prime}} for i^{\prime}\leq i and j^{\prime}\geq j+1 are in R . Unwinding the definition of B and R , this demonstrates that every element of P_{1} is less than every element of P_{2} when considered as part of the entire poset P . Thus P=P_{1}\oplus P_{2} , as desired.
+Now suppose that the bottom left cell of the grid diagram is in R . The other three cases are symmetric. Then C_{1,1}\in R , which means C_{1,j}\in R for all 1\leq j\leq n . Thus a_{1}\leq b_{j} for all 1\leq j\leq n , while a_{1}\leq a_{i} for all 2\leq i\leq m by definition. Therefore every element of \{a_{1}\} is less than every element of \{a_{2},\ldots,a_{m},b_{1},\ldots,b_{m}\} , and a similar argument to above shows that P decomposes as a direct sum.
+∎
+An example of direct sum decomposition is shown in Figure  2 .
+2.2. Path-Counting Inequalities
+Fix an underlying poset P=\{a_{1},\ldots,a_{m},b_{1},\ldots,b_{n}\} with a_{1}\leq\cdots\leq a_{m} and b_{1}\leq\cdots\leq b_{n} as earlier. We construct the grid diagram of P , defining B , R , and S as above, and we additionally assume that P does not decompose as a direct sum.
+Definition 2.6 .
+Let t_{i,j} be the number of up-right paths from (0,0) to (i,j) that stay between B and R . Let r_{i,j} be the number of down-left paths from (m,n) to (i,j) that stay between B and R .
+An example of this definition is shown in Figure  3 . These numbers satisfy recursive relations t_{i,j}=t_{i-1,j}+t_{i,j-1} and r_{i,j}=r_{i+1,j}+r_{i,j+1} provided (i,j) is connected to (0,0) via an up-right path that stays between B and R . We define t_{i,j}=r_{i,j}=0 unless 0\leq i\leq m and 0\leq j\leq n . (Notice that the recursions do not hold for (i,j)\in\{(2,0),(0,3)\} in Figure  3 , and instead t_{i,j}=r_{i,j}=0 .)
+Figure 3. Example of [t_{i,j},r_{i,j}] for the poset from Figure  1 .
+We will show that these sequences naturally give rise to log-concave sequences. Recall that a sequence (c_{i})_{i=1}^{k} is log-concave if c_{i}>0 for 1\leq i\leq k and c_{i}^{2}\geq c_{i-1}c_{i+1} for 2\leq i\leq k-1 . We say that (c_{i})_{i=1}^{k} is log-concave with surrounding zeros if the zeros only form a block at the beginning and end of the sequence, and the remainder is log-concave.
+First, we need a lemma about general log-concave sequences.
+Lemma 2.7 .
+If (c_{i})_{i=1}^{k} is log-concave then so is (d_{i})_{i=1}^{k} where
+d_{i}=\sum_{j=1}^{i}c_{j}.
+This is straightforward to prove with explicit computations and induction, but it is also a special case of a result of Hoggar [ 10 ] which states that the convolution of two log-concave sequences is log-concave. Convolution with a sequence of 1 s demonstrates the desired result.
+Figure 4. Log-concavity proof figure.
+Lemma 2.8 .
+For every 0\leq j\leq n , the sequences (t_{i,j})_{i=0}^{m} and (r_{i,j})_{i=0}^{m} are log-concave with surrounding zeros. For every 0\leq i\leq m , the sequences (t_{i,j})_{j=0}^{n},(r_{i,j})_{j=0}^{n} are log-concave with surrounding zeros.
+Proof.
+Notice that no paths staying between B and R end at a point that is strictly within B or R , so there are potentially many 0 s in these sequences, but we can see that they surround the positive part in the middle.
+By symmetry it suffices to prove that (t_{i,j})_{i=0}^{m} is log-concave with surrounding zeros. We do this by induction on j .
+The base case j=0 is trivial: t_{i,0}\in\{0,1\} for 0\leq i\leq m , and the sequence starts with t_{0,0}=1 before permanently transitioning into 0 s after some point.
+Now assume that j=\ell+1 , and assume the truth of the required assertion for j=\ell . Suppose that (t_{i,\ell})_{i=0}^{m} is of the form 0,0,\ldots,0,c_{1},c_{2},\ldots,c_{t},0,\ldots,0 , where c_{i}>0 for 1\leq i\leq t . Then we know that (c_{i})_{i=1}^{t} is log-concave.
+Let k be the first index such that the lattice point directly above c_{k} is not in the strict interior of R . Figure  4 depicts this situation, with the region between the solid lines denoting the cells not in B\cup R . We see that the next higher row of values, (t_{i,\ell+1})_{i=0}^{m} , is
+0,\ldots,0,c_{k},c_{k}+c_{k+1},\ldots,c_{k}+\cdots+c_{t-1},c_{k}+\cdots+c_{t},c_{k}+\cdots+c_{t},\ldots,c_{k}+\cdots+c_{t},0,\ldots,0,
+using the recurrence t_{i,j}=t_{i-1,j}+t_{i,j-1} in the obvious way. Now apply Lemma  2.7 and notice that (c_{k}+\cdots+c_{t})^{2}\geq(c_{k}+\cdots+c_{t-1})(c_{k}+\cdots+c_{t}) to establish the log-concavity of the nonzero portion, which finishes the proof.
+∎
+Finally, it is useful to note that the number of valid paths through (i,j) is r_{i,j}t_{i,j} .
+3. Bounding \delta(P)
+In this section we prove Theorem  1.4 , which we restate here.
+See 1.4
+Proof.
+Since \delta(P\oplus Q)=\max\{\delta(P),\delta(Q)\} , as noted in Section  1 , we may assume that P cannot be decomposed as a direct sum. By hypothesis, we know P is not \mathbf{1} or \mathcal{E} .
+Now if the grid diagram of P is a 1\times n or m\times 1 rectangle, then B=R=\varnothing (else P decomposes as a direct sum).
+We then easily see that there is a pair x,y\in P with \mathbb{P}(x\prec y)=\frac{1}{2} if n is odd, and if n=2k is even then there is a pair with \mathbb{P}(x\prec y)=\frac{k}{2k+1}\geq\frac{2}{5} when k\geq 2 . Notice that n=2 is impossible since P is not \mathcal{E} .
+Therefore, we can assume that P is not decomposable as a direct sum, and has both dimensions at least 2 in its grid diagram.
+Now fix our underlying poset P=\{a_{1},\ldots,a_{m},b_{1},\ldots,b_{n}\} with a_{1}\leq\cdots\leq a_{m} and b_{1}\leq\cdots\leq b_{n} as in Section  2 . We have m,n\geq 2 and know that P does not decompose as a direct sum. We define B , R , and S as before.
+We will be doing casework on the configuration of B , R , and S in the bottom left corner of the grid diagram of P . As noted earlier, we will often consider the path \partial S along the border of S . In figures \partial S is denoted by a dotted line where a solid grid line would normally be. The special property \partial S has is that if a cell C_{i,j} is below and to the right of \partial S , i.e. if C_{i,j}\in S , then at most \frac{1}{2} of all valid paths pass below C_{i,j} . Thus, since \delta(P) is the balance constant, we can deduce that actually at most a \delta(P) fraction of valid paths pass below C_{i,j} . This property, which we call the balance property , as well as its mirror for cells above and to the left of \partial S will be exploited several times in the following argument.
+Figure 5. Lemma  3.1 configurations.
+For the statement of our first lemma, recall that the cells C_{0,j} for 1\leq j\leq n are implicitly colored red and C_{i,0} for 1\leq i\leq m are implicitly colored blue; thus, the configurations identified in the lemma might be flush against the bottom or left of the grid diagram of P .
+Lemma 3.1 ( \frac{2}{5} -Lemma) .
+If one of the two images in Figure  5 appears within the grid diagram of P with blue and red cells in the corresponding places and with \partial S including the three segments shown, then
+\delta(P)\geq\frac{2}{5}.
+Proof.
+Let \delta=\delta(P) .
+Without loss of generality we work with the situation on the left. Let a , b , and c be the number of valid paths of the grid diagram of P that pass through segments s_{1} , s_{2} , and s_{3} respectively. Let p=e(P) be the total number of valid paths, or equivalently linear extensions of P . Notice that the paths may also go through segments parallel to s_{1} , s_{2} , and s_{3} that are outside of the small portion depicted in Figure  5 .
+Now, since cell C_{i,j+1} is below \partial S , the balance property implies that the number of valid paths that pass below it is at most \delta p . Indeed, the fraction of valid paths passing on segments below it is precisely the probability \mathbb{P}(a_{i}\prec b_{j+1}) , and since the fraction is at most \frac{1}{2} (since C_{i,j+1}\in S ), it must actually be at most \delta . Similarly, the number of valid paths passing this horizontal section strictly above segment s_{3} is at most \delta p . For this we use the balance property applied to cell C_{i,j+2} . Explicitly, the number of such paths is precisely the probability \mathbb{P}(b_{j+2}\prec a_{i}) . It is at most \frac{1}{2} (since C_{i,j+2}\notin S ) hence it must actually be at most \delta . Also, if C_{i,j+2} does not exist, then we are at the edge of the grid and this number of paths above is in fact 0 . Now, the total number of valid paths is p , hence the number of valid paths passing through segment s_{3} must be at least (1-2\delta)p . That is, c\geq(1-2\delta)p .
+However, it is also clear that a\geq b\geq c . Indeed, we can exhibit an injection from valid paths passing through s_{3} to valid paths passing through s_{2} (and similar for s_{2} and s_{1} ): any such path has a portion from (i-1,j) to (i,j+1) that we reflect over the cell C_{i,j+1} .
+Thus a,b\geq(1-2\delta)p . However, we showed earlier that the number of paths passing below cell C_{i,j+1} was at most \delta p . This yields
+2(1-2\delta)p\leq a+b\leq\delta p,
+which gives the desired result as p>0 .
+∎
+Now suppose that P also satisfies \delta(P)<\lambda=\frac{-3+5\sqrt{17}}{52} . We shall derive a contradiction using Lemma  3.1 and some cases. Without loss of generality, \partial S , which starts at (0,0) , goes through (1,0) . Indeed, if not then we can switch the symmetric roles of \{a_{1},\ldots,a_{m}\} and \{b_{1},\ldots,b_{n}\} , which serves to reflect the grid diagram.
+Lemma 3.2 (Structure Lemma) .
+The bottom left of the grid diagram of P is one of the 9 diagrams depicted in Figure  6 .
+Proof.
+Recall that no blue cells are above \partial S and no red cells are below it. Notice that since P does not decompose as a direct sum, C_{1,1} is neither colored red nor blue.
+We know \delta(P)<\frac{2}{5} , which means that by Lemma  3.1 the path \partial S must go through (1,1) . Notice that \partial S must continue past this point since we know that the grid diagram has both dimensions at least 2 .
+If \partial S continues through (1,2) , then consider C_{1,2} . Either it is empty, yielding Case  1 , or it is red. If it is red, we can again apply Lemma  3.1 to deduce that \partial S must then immediately go right, passing through (2,2) . Indeed, if it goes farther up and then later goes right, then a figure as in Lemma  3.1 will appear. Recalling that P is not a direct sum, the cells C_{2,1} and C_{2,2} are not blue and thus we are in Case  2 .
+Otherwise \partial S goes through (2,1) . If C_{2,1} is blue we get Case  3 . Otherwise it has no color.
+Now we look at where \partial S continues. If it goes through (3,1) next then there are two possibilities. If C_{3,1} is not blue, then we obtain Case  4 . Otherwise, we see by Lemma  3.1 that \partial S must immediately go up. Now we see that C_{3,2} and C_{2,2} should not be red since otherwise this would violate the condition that P does not decompose as a direct sum. Thus they have no color: as they are above \partial S , they cannot be blue. Thus there are only two cases, depending on whether or not C_{1,2} is red. Not red gives Case  5 and red gives Case  6 .
+The other possibility is that \partial S continues through (2,2) instead. Now we look at C_{1,2} . If it is empty, we obtain Case  7 . Otherwise, it is red. Now, look at C_{2,2} . If it is empty, we obtain Case  9 .
+Finally, we have the case in which both C_{1,2} and C_{2,2} are red. Then, by similar arguments using Lemma  3.1 , \partial S must immediately move right. Then we see by virtue of P not decomposing as a direct sum that C_{3,1} and C_{3,2} are empty. Thus we are left with Case  8 .
+∎
+Figure 6. Cases of Lemma  3.2 .
+Now we dispatch the 9 cases in order. Many of the proofs only need to use linear inequalities, but Cases 4 and 9 need the log-concavity inequalities of Lemma  2.8 .
+Again, let p=e(P)=r_{0,0}=t_{m,n} be the number of valid paths. All the cases are similar to the first (although Cases 4 and 9 have some modifications), so they are condensed.
+Case 1 .
+Proof.
+Let (a,b,c,d)=\frac{1}{p}(r_{1,0},r_{1,1},r_{1,2},r_{0,2}) , as indicated in Figure  6 . We then easily see that the fraction of valid paths that pass through (1,0) is precisely a . Similarly, the fraction of paths going through (1,1) is 2b , the fraction going through (1,2) is 3c , and the fraction going through (0,2) is d . (We are using the fact from Section  2 that the number of valid paths through (i,j) is t_{i,j}r_{i,j} .)
+Since cell C_{1,1} is above \partial S , the balance property tells us that the fraction of valid paths that go above C_{1,1} is at most \delta . We can see that this fraction is precisely \frac{1\cdot r_{0,1}}{p}=b+d , using the recurrence for the r_{i,j} sequence. Thus b+d\leq\delta .
+The cell C_{2,2} is below \delta S . Thus the fraction of paths above it is at least 1-\delta (if this cell does not exist in the grid diagram, then the fraction is exactly 1 , which also satisfies this inequality). These paths go through the segment from (0,1) to (0,2) or the segment from (1,1) to (1,2) . The total number of such paths is 2(cp)+1(dp)=(2c+d)p . Thus the fraction is 2c+d , yielding 2c+d\geq 1-\delta .
+Additionally, it is clear from the recurrence relation that a\geq b\geq c\geq 0 and d\geq c\geq 0 . Finally, p=r_{0,0}=r_{0,1}+r_{1,0}=r_{0,1}+r_{1,1}+r_{0,2}=(a+b+d)p , hence a+b+d=1 .
+Thus, overall, we have
+\displaystyle\delta
+\displaystyle\geq b+d,
+\displaystyle 2c+d
+\displaystyle\geq 1-\delta,
+\displaystyle a
+\displaystyle\geq b,
+\displaystyle b
+\displaystyle\geq c,
+\displaystyle d
+\displaystyle\geq c,
+\displaystyle c
+\displaystyle\geq 0,
+\displaystyle a+b+d
+\displaystyle=1.
+In this linear programming relaxation, we can show that \delta\geq\frac{2}{5} . Indeed, multiply the above relations respectively by \frac{3}{5},\frac{2}{5},0,\frac{3}{5},\frac{1}{5},0,0 and add.
+This contradicts our assumption that \delta(P)<\lambda=\frac{-3+5\sqrt{17}}{52} .
+∎
+Case 2 .
+Proof.
+Let (a,b,c,d)=\frac{1}{p}(r_{2,0},r_{2,1},r_{2,2},r_{1,2}) . Similar to Case  1 , we see a\geq b\geq c\geq 0 and d\geq c .
+Using that C_{1,1} is above \partial S , we find that the fraction of valid paths going above it is at most \delta . Thus b+d\leq\delta , since we easily see r_{0,1}=r_{1,1}=r_{2,1}+r_{1,2}=(b+d)p .
+Using that C_{2,2} is below \partial S , the fraction of valid paths going above it is at least 1-\delta . Hence we see 2d\geq 1-\delta .
+Finally, we use C_{2,3} . The fraction of valid paths that go below it is at least 1-\delta . (Again, if C_{2,3} is not in the grid diagram since the diagram only has two columns, then the fraction is in fact 1 .) The fraction of such paths is a+2b+2c\geq 1-\delta .
+Hence
+\displaystyle\delta
+\displaystyle\geq b+d,
+\displaystyle 2d
+\displaystyle\geq 1-\delta,
+\displaystyle a+2b+2c
+\displaystyle\geq 1-\delta,
+\displaystyle a
+\displaystyle\geq b,
+\displaystyle b
+\displaystyle\geq c,
+\displaystyle d
+\displaystyle\geq c,
+\displaystyle c
+\displaystyle\geq 0,
+\displaystyle a+2b+2d
+\displaystyle=1.
+Multiplying these relations respectively by \frac{2}{5},\frac{2}{5},\frac{1}{5},0,\frac{2}{5},0,0,-\frac{1}{5} and adding yields \delta\geq\frac{2}{5} . (Note that the last relation is an equality, hence the negative coefficient is justified.)
+This again contradicts our assumption.
+∎
+Case 3 .
+Proof.
+We see 0\leq a\leq b\leq c , and using C_{1,1} gives b\geq 1-\delta . We also have b+c=1 . Thus 1=b+c\geq 2b\geq 2(1-\delta) , hence \delta\geq\frac{1}{2} , contradicting our assumption.
+∎
+Case 4 .
+Proof.
+Again a\geq b\geq 0,e\geq d\geq c\geq b , and a+c+d+e=\frac{r_{0,0}}{p}=1 . Using that C_{1,1} is above \partial S yields e\leq\delta ; using C_{2,1} gives a+c\leq\delta ; using C_{3,2} yields a+3b\geq 1-\delta .
+Finally, we (for the first time) need Lemma  2.8 on the log-concavity of the t and r sequences. In particular, it implies that r_{2,1}^{2}\geq r_{1,1}r_{3,1} , which after dividing by p yields c^{2}\geq bd . Thus
+\displaystyle\delta
+\displaystyle\geq e,
+\displaystyle\delta
+\displaystyle\geq a+c,
+\displaystyle a+3b+\delta
+\displaystyle\geq 1,
+\displaystyle c^{2}
+\displaystyle\geq bd,
+\displaystyle a\geq b
+\displaystyle\geq 0,
+\displaystyle e\geq d\geq c
+\displaystyle\geq b,
+\displaystyle a+c+d+e
+\displaystyle\geq 1.
+(We have weakened the equality to an inequality.) We claim that any real numbers satisfying these inequalities will also satisfy \delta>\frac{9}{25}=0.36 , which will finish this case. Assume for the sake of contradiction that there is some solution with \delta\leq 0.36 . Notice that multiplying all of (\delta,a,b,c,d,e) by \mu>1 preserves all of these inequalities, hence we may assume that \delta=0.36 .
+Now a+c\leq 0.36 and a+c+d+e\geq 1 so d+e\geq 0.64 . Also, 0.36\geq e , so d\geq 0.28 . Then c^{2}\geq bd\geq 0.28b .
+We have a\geq b and a\geq 0.64-3b while a\leq 0.36-c , giving 0.36-c\geq b and 0.36-c\geq 0.64-3b . Thus b+c\leq 0.36 and 3b-c\geq 0.28 . Recall that c\geq b .
+Thus c\leq 0.36-b and c\leq 3b-0.28 , yielding b\leq 3b-0.28 and thus b\geq 0.14 as well as b\leq 0.36-b and thus b\leq 0.18 . Therefore b\in[0.14,0.18] , which contradicts 0.28b\leq c^{2}\leq(3b-0.28)^{2} . Thus we are done with this case.
+(As it happens, the optimal constant for the system above is \delta=\frac{-1+2\sqrt{13}}{17} .)
+∎
+Case 5 .
+Proof.
+Again a\geq b\geq 0,e\geq d\geq c\geq b , and 3a+3c+2d+e=1 . Using C_{1,1} yields 2a+2c+d\geq 1-\delta . Using C_{2,1} yields a+c\leq\delta . Using C_{3,2} yields 3a\geq 1-\delta . Finally, using C_{4,2} gives 3b+3c+2d+e\geq 1-\delta . It is easily checked that this linear program yields \delta\geq\frac{2}{5} , giving the desired contradiction.
+∎
+Case 6 .
+Proof.
+Again a\geq b\geq 0 , and d\geq c\geq b , and 3a+3c+2d=1 . Using C_{1,1} yields 2a+2c+d\geq 1-\delta . Using C_{2,1} yields a+c\leq\delta . Using C_{3,2} yields 3a\geq 1-\delta . Finally, using C_{4,2} yields 3b+3c+2d\geq 1-\delta . (These are essentially the same as last case, except e=0 and we do not have e\geq d .)
+It is easily checked that this linear program gives \delta\geq\frac{5}{13} , giving the desired contradiction.
+∎
+Case 7 .
+Proof.
+Again a\geq b\geq c\geq 0 , and e\geq d\geq c , and a+2b+2d+e=1 . Using C_{1,1} yields b+d+e\leq\delta ; using C_{2,1} yields a\leq\delta ; using C_{2,2} yields a+2b\geq 1-\delta ; using C_{3,2} yields 3c+2d+e\geq 1-\delta . It is easily checked that this linear program yields \delta\geq\frac{7}{19} , giving the desired contradiction.
+∎
+Case 8 .
+Proof.
+Again a\geq b\geq c\geq 0 , and d\geq c , and a+3b+3d=1 . Using C_{2,1} yields a+b+d\leq\delta ; using C_{3,2} yields a+3b\leq\delta ; using C_{3,3} yields a+3b+3c\geq 1-\delta . It is easily checked that this linear program yields \delta\geq\frac{9}{23} , giving the desired contradiction.
+∎
+Case 9 .
+Proof.
+Again a\geq b\geq c\geq 0 , and d\geq c , and a+2b+2d=1 . Using C_{1,1} yields b+d\leq\delta ; using C_{2,1} yields a\leq\delta ; using C_{2,2} yields 2d\leq\delta ; using C_{3,2} yields 3c+2d\geq 1-\delta . Finally, the log-concavity result of Lemma  2.8 gives b^{2}\geq ac , similar to before. Thus, in particular we have
+\displaystyle\delta
+\displaystyle\geq b+d,
+\displaystyle\delta
+\displaystyle\geq a,
+\displaystyle\delta
+\displaystyle\geq 2d,
+\displaystyle 3c+2d+\delta
+\displaystyle\geq 1,
+\displaystyle b^{2}
+\displaystyle\geq ac,
+\displaystyle a\geq b\geq c
+\displaystyle\geq 0,
+\displaystyle d
+\displaystyle\geq c,
+\displaystyle a+2b+2d
+\displaystyle\geq 1.
+As in Case  4 , we weakened the equality to an inequality. Now assume for the sake of contradiction that there was a solution (\delta,a,b,c,d) to these inequalities with \delta<\lambda=\frac{-3+5\sqrt{17}}{52} . Then multiply each of (\delta,a,b,c,d) by \mu>1 to make \delta=\lambda . All the inequalities are preserved, except that 3c+2d+\delta>1 and a+2b+2d>1 are now strict.
+Now b+d\leq\lambda and a+2b+2d>1 give a>1-2\lambda , hence b^{2}>(1-2\lambda)c (or b=c=0 , which immediately implies 2\lambda\geq\lambda+2d>1 , a contradiction). Additionally, the inequalities a\leq\lambda and a+2b+2d>1 give b+d>\frac{1-\lambda}{2} . Thus we have the following list of inequalities:
+\displaystyle b+d\leq\lambda,2d\leq\lambda,c\leq d,
+\displaystyle 3c+2d>1-\lambda,b^{2}>(1-2\lambda)c,2b+2d>1-\lambda.
+In particular, we have 3c>1-\lambda-2d along with c\leq d and c<\frac{b^{2}}{1-2\lambda} . Thus 5d>1-\lambda and 3b^{2}>(1-2\lambda)(1-\lambda-2d) . This gives us
+\displaystyle b+d\leq\lambda,2d\leq\lambda,
+\displaystyle 5d>1-\lambda,2b+2d>1-\lambda,3b^{2}>(1-2\lambda)(1-2\lambda-2d).
+Now let x=b+d and y=d . Then we know x\in\left(\frac{1-\lambda}{2},\lambda\right] and y\in\left(\frac{1-\lambda}{5},\frac{\lambda}{2}\right] , as well as
+3(x-y)^{2}-(1-2\lambda)(1-\lambda-2y)>0.
+Since \lambda<\frac{1}{2} we know that x>y , so that \lambda-y\geq x-y>0 . Thus 3(\lambda-y)^{2}-(1-2\lambda)(1-\lambda-2y)>0 . Since \lambda=\frac{-3+5\sqrt{17}}{52} , we can check that the roots of this quadratic are \frac{1-\lambda}{5}<\frac{53\lambda-13}{15} . Thus we have y<\frac{1-\lambda}{5} or y>\frac{53\lambda-13}{15}>\frac{\lambda}{2} . But this contradicts our assertion that y\in\left(\frac{1-\lambda}{5},\frac{\lambda}{2}\right] . We have our desired contradiction.
+∎
+Thus all cases are exhausted, and the theorem is proved.
+∎
+4. A Sequence of Posets with Small Balance Constant
+We now construct the posets T_{n} and give the major calculations demonstrating that
+\delta(T_{n})\rightarrow\beta=\frac{5864893+27\sqrt{57}}{16812976},
+thus proving Theorem  1.5 . Many of the minor calculations have been relegated to Appendix  A .
+The poset T_{n} depends on a positive integer parameter n , and has Hasse diagram as in Figure  7 . There are n copies of the circled pattern in the middle section; there are five initial circled patterns and five terminal circled patterns. Notice that the top strand has 2n+21 elements, and the bottom has 2n+20 .
+Figure 7. Hasse diagram of T_{n} , elements increasing from left to right.
+Figure 8. Grid diagram of T_{n} , with t_{i,j} relations.
+The grid diagram is shown in Figure  8 with t_{i,j} numbers. It is made to be wider than it is tall by 1 . Notice that the n repeated objects from the Hasse diagram correspond to the n different 3\times 2 rectangles, which are denoted by R_{1},\ldots,R_{n} . We let a_{m}=t_{2m+8,2m+8} and b_{m}=t_{2m+9,2m+8} for 1\leq m\leq n+1 . Thus if 1\leq m\leq n then a_{m} and b_{m} are the values of t_{i,j} in the bottom left of R_{m} , as shown in Figure  8 . Similarly, if 1\leq m\leq n then a_{m+1} and b_{m+1} are the values of t_{i,j} in the top right of R_{m} .
+This allows us to (using the t_{i,j} recurrences) determine the values at every point in the grid. Notice that a_{m+1}=3a_{m}+3b_{n} and b_{m+1}=4a_{m}+6b_{m} since the pair (a_{m+1},b_{m+1}) corresponds to the top right portion of R_{m} .
+We can also explicitly compute t_{i,j} for 0\leq i\leq 11 and 0\leq j\leq 10 , although the results are not pictured here. Such computation yields (a_{1},b_{1})=(19212,35784) . This allows us to solve the linear recurrences for (a_{m},b_{m}) , hence determining t_{i,j} values within R_{1},\ldots,R_{n} . Additionally, with the pair (a_{n+1},b_{n+1}) we can determine the t_{i,j} values for the top right portion of the grid diagram of T_{n} . In particular, we can check that t_{2n+21,2n+20}=p=16572a_{n+1}+19212b_{n+1} .
+Notice that the grid diagram is symmetric under 180 degree rotation, which means that r_{i,j}=t_{2n+21-i,2n+20-j} . Now, the total number of paths through (i,j) is r_{i,j}t_{i,j}=t_{2n+21-i,2n+20-j}t_{i,j} . For a given cell C_{i,j} , we want to calculate the fraction of paths that go below or above it. Notice that for C_{1,1} , the number of paths above it equals the number of paths through (0,1) , which is r_{0,1}=t_{2n+21,2n+19}=5781a_{n+1}+6702b_{n+1} . Hence the fraction is
+\displaystyle\mathbb{P}(y\prec x)=\frac{5781a_{n+1}+6702b_{n+1}}{16572a_{n+1}+19212b_{n+1}},
+where y is the smallest of the chain of length 2n+20 while x is the smallest of the chain of length 2n+21 .
+Solving the recurrence shows that a_{n} and b_{n} are combinations of (9\pm\sqrt{57})^{n} , and that the above fraction limits to \beta=\frac{5864893+27\sqrt{57}}{16812976} as n\rightarrow\infty .
+We claim that the above probability is the closest to \frac{1}{2} , i.e., it equals the balance constant \delta(T_{n}) . This completes the proof.
+We have complete control over the number of paths through any square: for example, the number of paths through the bottom left corner of R_{m} is a_{m}\cdot(4a_{n+1-m}+6b_{n+1-m}) . Furthermore, most cells C_{i,j} are already blue or red (which corresponds to \mathbb{P}(x\prec y) values of 0,1 ). The ones that are not fall into finitely many classes: the ones at the two ends, and ones within R_{m} . Each of these have fraction explicitly computable as a fraction of these recurrent sequences. For instance, \frac{a_{m}(4a_{n+1-m}+6b_{n+1-m})}{16572a_{n+1}+19212b_{n+1}} is one such ratio. Thus the matter at hand reduces to finitely many inequalities of linearly recurrent sequences (for which we have explicit formulas). Checking the details is not so interesting. Refer to Appendix  A for these details.
+This justifies Theorem  1.5 .
+5. Further remarks
+5.1. Optimal Constants
+Using computers to extend the casework in the method we use a little further seems to indicate that, in fact, for width 2 posets not obtainable from \mathbf{1} and \mathcal{E} using direct sums, we have \delta(P)\geq 0.348842 or so. However, due to numerical precision issues it is not stated as a result here. Nevertheless, we expect it to not be hard to use quantifier elimination programs to verify the constant to this level of precision. There seem to be fundamental obstructions to further exploring the tree of cases, however: at some point it seems to be impossible to effectively prune the branches of the tree while approaching the optimal constant.
+5.2. Conjectures and Further Questions
+Regardless of the difficulties mentioned above, we ask whether the family exhibited above is optimal.
+Conjecture 5.1 .
+If P is a finite, width 2 poset that cannot be formed from \mathbf{1} and \mathcal{E} using the operation of direct sum, then
+\delta(P)\geq\beta.
+Numerical results of Peczarski [ 17 ] on small posets suggest that the optimal constant is near 0.348843 . Combining with the speculations above, this suggests that \beta is in roughly the right range to be the optimal constant. We can also ask whether our results extend to all posets, not just width 2 .
+Conjecture 5.2 .
+There exists an absolute constant \varepsilon>0 such that if P is a finite poset not obtainable from \mathbf{1} and \mathcal{E} using direct sums, then
+\delta(P)\geq\frac{1}{3}+\varepsilon.
+(Can we take \varepsilon=\beta-\frac{1}{3} ?)
+Olson and Sagan [ 15 ] asked if, given any poset P of width at least 3 , there exists a poset Q with smaller width such that \delta(Q)<\delta(P) . We ask a more general and precise question.
+Conjecture 5.3 .
+Let \mathcal{B}_{w}=\{\delta(P):P\text{ is a finite poset of width }w\} and let \delta_{w}=\inf\mathcal{B}_{w} . Then
+0=\delta_{1}<\frac{1}{3}=\delta_{2}<\delta_{3}<\cdots.
+Kahn and Saks [ 12 ] pose the following conjecture.
+Conjecture 5.4 .
+\lim_{w\rightarrow\infty}\delta_{w}=\frac{1}{2}.
+Other questions about balance constants of partial orders can be found in the survey of Brightwell [ 3 ] . We conclude by asking the following.
+Question 5.5 .
+What, in general, can be said about the topologies of \mathcal{B} and \mathcal{B}_{w} ? What can be said of the structure of the fibers \delta^{-1}(r) for r\in\mathbb{Q}\cap\left[0,\frac{1}{2}\right] ?
+Acknowledgements
+This research was conducted at the University of Minnesota, Duluth REU run by Joe Gallian. It was supported by NSF/DMS grant 1659047 and NSA grant H98230-18-1-0010. The author would like to thank Joe Gallian for running the program and for useful comments. The author would also like to thank Mitchell Lee and Evan Chen for helpful comments on the manuscript. Finally, the author thanks the anonymous referees for several helpful comments which improved the paper.
+Appendix A Construction Computations
+We use the notations and facts introduced in Section  4 . First we will study and compute the values of t_{i,j} for all relevant points (i,j) . Then, using the fact that the number of valid paths passing through (i,j) is t_{i,j}r_{i,j}=t_{2n+21-i,2n+20-j}t_{i,j} as noted in Section  4 , we compute the number of valid paths going above and below each cell C_{i,j} . We then relate these fractions to the balance constant and prove the required inequalities. In the end there will be 27 inequalities in the positive integer n and 3 inequalities in the positive integers 1\leq m\leq n .
+For convenience, we will denote p_{i,j}=t_{i,j}r_{i,j} and p=p_{0,0} . Note that p is the number of linear extensions of T_{n} .
+A.1. Computing t_{i,j}
+Using t_{0,0}=1 and the recurrence for t_{i,j} from Section  2 allows us to explicitly compute t_{i,j} for 0\leq i\leq 11 and 0\leq j\leq 10 . They are compiled in Figure  9 (note that these must be rotated 90 degrees counterclockwise if one wants to superimpose it over the grid diagram Figure  8 ).
+Notice that, as mentioned in Section  4 , this means (a_{1},b_{1})=(19212,35784) . Now, we also want to compile the values of t_{2n+21-i,2n+20-j} for 0\leq i\leq 11 and 0\leq j\leq 10 . We can use the recurrence of Section  2 along with the initial values t_{2n+10,2n+10}=a_{n+1} and t_{2n+11,2n+10}=b_{n+1} to compute these as linear combinations of a_{n+1} and b_{n+1} .
+Thus we can write t_{2n+21-i,2n+20-j}=c_{i,j}a_{n+1}+d_{i,j}b_{n+1} for positive integers c_{i,j} and d_{i,j} when 0\leq i\leq 11 and 0\leq j\leq 10 . These are tabulated in Figure  10 and Figure  11 .
+Putting it all together, we see that the number of valid paths p_{i,j} through (i,j) when 0\leq i\leq 11 and 0\leq j\leq 10 is precisely t_{i,j}t_{2n+21-i,2n+20-j}=(t_{i,j}c_{i,j})a_{n+1}+(t_{i,j}d_{i,j})b_{n+1} . The total number of valid paths is this expression evaluated at (i,j)=(0,0) , which is p=16572a_{n+1}+19212b_{n+1} .
+Recall that the fraction of valid paths going above C_{1,1} was
+\frac{p_{0,1}}{p}=\frac{5781a_{n+1}+6702b_{n+1}}{16572a_{n+1}+19212b_{n+1}}<\frac{1}{2},
+which we claimed to be the balance constant \delta(T_{n}) . Thus we must show that every other fraction is either greater than \frac{1}{2} or at most this quantity.
+\diaghead(1,-1){\hskip 10.34958pt}{{\footnotesize\shortstack[l]{$i$}}}{{\footnotesize\shortstack[r]{$j$}}}
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+0
+1
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1
+2
+2
+0
+0
+0
+0
+0
+0
+0
+0
+2
+1
+3
+5
+5
+0
+0
+0
+0
+0
+0
+0
+3
+1
+4
+9
+14
+14
+0
+0
+0
+0
+0
+0
+4
+0
+0
+9
+23
+37
+37
+37
+0
+0
+0
+0
+5
+0
+0
+9
+32
+69
+106
+143
+0
+0
+0
+0
+6
+0
+0
+0
+0
+69
+175
+318
+318
+318
+0
+0
+7
+0
+0
+0
+0
+69
+244
+562
+880
+1198
+0
+0
+8
+0
+0
+0
+0
+0
+0
+562
+1442
+2640
+2640
+0
+9
+0
+0
+0
+0
+0
+0
+562
+2004
+4644
+7284
+7284
+10
+0
+0
+0
+0
+0
+0
+0
+0
+4644
+11928
+19212
+11
+0
+0
+0
+0
+0
+0
+0
+0
+4644
+16572
+35784
+Figure 9. Values of t_{i,j} for 0\leq i\leq 11 and 0\leq j\leq 10 .
+\diaghead(1,-1){\hskip 10.34958pt}{{\footnotesize\shortstack[l]{$i$}}}{{\footnotesize\shortstack[r]{$j$}}}
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+0
+16572
+5781
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+10791
+5781
+2184
+0
+0
+0
+0
+0
+0
+0
+0
+2
+5010
+3597
+2184
+771
+0
+0
+0
+0
+0
+0
+0
+3
+1413
+1413
+1413
+771
+300
+0
+0
+0
+0
+0
+0
+4
+0
+0
+642
+471
+300
+129
+36
+0
+0
+0
+0
+5
+0
+0
+171
+171
+171
+93
+36
+0
+0
+0
+0
+6
+0
+0
+0
+0
+78
+57
+36
+15
+4
+0
+0
+7
+0
+0
+0
+0
+21
+21
+21
+11
+4
+0
+0
+8
+0
+0
+0
+0
+0
+0
+10
+7
+4
+1
+0
+9
+0
+0
+0
+0
+0
+0
+3
+3
+3
+1
+0
+10
+0
+0
+0
+0
+0
+0
+0
+0
+2
+1
+0
+11
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1
+1
+Figure 10. Values of c_{i,j} for 0\leq i\leq 11 and 0\leq j\leq 10 .
+\diaghead(1,-1){\hskip 10.34958pt}{{\footnotesize\shortstack[l]{$i$}}}{{\footnotesize\shortstack[r]{$j$}}}
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+0
+19212
+6702
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+12510
+6702
+2532
+0
+0
+0
+0
+0
+0
+0
+0
+2
+5808
+4170
+2532
+894
+0
+0
+0
+0
+0
+0
+0
+3
+1638
+1638
+1638
+894
+348
+0
+0
+0
+0
+0
+0
+4
+0
+0
+744
+546
+348
+150
+42
+0
+0
+0
+0
+5
+0
+0
+198
+198
+198
+108
+42
+0
+0
+0
+0
+6
+0
+0
+0
+0
+90
+66
+42
+18
+5
+0
+0
+7
+0
+0
+0
+0
+24
+24
+24
+13
+5
+0
+0
+8
+0
+0
+0
+0
+0
+0
+11
+8
+5
+2
+0
+9
+0
+0
+0
+0
+0
+0
+3
+3
+3
+2
+1
+10
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1
+1
+11
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Figure 11. Values of d_{i,j} for 0\leq i\leq 11 and 0\leq j\leq 10 .
+We just need to compute the fraction of valid paths that go above and below each C_{i,j} , where 1\leq i\leq 2n+21 and 1\leq j\leq 2n+20 . As noted earlier, these correspond to the probabilities \mathbb{P}(x\prec y) associated to the poset T_{n} . If C_{i,j} is a colored cell, then the desired fractions are trivially 0 and 1 in some order and we need not consider C_{i,j} . Therefore we can suppose that C_{i,j} is uncolored.
+Recall that the rectangle R_{m} in the grid diagram of T_{n} was composed of the 6 cells C_{i,j} for 2m+9\leq i\leq 2m+11 and 2m+9\leq j\leq 2m+10 .
+Now, there are two cases to consider: C_{i,j} is uncolored with 1\leq i\leq 11 and 1\leq j\leq 10 , or C_{i,j} is in some rectangle R_{m} for 1\leq m\leq n where (i,j)\in\{(2m+9,2m+9),(2m+9,2m+10),(2m+10,2m+10)\} . The first case, we can see, consists of 27 different cells to explicitly consider.
+We only need to consider half of the uncolored cells because of the rotational symmetry of the grid diagram of T_{n} .
+A.2. The First 27 Cells
+This is the case C_{i,j} for 1\leq i\leq 11 and 1\leq j\leq 10 . We compute either the number of valid paths going above or below C_{i,j} as indicated in the case.
+As an example, we compute the number of valid paths going under C_{6,5} . Notice that every valid path goes through exactly one of the points (6,4) , (5,5) , or (4,6) . Furthermore, the valid paths going below C_{6,5} are precisely those going through (6,4) . Thus our desired count is p_{6,4}=69\cdot 78a_{n+1}+69\cdot 90b_{n+1} .
+Figure  12 lists the number of valid paths going either below or above C_{i,j} , for 1\leq i\leq 11 and 1\leq j\leq 10 such that C_{i,j} is uncolored.
+cell
+above or below
+valid path count
+C_{1,1}
+above
+5781a_{n+1}+6702b_{n+1}
+C_{2,1}
+below
+5010a_{n+1}+5808b_{n+1}
+C_{2,2}
+above
+4368a_{n+1}+5064b_{n+1}
+C_{3,1}
+below
+1413a_{n+1}+1638b_{n+1}
+C_{3,2}
+below
+5652a_{n+1}+6552b_{n+1}
+C_{3,3}
+above
+3855a_{n+1}+4470b_{n+1}
+C_{4,3}
+below
+5778a_{n+1}+6696b_{n+1}
+C_{4,4}
+above
+4200a_{n+1}+4872b_{n+1}
+C_{5,3}
+below
+1539a_{n+1}+1782b_{n+1}
+C_{5,4}
+below
+5472a_{n+1}+6336b_{n+1}
+C_{5,5}
+above
+4773a_{n+1}+5550b_{n+1}
+C_{5,6}
+above
+1332a_{n+1}+1554b_{n+1}
+C_{6,5}
+below
+5382a_{n+1}+6210b_{n+1}
+C_{6,6}
+above
+5148a_{n+1}+6006b_{n+1}
+C_{7,5}
+below
+1449a_{n+1}+1656b_{n+1}
+C_{7,6}
+below
+5124a_{n+1}+5856b_{n+1}
+C_{7,7}
+above
+4770a_{n+1}+5724b_{n+1}
+C_{7,8}
+above
+1272a_{n+1}+1590b_{n+1}
+C_{8,7}
+below
+5620a_{n+1}+6182b_{n+1}
+C_{8,8}
+above
+4792a_{n+1}+5990b_{n+1}
+C_{9,7}
+below
+1686a_{n+1}+1686b_{n+1}
+C_{9,8}
+below
+6012a_{n+1}+6012b_{n+1}
+C_{9,9}
+above
+2640a_{n+1}+5280b_{n+1}
+C_{10,9}
+below
+9288a_{n+1}+4644b_{n+1}
+C_{10,10}
+above
+0000a_{n+1}+7284b_{n+1}
+C_{11,9}
+below
+4644a_{n+1}+0000b_{n+1}
+C_{11,10}
+below
+16572a_{n+1}+0000b_{n+1}
+Figure 12. Number of valid paths going either above or below C_{i,j} .
+To finish the case of 1\leq i\leq 11 and 1\leq j\leq 10 , we just need to show that each of these counts is less than the count in the first row. We already know that the first row is p_{0,1}<\frac{p}{2} , and since \frac{p_{0,1}}{p} is our claimed balance constant, proving this will finish.
+By inspection, all the rows except the row corresponding to C_{9,8} , C_{10,9} , C_{10,10} , and C_{11,10} give counts clearly less than the top row. We need to show that 6012a_{n+1}+6012b_{n+1} , and 9288a_{n+1}+4644b_{n+1} , and 7284b_{n+1} , and 16572a_{n+1} are each less than 5781a_{n+1}+6702b_{n+1} . If we write f=\frac{a_{n+1}}{b_{n+1}} , then these four inequalities are respectively equivalent to f<\frac{230}{77} , and f<\frac{98}{167} , and f>\frac{194}{1927} , and f<\frac{2234}{3597} .
+Thus we need to show \frac{a_{n+1}}{b_{n+1}}\in\left(\frac{194}{1927},\frac{98}{167}\right) . Recall that (a_{1},b_{1})=(19212,35784) , and a_{m+1}=3a_{m}+3b_{m} , and b_{m+1}=4a_{m}+6b_{m} . Thus, letting f_{i}=\frac{a_{i}}{b_{i}} , we find f_{1}=\frac{19212}{35784} and f_{m+1}=\frac{3f_{m}+3}{4f_{m}+6} . It is not hard to show that f_{i} is a strictly increasing positive sequence with limit \frac{-3+\sqrt{57}}{8} . Furthermore, clearly f_{1} and the limit are within the required interval, which establishes the desired result.
+A.3. The Cell C_{i,j} is in R_{m}
+This is the final case to check. As remarked earlier, we only need to consider (i,j)\in\{(2m+9,2m+9),(2m+9,2m+10),(2m+10,2m+10)\} , which is half of the cells in all the R_{m} rectangles, because we can capitalize on the rotational symmetry of the grid diagram of T_{n} .
+Case 1 .
+(i,j)=(2m+9,2m+9)
+Then C_{i,j} is the bottom left cell of R_{m} . We will compute the number of paths going above C_{i,j} , which we see is precisely p_{i-1,j}=p_{2m+8,2m+9} , that is, the number of paths through the top left corner of C_{i,j} .
+We see, referencing Figure  8 , that t_{2m+8,2m+9}=a_{m} . Also, r_{2m+8,2m+9}=t_{2n-2m+13,2n-2m+11}=a_{n+1-m}+3b_{n+1-m} . (This value is depicted as e_{n+1-m} in Figure  8 .)
+Recall that it suffices to show p_{i-1,j}<p_{0,1} , or
+a_{m}(a_{n+1-m}+3b_{n+1-m})<5781a_{n+1}+6702b_{n+1},
+subject to the condition 1\leq m\leq n .
+It is sufficient to show that a_{m}(a_{n+1-m}+3b_{n+1-m})\leq(2a_{m}+b_{m})b_{n-m+1} , which then reduces the desired inequality to one that we later prove in Case  3 .
+This new inequality is equivalent to
+\displaystyle a_{m}(a_{n+1-m}+b_{n+1-m})
+\displaystyle\leq b_{m}b_{n-m+1},
+\displaystyle\frac{a_{m}}{b_{m}}\cdot\left(\frac{a_{n-m+1}}{b_{n-m+1}}+1\right)
+\displaystyle\leq 1.
+Recall from earlier that f_{i}=\frac{a_{i}}{b_{i}} for i\geq 1 is an increasing positive sequence with limit \frac{-3+\sqrt{57}}{8} . Since
+\left(\frac{-3+\sqrt{57}}{8}\right)\cdot\left(\frac{-3+\sqrt{57}}{8}+1\right)<1,
+the desired inequality is true.
+Case 2 .
+(i,j)=(2m+9,2m+10)
+Then C_{i,j} is the top left cell of R_{m} . We will compute the number of paths going above C_{i,j} , which we see is precisely p_{i-1,j}=p_{2m+8,2m+10} .
+We see, referencing Figure  8 , that t_{2m+8,2m+10}=a_{m} . Also, r_{2m+8,2m+10}=t_{2n-2m+13,2n-2m+10}=b_{n-m+1} .
+It suffices to show p_{i-1,j}<p_{0,1} , or
+a_{m}b_{n-m+1}<5781a_{n+1}+6702b_{n+1},
+subject to the condition 1\leq m\leq n . This inequality is clearly weaker than that of Case  3 , so we again defer to that case.
+Case 3 .
+(i,j)=(2m+10,2m+10)
+Then C_{i,j} is the middle top cell of R_{m} . We will compute the number of paths going above C_{i,j} , which we see is precisely p_{i-1,j}=p_{2m+9,2m+10} .
+We see, referencing Figure  8 , that t_{2m+9,2m+10}=a_{m}+2b_{m} . Additionally, r_{2m+9,2m+10}=t_{2n-2m+12,2n-2m+10}=b_{n-m+1} .
+It suffices to show p_{i-1,j}<p_{0,1} , or
+(2a_{m}+b_{m})b_{n-m+1}<5781a_{n+1}+6702b_{n+1},
+subject to the condition 1\leq m\leq n .
+Recall that f_{i}=\frac{a_{i}}{b_{i}} for i\geq 1 is an increasing positive sequence with limit \frac{-3+\sqrt{57}}{8} . Hence
+\displaystyle(2a_{m}+b_{m})b_{n-m+1}
+\displaystyle<\left(2\cdot\frac{-3+\sqrt{57}}{8}+1\right)b_{m}b_{n-m+1}
+\displaystyle\leq\frac{1+\sqrt{57}}{4}b_{1}b_{n}
+\displaystyle\leq 44151a_{n}+57555b_{n}
+\displaystyle=5781a_{n+1}+6702b_{n+1}.
+The first inequality follows from f_{m}<\frac{-3+\sqrt{57}}{8} , the second inequality follows from the log-convexity of (b_{i})_{i=1}^{n} , the third inequality follows from b_{1}=35784 and
+\frac{-16203+2982\sqrt{57}}{14717}<\frac{19212}{35784}\leq f_{n},
+and the last relation is an equality, using the recurrence a_{n+1}=3a_{n}+3b_{n} and b_{n+1}=4a_{n}+6b_{n} .
+The reason (b_{i})_{i=1}^{n} is log-convex is that for positive integers i we have
+b_{i}=\frac{(12906+2542\sqrt{57})\left(\frac{9+\sqrt{57}}{2}\right)^{i}+(-12906+2542\sqrt{57})\left(\frac{9-\sqrt{57}}{2}\right)^{i}}{\sqrt{57}},
+where -12906+2542\sqrt{57}>0 . We can then actually check that the function b:\mathbb{R}^{+}\rightarrow\mathbb{R}^{+} defined by
+b(x)=\log\frac{(12906+2542\sqrt{57})\left(\frac{9+\sqrt{57}}{2}\right)^{x}+(-12906+2542\sqrt{57})\left(\frac{9-\sqrt{57}}{2}\right)^{x}}{\sqrt{57}}
+when x>0 satisfies b^{\prime\prime}(x)>0 for all x>0 , which implies the desired log-convexity at values b_{i}=b(i) , where 1\leq i\leq n . (In general, a function \log(\alpha_{1}\cdot\alpha_{2}^{x}+\alpha_{3}\cdot\alpha_{4}^{x}) has second derivative \frac{\alpha_{1}\alpha_{3}(\alpha_{2}\alpha_{4})^{x}(\log\alpha_{2}-\log\alpha_{4})^{2}}{(\alpha_{1}\alpha_{2}^{x}+\alpha_{3}\alpha_{4}^{x})^{2}}>0 .)
+A.4. Conclusion
+All the cases are complete, finishing our computations. Thus, indeed,
+\delta(T_{n})=\frac{5781a_{n+1}+6702b_{n+1}}{16572a_{n+1}+19212b_{n+1}}\rightarrow\frac{5864893+27\sqrt{57}}{16812976},
+as claimed.
+References
+[1]
+Martin Aigner.
+A note on merging.
+Order , 2(3):257–264, 1985.
+[2]
+G. R. Brightwell, S. Felsner, and W. T. Trotter.
+Balancing pairs and the cross product conjecture.
+Order , 12(4):327–349, 1995.
+[3]
+Graham Brightwell.
+Balanced pairs in partial orders.
+Discrete Mathematics , 201(1-3):25–52,
+1999.
+[4]
+Graham R. Brightwell.
+Semiorders and the 1/3–2/3 conjecture.
+Order , 5(4):369–380, 1989.
+[5]
+Jean Cardinal, Samuel Fiorini, Gwenaël Joret, Raphaël M. Jungers, and
+J. Ian Munro.
+Sorting under partial information (without the ellipsoid algorithm).
+Combinatorica , 33(6):655–697, 2013.
+ISSN 0209-9683.
+doi: 10.1007/s00493-013-2821-5 .
+[6]
+Evan Chen.
+A family of partially ordered sets with small balance constant.
+Electron. J. Combin. , 25(4):Paper 4.43,
+13, 2018.
+[7]
+Samuel Fiorini and Selim Rexhep.
+Poset entropy versus number of linear extensions: the width-2 case.
+Order , 33(1):1–21, 2016.
+ISSN 0167-8094.
+doi: 10.1007/s11083-015-9346-z .
+[8]
+Peter C Fishburn.
+On linear extension majority graphs of partial orders.
+Journal of Combinatorial Theory, Series B , 21(1):65–70, 1976.
+[9]
+Michael L Fredman.
+How good is the information theory bound in sorting?
+Theoretical Computer Science , 1(4):355–361, 1976.
+[10]
+S. G. Hoggar.
+Chromatic polynomials and logarithmic concavity.
+Journal of Combinatorial Theory, Series B , 16(3):248–254, 1974.
+[11]
+Jeff Kahn and Jeong Han Kim.
+Entropy and sorting.
+volume 51, pages 390–399. 1995.
+doi: 10.1006/jcss.1995.1077 .
+24th Annual ACM Symposium on the Theory of Computing (Victoria, BC,
+1992).
+[12]
+Jeff Kahn and Michael Saks.
+Balancing poset extensions.
+Order , 1(2):113–126, 1984.
+[13]
+S. S. Kislitsyn.
+Finite partially ordered sets and their corresponding permutation
+sets.
+Math. Notes , 4:798–801, 1968.
+[14]
+Nathan Linial.
+The information-theoretic bound is good for merging.
+SIAM Journal on Computing , 13(4):795–801,
+1984.
+[15]
+Emily J. Olson and Bruce E. Sagan.
+On the 1/3–2/3 conjecture.
+Order , 35(3):581–596, 2018.
+ISSN 0167-8094.
+doi: 10.1007/s11083-017-9450-3 .
+[16]
+Marcin Peczarski.
+The Gold Partition Conjecture for 6-thin Posets.
+Order , 25(2):91–103, 2008.
+[17]
+Marcin Peczarski.
+The Worst Balanced Partially Ordered Sets-Ladders with
+Broken Rungs.
+Experimental Mathematics , pages 1–4, 2017.
+[18]
+W. T. Trotter, W. G. Gehrlein, and P. C. Fishburn.
+Balance theorems for height-2 posets.
+Order , 9(1):43–53, 1992.
+[19]
+Imed Zaguia.
+The 1/3 - 2/3 conjecture for N -free ordered sets.
+Electron. J. Combin. , 19(2):Paper 29, 5,
+2012.
+[20]
+Imed Zaguia.
+The 1/3-2/3 conjecture for ordered sets whose cover graph is a
+forest.
+Order , 36(2):335–347, 2019.
+ISSN 0167-8094.
+doi: 10.1007/s11083-018-9469-0 .
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+Click the "Report Issue" (
+) button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .
+We gratefully acknowledge support from our major funders ,
+member institutions , ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+

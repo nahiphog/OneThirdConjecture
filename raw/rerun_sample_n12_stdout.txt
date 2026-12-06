@@ -1,0 +1,10 @@
+census n=12: rerun of 8 of 64 shards with binaries built Sun Dec  6 11:31:16 2026
+  shard 0: 16,363,519 posets, 441 s wall, identical to stored
+  shard 9: 17,192,805 posets, 470 s wall, identical to stored
+  shard 18: 23,727,545 posets, 624 s wall, identical to stored
+  shard 27: 18,820,377 posets, 496 s wall, identical to stored
+  shard 36: 16,819,519 posets, 446 s wall, identical to stored
+  shard 45: 13,511,633 posets, 342 s wall, identical to stored
+  shard 54: 16,342,314 posets, 443 s wall, identical to stored
+  shard 63: 16,648,864 posets, 450 s wall, identical to stored
+result: 8/8 identical

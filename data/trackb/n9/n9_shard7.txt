@@ -1,0 +1,52 @@
+n 9
+shard 7/8
+posets 20973
+chains 0
+incomparability_graph_connected 16290
+incomparability_graph_disconnected 4683
+lemma21_violations 0
+lemma21_max_P 0.533333333333 &HGOw?gA?OA??@??
+lemma41_no_triple_found 0
+range_2_posets 1
+range_2_min_delta 21/55 1 &HH@_AOW?gE??@??
+range_2_min_M 21/55 1 &HH@_AOW?gE??@??
+range_2_min_d1 21/55 1 &HH@_AOW?gE??@??
+range_2_min_slack41 0.041788615932 &HH@_AOW?gE??@??
+range_2_ineq41_fail 0
+range_3_posets 90
+range_3_min_delta 25/66 1 &HG@_AOG?gE??@??
+range_3_min_M 25/66 1 &HG@_AOG?gE??@??
+range_3_min_d1 5/19 1 &HB@_B?P?oD?????
+range_3_min_slack41 0.038160788360 &HB@_A_W?OC?W???
+range_3_ineq41_fail 0
+range_4_posets 899
+range_4_min_delta 23/65 1 &HG@_AOW?gA??@??
+range_4_min_M 23/65 1 &HG@_AOW?gA??@??
+range_4_min_d1 13/64 8 &H@po?oM@o??G@??
+range_4_min_slack41 -0.047226535583 &HAGIAGI?oD?????
+range_4_ineq41_fail 34
+range_5_posets 2749
+range_5_min_delta 71/183 1 &H@?oB?K?_B?O???
+range_5_min_M 28/79 1 &H?h?E?K?_B?O???
+range_5_min_d1 4/23 2 &H?ho@_D?gB?O???
+range_5_min_slack41 -0.114231040088 &H?oE@_I@_??G@??
+range_5_ineq41_fail 433
+range_6_posets 4763
+range_6_min_delta 31/76 1 &HGO_A?W??C?O@??
+range_6_min_M 15/38 1 &HGO_A?W??C?O@??
+range_6_min_d1 6/41 2 &H?Xw?O@?_C?W???
+range_6_min_slack41 -0.153076703934 &H?X{?WA?GA?G???
+range_6_ineq41_fail 1808
+range_7_posets 5017
+range_7_min_delta 2/5 1 &HJ?_??W?oC?G@??
+range_7_min_M 11/25 1 &HC@O??C@?C?O@??
+range_7_min_d1 3/23 10 &H?P{?WB?OA?O???
+range_7_min_slack41 -0.242843418700 &H?WB?O@?O@?O???
+range_7_ineq41_fail 2745
+range_8_posets 2771
+range_8_min_delta 44/107 1 &H??KE?C@O??G@??
+range_8_min_M 23/39 1 &H?@_AOW?GC?O@??
+range_8_min_d1 1/9 342 &H?@w?oE?oE?G@??
+range_8_min_slack41 -0.324012249869 &H?????@?G@?G@??
+range_8_ineq41_fail 1572
+seconds 0.387771

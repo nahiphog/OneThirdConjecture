@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Chz0i2oXJcKYy3b3nH3t3kyBUIg</id>
+  <title>arXiv Query: search_query=all:"Kahn Saks" AND all:"linear extensions"&amp;id_list=&amp;start=0&amp;max_results=200</title>
+  <updated>2026-11-26T12:24:58Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Kahn+Saks%22+AND+all:%22linear+extensions%22&amp;start=0&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2106.07133v3</id>
+    <title>Extensions of the Kahn--Saks inequality for posets of width two</title>
+    <updated>2022-02-14T17:26:15Z</updated>
+    <link href="https://arxiv.org/abs/2106.07133v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.07133v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Kahn--Saks inequality is a classical result on the number of linear extensions of finite posets. We give a new proof of this inequality for posets of width two using explicit injections of lattice paths. As a consequence we obtain a $q$-analogue, a multivariate generalization and an equality condition in this case. We also discuss the equality conditions of the Kahn--Saks inequality for general posets and prove several implications between conditions conjectured to be equivalent.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-14T02:09:32Z</published>
+    <arxiv:comment>25 pages; v3: added conditions to Theorem 1.4 and 1.6, revised Conjecture in Section 8, added example 1.5</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Comb. Theory 3 (2023), P1.8</arxiv:journal_ref>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+    <arxiv:doi>10.5070/C63160421</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5070/C63160421" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.13434v2</id>
+    <title>The extremals of the Kahn-Saks inequality</title>
+    <updated>2024-06-30T20:55:04Z</updated>
+    <link href="https://arxiv.org/abs/2309.13434v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.13434v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A classical result of Kahn and Saks states that given any partially ordered set with two distinguished elements, the number of linear extensions in which the ranks of the distinguished elements differ by $k$ is log-concave as a function of $k$. The log-concave sequences that can arise in this manner prove to exhibit a much richer structure, however, than is evident from log-concavity alone. The main result of this paper is a complete characterization of the extremals of the Kahn-Saks inequality: we obtain a detailed combinatorial understanding of where and what kind of geometric progressions can appear in these log-concave sequences. This settles a partial conjecture of Chan-Pak-Panova, while the analysis uncovers new extremals that were not previously conjectured. The proof relies on a much more general geometric mechanism -- a hard Lefschetz theorem for nef classes that was obtained in the setting of convex polytopes by Shenfeld and Van Handel -- which forms a model for the investigation of such structures in other combinatorial problems.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-23T17:14:31Z</published>
+    <arxiv:comment>30 pages, 1 figure; minor corrections and clarifications</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ramon van Handel</name>
+    </author>
+    <author>
+      <name>Alan Yan</name>
+    </author>
+    <author>
+      <name>Xinmeng Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.26134v1</id>
+    <title>Variance vs. range for linear extensions, and balancing extensions in posets of bounded width</title>
+    <updated>2025-10-30T04:43:26Z</updated>
+    <link href="https://arxiv.org/abs/2510.26134v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.26134v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An old conjecture of Kahn and Saks says, roughly, that any poset $P$ of large enough width contains elements $x,y$ which are "balanced" in the sense that the probability that $x$ precedes $y$ in a uniformly random linear extension of $P$ is close to $1/2$. We show this implies the seemingly stronger statement that the same conclusion holds if, instead of large width, we assume only that, for some $x$, the number, $π(x)$, of elements of $P$ incomparable to $x$ is large. The implication follows from our two main results: first, that if $π(P):=\max π(x)$ is large then $P$ has large variance, i.e. there is a $y$ whose position in a uniform extension of $P$ has large variance; and second, that the conclusion of the Kahn-Saks Conjecture holds for $P$ with large variance and bounded width. These two assertions also yield an easy proof of a (not easy) result of Chan, Pak and Panova on "sorting probabilities" for Young diagrams, together with its natural generalization to higher dimensions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-30T04:43:26Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Max Aires</name>
+    </author>
+    <author>
+      <name>Jeff Kahn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30895v1</id>
+    <title>Proof of the Kahn Saks Conjecture</title>
+    <updated>2026-09-25T07:04:00Z</updated>
+    <link href="https://arxiv.org/abs/2609.30895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $\mathbb{P}(x\prec y)$ be the probability that $x$ precedes $y$ in a uniformly random linear extension of an $n$-element poset $P$, and define the balancing coefficient to be $δ(x,y)=\min(\mathbb{P}(x\prec y),\mathbb{P}(y\prec x))$ with $δ(P)=\max_{x,y}δ(x,y)$. We prove (Theorem 1) that sufficiently large width forces $δ(P)$ to be arbitrarily close to $1/2$, answering a long-standing conjecture of Kahn and Saks. In fact, we prove the stronger result (Theorem 2) that large width forces one of two configurations in our poset: either a nearly uniform order on $k$ vertices, or an almost fixed order on $t$ vertices with one further vertex inserted uniformly among the $t+1$ slots. We also show that, for fixed $k$, the first possibility must occur within any antichain $X$ of size $Ω(n^{2/3})$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T07:04:00Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Max Aires</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.09009v3</id>
+    <title>The cross-product conjecture for width two posets</title>
+    <updated>2022-03-10T04:00:19Z</updated>
+    <link href="https://arxiv.org/abs/2104.09009v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.09009v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The cross--product conjecture (CPC) of Brightwell, Felsner and Trotter (1995) is a two-parameter quadratic inequality for the number of linear extensions of a poset $P= (X, \prec)$ with given value differences on three distinct elements in $X$. We give two different proofs of this inequality for posets of width two. The first proof is algebraic and generalizes CPC to a four-parameter family. The second proof is combinatorial and extends CPC to a $q$-analogue. Further applications include relationships between CPC and other poset inequalities, including a new $q$-analogue of the Kahn--Saks inequality.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-19T01:52:45Z</published>
+    <arxiv:comment>31 pages, 7 figures. Counterexamples to Conjecture 11.2, 11.3, and 11.4 in v2 were found, and are now included in Section 11.5 and 11.10 of v3. To appear in Trans. Amer. Math. Soc</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Trans. Amer. Math. Soc. 375 (2022), no. 8, 5923-5961</arxiv:journal_ref>
+    <author>
+      <name>Swee Hong Chan</name>
+    </author>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Greta Panova</name>
+    </author>
+    <arxiv:doi>10.1090/tran/8679</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/tran/8679" title="doi"/>
+  </entry>
+</feed>

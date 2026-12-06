@@ -1,0 +1,7 @@
+n 7
+shard 1/8
+posets 1
+chains 0
+triples_tested 2
+case_A_tested 2
+seconds 0.184745

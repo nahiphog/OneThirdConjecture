@@ -1,0 +1,9 @@
+n=5: 10000 posets compared, mismatches so far 0
+n=6: 10000 posets compared, mismatches so far 0
+n=7: 10000 posets compared, mismatches so far 0
+n=8: 10000 posets compared, mismatches so far 0
+n=9: 10000 posets compared, mismatches so far 0
+n=10: 10000 posets compared, mismatches so far 0
+n=11: 10000 posets compared, mismatches so far 0
+n=12: 10000 posets compared, mismatches so far 0
+seed 20261205: 80000 posets, 0 mismatches

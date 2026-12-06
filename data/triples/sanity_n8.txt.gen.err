@@ -1,0 +1,104 @@
+>A C:\Users\user\Desktop\Kiro\OneThirdConjecture\code\bin\genposetg.exe 8 t m 0 1 
+
+Posets with  1 point on the last level:  9752
+Posets with  2 points on the last level: 4891
+Posets with  3 points on the last level: 1730
+Posets with  4 points on the last level: 484
+Posets with  5 points on the last level: 123
+Posets with  6 points on the last level: 17
+Posets with  7 points on the last level: 1
+Posets with  8 points on the last level: 1
+
+Posets with  1 level:  1
+Posets with  2 levels: 556
+Posets with  3 levels: 6372
+Posets with  4 levels: 7305
+Posets with  5 levels: 2380
+Posets with  6 levels: 356
+Posets with  7 levels: 28
+Posets with  8 levels: 1
+nauty counts: 533 769 690 541 37
+
+Nontrivial relations | posets
+r(0)=  1
+r(1)=  1
+r(2)=  3
+r(3)=  7
+r(4)=  19
+r(5)=  44
+r(6)=  107
+r(7)=  208
+r(8)=  381
+r(9)=  619
+r(10)=  915
+r(11)=  1219
+r(12)=  1506
+r(13)=  1705
+r(14)=  1792
+r(15)=  1767
+r(16)=  1621
+r(17)=  1402
+r(18)=  1136
+r(19)=  874
+r(20)=  629
+r(21)=  434
+r(22)=  274
+r(23)=  166
+r(24)=  94
+r(25)=  46
+r(26)=  21
+r(27)=  7
+r(28)=  1
+
+minimal points | maximal points | posets
+p(1,1)=  318
+p(1,2)=  814
+p(1,3)=  642
+p(1,4)=  221
+p(1,5)=  43
+p(1,6)=  6
+p(1,7)=  1
+p(2,1)=  814
+p(2,2)=  2404
+p(2,3)=  2093
+p(2,4)=  777
+p(2,5)=  149
+p(2,6)=  20
+p(2,7)=  1
+p(3,1)=  642
+p(3,2)=  2093
+p(3,3)=  2068
+p(3,4)=  839
+p(3,5)=  170
+p(3,6)=  15
+p(3,7)=  1
+p(4,1)=  221
+p(4,2)=  777
+p(4,3)=  839
+p(4,4)=  392
+p(4,5)=  78
+p(4,6)=  11
+p(4,7)=  1
+p(5,1)=  43
+p(5,2)=  149
+p(5,3)=  170
+p(5,4)=  78
+p(5,5)=  29
+p(5,6)=  7
+p(5,7)=  1
+p(6,1)=  6
+p(6,2)=  20
+p(6,3)=  15
+p(6,4)=  11
+p(6,5)=  7
+p(6,6)=  4
+p(6,7)=  1
+p(7,1)=  1
+p(7,2)=  1
+p(7,3)=  1
+p(7,4)=  1
+p(7,5)=  1
+p(7,6)=  1
+p(7,7)=  1
+p(8,8)=  1
+>Z 16999 posets written; 23.74 sec

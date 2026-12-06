@@ -1,0 +1,68 @@
+﻿## Balancing poset extensions
+https://openalex.org/W2072370430 | 1984 | 114 | Balancing poset extensions | https://doi.org/10.1007/bf00565647
+https://openalex.org/W7165881478 | 2026 | 0 | Balancing linear extensions in posets | https://doi.org/10.7282/t3-hxs2-2221
+https://openalex.org/W4415088586 | 2025 | 5 | Balancing Extensions in Posets of Large Width | https://doi.org/10.48550/arxiv.2509.11549
+## Balancing pairs and the cross product conjecture
+https://openalex.org/W2057647623 | 1995 | 48 | Balancing pairs and the cross product conjecture | https://doi.org/10.1007/bf01110378
+https://openalex.org/W3155029394 | 2022 | 18 | The cross–product conjecture for width two posets | https://doi.org/10.1090/tran/8679
+https://openalex.org/W4391029864 | 2024 | 10 | On the cross-product conjecture for the number of linear extensions | https://doi.org/10.4153/s0008414x24000087
+## The information-theoretic bound is good for merging
+https://openalex.org/W2007732780 | 1984 | 78 | The Information-Theoretic Bound is Good for Merging | https://doi.org/10.1137/0213049
+https://openalex.org/W2005952170 | 2006 | 399 | Quantum State Merging and Negative Information | https://doi.org/10.1007/s00220-006-0118-x
+https://openalex.org/W2111621260 | 2009 | 239 | The Capacity of Wireless Networks: Information-Theoretic and Physical Limits | https://doi.org/10.1109/tit.2009.2023705
+## The gold partition conjecture
+https://openalex.org/W2118192091 | 2006 | 13 | The Gold Partition Conjecture | https://doi.org/10.1007/s11083-006-9033-1
+https://openalex.org/W2019922946 | 2008 | 15 | The Gold Partition Conjecture for 6-Thin Posets | https://doi.org/10.1007/s11083-008-9081-9
+https://openalex.org/W4403578330 | 2026 | 1 | The Gold Partition Conjecture and the Lexicographic Sum of Posets | https://doi.org/10.1007/s11083-026-09747-y
+## Balanced pairs in partial orders
+https://openalex.org/W2061329886 | 1999 | 44 | Balanced pairs in partial orders | https://doi.org/10.1016/s0012-365x(98)00311-2
+https://openalex.org/W2293908793 | 2017 | 2 | Linear Extensions and Comparable Pairs in Partial Orders | https://doi.org/10.1007/s11083-017-9439-y
+https://openalex.org/W1611302770 | 2011 | 194 | Determining Possible and Necessary Winners Given Partial Orders | https://doi.org/10.1613/jair.3186
+## Balancing extensions via Brunn-Minkowski
+https://openalex.org/W1984115717 | 1991 | 30 | Balancing extensions via Brunn-Minkowski | https://doi.org/10.1007/bf01275670
+https://openalex.org/W2028712970 | 2002 | 992 | The Brunn-Minkowski inequality | https://doi.org/10.1090/s0273-0979-02-00941-2
+https://openalex.org/W2171213162 | 2001 | 94 | A Brunn-Minkowski inequality for the integer lattice | https://doi.org/10.1090/s0002-9947-01-02763-5
+## Semiorders and the 1/3-2/3 conjecture
+https://openalex.org/W2000348430 | 1989 | 30 | Semiorders and the 1/3?2/3 conjecture | https://doi.org/10.1007/bf00353656
+https://openalex.org/W2052237994 | 1981 | 4 | Maximum Semiorders in Interval Orders | https://doi.org/10.1137/0602016
+https://openalex.org/W2782488959 | 2020 | 2 | Hereditary Semiorders and Enumeration of Semiorders by Dimension | https://doi.org/10.37236/8140
+## Balance theorems for height-2 posets
+https://openalex.org/W2077568529 | 1992 | 19 | Balance theorems for height-2 posets | https://doi.org/10.1007/bf00419038
+https://openalex.org/W4415088586 | 2025 | 5 | Balancing Extensions in Posets of Large Width | https://doi.org/10.48550/arxiv.2509.11549
+https://openalex.org/W2111658460 | 2011 | 66 | Sorting and Selection in Posets | https://doi.org/10.1137/070697720
+## The 1/3-2/3 conjecture for N-free ordered sets
+https://openalex.org/W1735124671 | 2012 | 12 | The 1/3-2/3 Conjecture for $N$-Free Ordered Sets | https://doi.org/10.37236/2345
+https://openalex.org/W7209569366 |  | 0 | 12 The 1/3-2/3 Conjecture for N-free ordered sets | 
+https://openalex.org/W2529205146 | 2018 | 13 | The 1/3-2/3 Conjecture for Ordered Sets whose Cover Graph is a Forest | https://doi.org/10.1007/s11083-018-9469-0
+## Improving the 1/3-2/3 conjecture for width two posets
+https://openalex.org/W2899242329 | 2020 | 12 | Improving the $$\frac{1}{3} - \frac{2}{3}$$ Conjecture for Width Two Posets | https://doi.org/10.1007/s00493-020-4091-3
+https://openalex.org/W3155029394 | 2022 | 18 | The cross–product conjecture for width two posets | https://doi.org/10.1090/tran/8679
+https://openalex.org/W4317393717 | 2023 | 5 | Queue Layouts of Two-Dimensional Posets | https://doi.org/10.1007/978-3-031-22203-0_25
+## Sorting probability of Catalan posets
+https://openalex.org/W3028902302 | 2021 | 7 | Sorting probability of Catalan posets | https://doi.org/10.1016/j.aam.2021.102221
+https://openalex.org/W4406733853 | 2025 | 0 | Poset probability in two-row partition posets | https://doi.org/10.48550/arxiv.2501.11073
+https://openalex.org/W2928099888 | 2020 | 28 | Catalan intervals and uniquely sorted permutations | https://doi.org/10.1016/j.jcta.2020.105250
+## A note on merging
+https://openalex.org/W192584734 | 1985 | 13 | A note on merging | https://doi.org/10.1007/bf00333131
+https://openalex.org/W2013361434 | 1972 | 0 | A Note on Merging | https://doi.org/10.1137/0201011
+https://openalex.org/W1985838326 | 1982 | 19 | Notes on merging networks (Prelimiary Version) | https://doi.org/10.1145/800070.802204
+## Balancing linear extensions of ordered sets
+https://openalex.org/W2072370430 | 1984 | 114 | Balancing poset extensions | https://doi.org/10.1007/bf00565647
+https://openalex.org/W4415088586 | 2025 | 5 | Balancing Extensions in Posets of Large Width | https://doi.org/10.48550/arxiv.2509.11549
+https://openalex.org/W2962861651 | 2018 | 4 | A Family of Partially Ordered Sets with Small Balance Constant | https://doi.org/10.37236/7337
+## How good is the information theory bound in sorting
+https://openalex.org/W2091505308 | 1976 | 211 | How good is the information theory bound in sorting? | https://doi.org/10.1016/0304-3975(76)90078-5
+https://openalex.org/W1964154547 | 2000 | 977 | How persuasive is a good fit? A comment on theory testing. | https://doi.org/10.1037/0033-295x.107.2.358
+https://openalex.org/W2616212046 | 2011 | 361 | Identifying Sorting--In Theory | https://doi.org/10.1093/restud/rdq034
+## Balancing pairs in partially ordered sets
+https://openalex.org/W2962861651 | 2018 | 4 | A Family of Partially Ordered Sets with Small Balance Constant | https://doi.org/10.37236/7337
+https://openalex.org/W2141876072 | 1994 | 20 | On the fractional dimension of partially ordered sets | https://doi.org/10.1016/0012-365x(94)00109-v
+https://openalex.org/W2752236758 | 2017 | 3 | Bandits Dueling on Partially Ordered Sets | 
+## Counting linear extensions
+https://openalex.org/W1974745849 | 1991 | 358 | Counting linear extensions | https://doi.org/10.1007/bf00383444
+https://openalex.org/W2075164088 | 1991 | 210 | Counting linear extensions is #P-complete | https://doi.org/10.1145/103418.103441
+https://openalex.org/W3111083081 | 2020 | 47 | Counting Linear Extensions of Restricted Posets | https://doi.org/10.37236/8552
+## The worst balanced partially ordered sets ladders with broken rungs
+https://openalex.org/W2761423259 | 2017 | 2 | The Worst Balanced Partially Ordered Sets—Ladders with Broken Rungs | https://doi.org/10.1080/10586458.2017.1368050
+https://openalex.org/W2962861651 | 2018 | 4 | A Family of Partially Ordered Sets with Small Balance Constant | https://doi.org/10.37236/7337
+https://openalex.org/W2899242329 | 2020 | 12 | Improving the $$\frac{1}{3} - \frac{2}{3}$$ Conjecture for Width Two Posets | https://doi.org/10.1007/s00493-020-4091-3

@@ -1,0 +1,24 @@
+n 6
+shard 0/1
+limit 0
+posets 318
+chains 1
+below_one_third 0
+at_one_third 5
+at_one_third_not_S_T_sum 0
+nonsums 184
+width_ge_3 243
+min_delta 1/3 5
+least_above_one_third 5/14 1
+min_nonsum 5/14 1
+min_width_ge_3 4/11 2
+range_1 1/2 12
+range_2 1/3 5
+range_3 5/14 1
+range_4 2/5 5
+range_5 3/7 2
+max_ideals 64
+low_nonsum_stored 1
+low_nonsum_capped no
+seconds 0.070570
+LOW &EKCBA?? 5/14
